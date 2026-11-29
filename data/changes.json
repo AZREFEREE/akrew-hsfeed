@@ -1,89 +1,359 @@
 {
  "changes": [
   {
-   "fields": {
-    "time": [
-     "14:00",
-     "13:00"
-    ]
-   },
    "game": {
-    "away": "San Tan Charter",
-    "date": "2027-01-07",
+    "away": "Cactus Canyon",
+    "date": "2026-11-30",
     "gender": "boys",
-    "home": "Benjamin Franklin",
-    "level": "JV",
-    "location": "Benjamin Franklin High School",
+    "home": "Betty H. Fairfax",
+    "level": "Freshman/Sophomore",
+    "location": "Betty H. Fairfax High School",
     "tags": [],
-    "time": "13:00"
+    "time": "15:00"
    },
-   "id": "2573140",
-   "kind": "changed"
+   "id": "2457566",
+   "kind": "added"
   },
   {
-   "fields": {
-    "date": [
-     "2026-11-30",
-     "2026-12-14"
-    ]
-   },
    "game": {
-    "away": "AZ College Prep",
-    "date": "2026-12-14",
-    "gender": "girls",
-    "home": "Horizon",
-    "level": "Varsity",
-    "location": "Horizon High School",
-    "tags": [
-     "Freedom"
-    ],
+    "away": "Paradise Valley",
+    "date": "2026-12-09",
+    "gender": "boys",
+    "home": "Betty H. Fairfax",
+    "level": "Freshman/Sophomore",
+    "location": "Betty H. Fairfax High School",
+    "tags": [],
+    "time": "15:00"
+   },
+   "id": "2488660",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Betty H. Fairfax",
+    "date": "2027-01-11",
+    "gender": "boys",
+    "home": "Independence",
+    "level": "Freshman/Sophomore",
+    "location": "Independence High School",
+    "tags": [],
+    "time": "15:00"
+   },
+   "id": "2477607",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Betty H. Fairfax",
+    "date": "2027-01-14",
+    "gender": "boys",
+    "home": "Buckeye Union",
+    "level": "Freshman/Sophomore",
+    "location": "Buckeye Union High School",
+    "tags": [],
     "time": "18:00"
    },
-   "id": "2463822",
-   "kind": "changed"
+   "id": "2490603",
+   "kind": "added"
   },
   {
-   "fields": {
-    "date": [
-     "2026-11-30",
-     "2026-12-14"
-    ]
-   },
    "game": {
-    "away": "AZ College Prep",
-    "date": "2026-12-14",
-    "gender": "girls",
-    "home": "Horizon",
-    "level": "JV",
-    "location": "Horizon High School",
+    "away": "Betty H. Fairfax",
+    "date": "2027-01-28",
+    "gender": "boys",
+    "home": "Sierra Linda",
+    "level": "Freshman/Sophomore",
+    "location": "Sierra Linda High School",
     "tags": [],
-    "time": "16:00"
+    "time": "18:00"
    },
-   "id": "2463823",
-   "kind": "changed"
+   "id": "2483359",
+   "kind": "added"
   },
   {
    "fields": {
+    "away": [
+     "St. Augustine",
+     "Sahuaro"
+    ],
+    "date": [
+     "2026-12-04",
+     "2026-12-03"
+    ],
+    "home": [
+     "Sahuaro",
+     "St. Augustine"
+    ],
+    "location": [
+     "Sahuaro High School",
+     "St. Augustine Catholic High School"
+    ],
     "time": [
-     "18:00",
-     "17:00"
+     "17:00",
+     "16:00"
     ]
    },
    "game": {
-    "away": "Cholla",
-    "date": "2026-12-02",
-    "gender": "girls",
-    "home": "Sahuaro",
+    "away": "Sahuaro",
+    "date": "2026-12-03",
+    "gender": "boys",
+    "home": "St. Augustine",
     "level": "Varsity",
-    "location": "Sahuaro High School",
+    "location": "St. Augustine Catholic High School",
     "tags": [
      "Freedom"
     ],
+    "time": "16:00"
+   },
+   "id": "2572420",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "Independence",
+    "date": "2027-01-11",
+    "gender": "girls",
+    "home": "Betty H. Fairfax",
+    "level": "Freshman/Sophomore",
+    "location": "Betty H. Fairfax High School",
+    "tags": [],
+    "time": "18:00"
+   },
+   "id": "2477610",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Sierra Linda",
+    "date": "2027-01-28",
+    "gender": "girls",
+    "home": "Betty H. Fairfax",
+    "level": "Freshman/Sophomore",
+    "location": "Betty H. Fairfax High School",
+    "tags": [],
+    "time": "18:00"
+   },
+   "id": "2483362",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "South Mountain",
+    "date": "2027-02-04",
+    "gender": "girls",
+    "home": "Betty H. Fairfax",
+    "level": "Freshman/Sophomore",
+    "location": "Betty H. Fairfax High School",
+    "tags": [],
+    "time": "15:00"
+   },
+   "id": "2474580",
+   "kind": "added"
+  },
+  {
+   "fields": {
+    "away": [
+     "Cortez",
+     "St. John Paul II"
+    ],
+    "home": [
+     "St. John Paul II",
+     "Cortez"
+    ],
+    "location": [
+     "St. John Paul II Catholic High School",
+     "Cortez High School"
+    ]
+   },
+   "game": {
+    "away": "St. John Paul II",
+    "date": "2026-12-02",
+    "gender": "girls",
+    "home": "Cortez",
+    "level": "JV",
+    "location": "Cortez High School",
+    "tags": [],
     "time": "17:00"
    },
-   "id": "2505702",
+   "id": "2585841",
    "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "Globe",
+    "date": "2026-12-03",
+    "gender": "girls",
+    "home": "Scottsdale Prep",
+    "level": "Varsity",
+    "location": "Scottsdale Preparatory Academy",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2447585",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Arete Prep",
+    "date": "2026-12-07",
+    "gender": "girls",
+    "home": "Scottsdale Prep",
+    "level": "Varsity",
+    "location": "Scottsdale Preparatory Academy",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2447395",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Scottsdale Prep",
+    "date": "2026-12-10",
+    "gender": "girls",
+    "home": "Gilbert Classical",
+    "level": "Varsity",
+    "location": "Gilbert Classical Academy",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2447609",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "San Tan Charter",
+    "date": "2026-12-14",
+    "gender": "girls",
+    "home": "Scottsdale Prep",
+    "level": "Varsity",
+    "location": "Scottsdale Preparatory Academy",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2447529",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Scottsdale Prep",
+    "date": "2027-01-05",
+    "gender": "girls",
+    "home": "Scottsdale Christian",
+    "level": "Varsity",
+    "location": "Scottsdale Christian Academy",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2447440",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Rancho Solano Prep",
+    "date": "2027-01-07",
+    "gender": "girls",
+    "home": "Scottsdale Prep",
+    "level": "Varsity",
+    "location": "Scottsdale Preparatory Academy",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2447453",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Scottsdale Prep",
+    "date": "2027-01-11",
+    "gender": "girls",
+    "home": "Fountain Hills",
+    "level": "Varsity",
+    "location": "Fountain Hills High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2447481",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Chandler Prep",
+    "date": "2027-01-13",
+    "gender": "girls",
+    "home": "Scottsdale Prep",
+    "level": "Varsity",
+    "location": "Scottsdale Preparatory Academy",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2447505",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Glendale Prep",
+    "date": "2027-01-15",
+    "gender": "girls",
+    "home": "Scottsdale Prep",
+    "level": "Varsity",
+    "location": "Scottsdale Preparatory Academy",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "16:00"
+   },
+   "id": "2530116",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Scottsdale Prep",
+    "date": "2027-02-02",
+    "gender": "girls",
+    "home": "ALA - Mesa North",
+    "level": "Varsity",
+    "location": "American Leadership Academy - Mesa North",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2447617",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Cicero Prep",
+    "date": "2027-02-04",
+    "gender": "girls",
+    "home": "Scottsdale Prep",
+    "level": "Varsity",
+    "location": "Scottsdale Preparatory Academy",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2447399",
+   "kind": "added"
   }
  ],
- "run_at": "2026-11-28T16:56:26+00:00"
+ "run_at": "2026-11-29T01:22:21+00:00"
 }

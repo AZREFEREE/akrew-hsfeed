@@ -190,6 +190,36 @@
   },
   {
    "away": {
+    "mascot": "Champions",
+    "name": "Cactus Canyon",
+    "program": "3036",
+    "squad": "frso",
+    "team": "218380"
+   },
+   "date": "2026-11-30",
+   "gender": "boys",
+   "home": {
+    "mascot": "Stampede",
+    "name": "Betty H. Fairfax",
+    "program": "2997",
+    "squad": "frso",
+    "team": "228464"
+   },
+   "id": "2457566",
+   "level": "Freshman/Sophomore",
+   "listed_in": [
+    "5A",
+    "6A"
+   ],
+   "location": "Betty H. Fairfax High School",
+   "page_level": "Freshman/Sophomore",
+   "result": null,
+   "tags": [],
+   "time": "15:00",
+   "time_raw": "3:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Stampede",
     "name": "Betty H. Fairfax",
     "program": "2998",
@@ -5843,20 +5873,20 @@
   },
   {
    "away": {
-    "mascot": "Colts",
-    "name": "Cortez",
-    "program": "1583",
-    "squad": "jv",
-    "team": "217022"
-   },
-   "date": "2026-12-02",
-   "gender": "girls",
-   "home": {
     "mascot": "Lions",
     "name": "St. John Paul II",
     "program": "12296",
     "squad": "jv",
     "team": "212236"
+   },
+   "date": "2026-12-02",
+   "gender": "girls",
+   "home": {
+    "mascot": "Colts",
+    "name": "Cortez",
+    "program": "1583",
+    "squad": "jv",
+    "team": "217022"
    },
    "id": "2585841",
    "level": "JV",
@@ -5864,7 +5894,7 @@
     "3A",
     "4A"
    ],
-   "location": "St. John Paul II Catholic High School",
+   "location": "Cortez High School",
    "page_level": "JV",
    "result": null,
    "tags": [],
@@ -5901,6 +5931,37 @@
    ],
    "time": "18:00",
    "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Tigers",
+    "name": "Globe",
+    "program": "1597",
+    "squad": "varsity",
+    "team": "221286"
+   },
+   "date": "2026-12-03",
+   "gender": "girls",
+   "home": {
+    "mascot": "Spartans",
+    "name": "Scottsdale Prep",
+    "program": "3727",
+    "squad": "varsity",
+    "team": "213372"
+   },
+   "id": "2447585",
+   "level": "Varsity",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Scottsdale Preparatory Academy",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Region"
+   ],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -6897,6 +6958,38 @@
    "tags": [],
    "time": "18:00",
    "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Cougars",
+    "name": "Sahuaro",
+    "program": "400",
+    "squad": "varsity",
+    "team": "216056"
+   },
+   "date": "2026-12-03",
+   "gender": "boys",
+   "home": {
+    "mascot": "Wolves",
+    "name": "St. Augustine",
+    "program": "5445",
+    "squad": "varsity",
+    "team": "230835"
+   },
+   "id": "2572420",
+   "level": "Varsity",
+   "listed_in": [
+    "2A",
+    "4A"
+   ],
+   "location": "St. Augustine Catholic High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -8036,38 +8129,6 @@
   },
   {
    "away": {
-    "mascot": "Wolves",
-    "name": "St. Augustine",
-    "program": "5445",
-    "squad": "varsity",
-    "team": "230835"
-   },
-   "date": "2026-12-04",
-   "gender": "boys",
-   "home": {
-    "mascot": "Cougars",
-    "name": "Sahuaro",
-    "program": "400",
-    "squad": "varsity",
-    "team": "216056"
-   },
-   "id": "2572420",
-   "level": "Varsity",
-   "listed_in": [
-    "2A",
-    "4A"
-   ],
-   "location": "Sahuaro High School",
-   "page_level": "Varsity",
-   "result": null,
-   "tags": [
-    "Freedom"
-   ],
-   "time": "17:00",
-   "time_raw": "5:00 pm"
-  },
-  {
-   "away": {
     "mascot": "Lions",
     "name": "St. John Paul II",
     "program": "12295",
@@ -8590,6 +8651,37 @@
    ],
    "time": "18:00",
    "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Chargers",
+    "name": "Arete Prep",
+    "program": "4003",
+    "squad": "varsity",
+    "team": "214300"
+   },
+   "date": "2026-12-07",
+   "gender": "girls",
+   "home": {
+    "mascot": "Spartans",
+    "name": "Scottsdale Prep",
+    "program": "3727",
+    "squad": "varsity",
+    "team": "213372"
+   },
+   "id": "2447395",
+   "level": "Varsity",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Scottsdale Preparatory Academy",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Region"
+   ],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -20690,6 +20782,35 @@
   },
   {
    "away": {
+    "mascot": "Trojans",
+    "name": "Paradise Valley",
+    "program": "1229",
+    "squad": "frso",
+    "team": "226720"
+   },
+   "date": "2026-12-09",
+   "gender": "boys",
+   "home": {
+    "mascot": "Stampede",
+    "name": "Betty H. Fairfax",
+    "program": "2997",
+    "squad": "frso",
+    "team": "228464"
+   },
+   "id": "2488660",
+   "level": "Freshman/Sophomore",
+   "listed_in": [
+    "5A"
+   ],
+   "location": "Betty H. Fairfax High School",
+   "page_level": "Freshman/Sophomore",
+   "result": null,
+   "tags": [],
+   "time": "15:00",
+   "time_raw": "3:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Owls",
     "name": "Agua Fria",
     "program": "3474",
@@ -22822,6 +22943,37 @@
    ],
    "time": "18:00",
    "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Spartans",
+    "name": "Scottsdale Prep",
+    "program": "3727",
+    "squad": "varsity",
+    "team": "213372"
+   },
+   "date": "2026-12-10",
+   "gender": "girls",
+   "home": {
+    "mascot": "Spartans",
+    "name": "Gilbert Classical",
+    "program": "3713",
+    "squad": "varsity",
+    "team": "226282"
+   },
+   "id": "2447609",
+   "level": "Varsity",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Gilbert Classical Academy",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Region"
+   ],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -29624,6 +29776,37 @@
    ],
    "time": "18:00",
    "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Roadrunners",
+    "name": "San Tan Charter",
+    "program": "12593",
+    "squad": "varsity",
+    "team": "217700"
+   },
+   "date": "2026-12-14",
+   "gender": "girls",
+   "home": {
+    "mascot": "Spartans",
+    "name": "Scottsdale Prep",
+    "program": "3727",
+    "squad": "varsity",
+    "team": "213372"
+   },
+   "id": "2447529",
+   "level": "Varsity",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Scottsdale Preparatory Academy",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Region"
+   ],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -42396,6 +42579,37 @@
   },
   {
    "away": {
+    "mascot": "Spartans",
+    "name": "Scottsdale Prep",
+    "program": "3727",
+    "squad": "varsity",
+    "team": "213372"
+   },
+   "date": "2027-01-05",
+   "gender": "girls",
+   "home": {
+    "mascot": "Eagles",
+    "name": "Scottsdale Christian",
+    "program": "2341",
+    "squad": "varsity",
+    "team": "227526"
+   },
+   "id": "2447440",
+   "level": "Varsity",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Scottsdale Christian Academy",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Region"
+   ],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Centurions",
     "name": "Cicero Prep",
     "program": "11421",
@@ -50759,6 +50973,37 @@
    ],
    "time": "18:00",
    "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Mustangs",
+    "name": "Rancho Solano Prep",
+    "program": "10287",
+    "squad": "varsity",
+    "team": "213330"
+   },
+   "date": "2027-01-07",
+   "gender": "girls",
+   "home": {
+    "mascot": "Spartans",
+    "name": "Scottsdale Prep",
+    "program": "3727",
+    "squad": "varsity",
+    "team": "213372"
+   },
+   "id": "2447453",
+   "level": "Varsity",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Scottsdale Preparatory Academy",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Region"
+   ],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -60389,6 +60634,37 @@
   },
   {
    "away": {
+    "mascot": "Spartans",
+    "name": "Scottsdale Prep",
+    "program": "3727",
+    "squad": "varsity",
+    "team": "213372"
+   },
+   "date": "2027-01-11",
+   "gender": "girls",
+   "home": {
+    "mascot": "Falcons",
+    "name": "Fountain Hills",
+    "program": "1693",
+    "squad": "varsity",
+    "team": "224128"
+   },
+   "id": "2447481",
+   "level": "Varsity",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Fountain Hills High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Region"
+   ],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Eagles",
     "name": "Scottsdale Christian",
     "program": "2340",
@@ -62755,6 +63031,35 @@
   },
   {
    "away": {
+    "mascot": "Stampede",
+    "name": "Betty H. Fairfax",
+    "program": "2997",
+    "squad": "frso",
+    "team": "228464"
+   },
+   "date": "2027-01-11",
+   "gender": "boys",
+   "home": {
+    "mascot": "Patriots",
+    "name": "Independence",
+    "program": "2899",
+    "squad": "frso",
+    "team": "224742"
+   },
+   "id": "2477607",
+   "level": "Freshman/Sophomore",
+   "listed_in": [
+    "5A"
+   ],
+   "location": "Independence High School",
+   "page_level": "Freshman/Sophomore",
+   "result": null,
+   "tags": [],
+   "time": "15:00",
+   "time_raw": "3:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Patriots",
     "name": "Independence",
     "program": "2900",
@@ -62812,6 +63117,35 @@
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Patriots",
+    "name": "Independence",
+    "program": "2900",
+    "squad": "frso",
+    "team": "224748"
+   },
+   "date": "2027-01-11",
+   "gender": "girls",
+   "home": {
+    "mascot": "Stampede",
+    "name": "Betty H. Fairfax",
+    "program": "2998",
+    "squad": "frso",
+    "team": "228470"
+   },
+   "id": "2477610",
+   "level": "Freshman/Sophomore",
+   "listed_in": [
+    "5A"
+   ],
+   "location": "Betty H. Fairfax High School",
+   "page_level": "Freshman/Sophomore",
+   "result": null,
+   "tags": [],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
   },
   {
    "away": {
@@ -67466,6 +67800,37 @@
    ],
    "time": "18:00",
    "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Titans",
+    "name": "Chandler Prep",
+    "program": "3651",
+    "squad": "varsity",
+    "team": "219125"
+   },
+   "date": "2027-01-13",
+   "gender": "girls",
+   "home": {
+    "mascot": "Spartans",
+    "name": "Scottsdale Prep",
+    "program": "3727",
+    "squad": "varsity",
+    "team": "213372"
+   },
+   "id": "2447505",
+   "level": "Varsity",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Scottsdale Preparatory Academy",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Region"
+   ],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -74876,6 +75241,35 @@
   },
   {
    "away": {
+    "mascot": "Stampede",
+    "name": "Betty H. Fairfax",
+    "program": "2997",
+    "squad": "frso",
+    "team": "228464"
+   },
+   "date": "2027-01-14",
+   "gender": "boys",
+   "home": {
+    "mascot": "Hawks",
+    "name": "Buckeye Union",
+    "program": "413",
+    "squad": "frso",
+    "team": "229684"
+   },
+   "id": "2490603",
+   "level": "Freshman/Sophomore",
+   "listed_in": [
+    "5A"
+   ],
+   "location": "Buckeye Union High School",
+   "page_level": "Freshman/Sophomore",
+   "result": null,
+   "tags": [],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Hawks",
     "name": "Buckeye Union",
     "program": "458",
@@ -81007,6 +81401,37 @@
    ],
    "time": "18:00",
    "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Griffins",
+    "name": "Glendale Prep",
+    "program": "4290",
+    "squad": "varsity",
+    "team": "230040"
+   },
+   "date": "2027-01-15",
+   "gender": "girls",
+   "home": {
+    "mascot": "Spartans",
+    "name": "Scottsdale Prep",
+    "program": "3727",
+    "squad": "varsity",
+    "team": "213372"
+   },
+   "id": "2530116",
+   "level": "Varsity",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Scottsdale Preparatory Academy",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -119054,6 +119479,35 @@
   },
   {
    "away": {
+    "mascot": "Stampede",
+    "name": "Betty H. Fairfax",
+    "program": "2997",
+    "squad": "frso",
+    "team": "228464"
+   },
+   "date": "2027-01-28",
+   "gender": "boys",
+   "home": {
+    "mascot": "Bulldogs",
+    "name": "Sierra Linda",
+    "program": "3421",
+    "squad": "frso",
+    "team": "215976"
+   },
+   "id": "2483359",
+   "level": "Freshman/Sophomore",
+   "listed_in": [
+    "5A"
+   ],
+   "location": "Sierra Linda High School",
+   "page_level": "Freshman/Sophomore",
+   "result": null,
+   "tags": [],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Bulldogs",
     "name": "Sierra Linda",
     "program": "3422",
@@ -119111,6 +119565,35 @@
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Bulldogs",
+    "name": "Sierra Linda",
+    "program": "3422",
+    "squad": "frso",
+    "team": "215982"
+   },
+   "date": "2027-01-28",
+   "gender": "girls",
+   "home": {
+    "mascot": "Stampede",
+    "name": "Betty H. Fairfax",
+    "program": "2998",
+    "squad": "frso",
+    "team": "228470"
+   },
+   "id": "2483362",
+   "level": "Freshman/Sophomore",
+   "listed_in": [
+    "5A"
+   ],
+   "location": "Betty H. Fairfax High School",
+   "page_level": "Freshman/Sophomore",
+   "result": null,
+   "tags": [],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
   },
   {
    "away": {
@@ -128669,6 +129152,37 @@
    ],
    "time": "18:00",
    "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Spartans",
+    "name": "Scottsdale Prep",
+    "program": "3727",
+    "squad": "varsity",
+    "team": "213372"
+   },
+   "date": "2027-02-02",
+   "gender": "girls",
+   "home": {
+    "mascot": "Mavericks",
+    "name": "ALA - Mesa North",
+    "program": "14350",
+    "squad": "varsity",
+    "team": "225786"
+   },
+   "id": "2447617",
+   "level": "Varsity",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "American Leadership Academy - Mesa North",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Region"
+   ],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -138395,6 +138909,37 @@
   },
   {
    "away": {
+    "mascot": "Centurions",
+    "name": "Cicero Prep",
+    "program": "11422",
+    "squad": "varsity",
+    "team": "219739"
+   },
+   "date": "2027-02-04",
+   "gender": "girls",
+   "home": {
+    "mascot": "Spartans",
+    "name": "Scottsdale Prep",
+    "program": "3727",
+    "squad": "varsity",
+    "team": "213372"
+   },
+   "id": "2447399",
+   "level": "Varsity",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Scottsdale Preparatory Academy",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Region"
+   ],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Huskies",
     "name": "Horizon",
     "program": "391",
@@ -139180,6 +139725,35 @@
    "tags": [],
    "time": "17:00",
    "time_raw": "5:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Jaguars",
+    "name": "South Mountain",
+    "program": "2143",
+    "squad": "frso",
+    "team": "214748"
+   },
+   "date": "2027-02-04",
+   "gender": "girls",
+   "home": {
+    "mascot": "Stampede",
+    "name": "Betty H. Fairfax",
+    "program": "2998",
+    "squad": "frso",
+    "team": "228470"
+   },
+   "id": "2474580",
+   "level": "Freshman/Sophomore",
+   "listed_in": [
+    "5A"
+   ],
+   "location": "Betty H. Fairfax High School",
+   "page_level": "Freshman/Sophomore",
+   "result": null,
+   "tags": [],
+   "time": "15:00",
+   "time_raw": "3:00 pm"
   },
   {
    "away": {
@@ -142294,5 +142868,5 @@
    ]
   }
  ],
- "updated": "2026-11-28T16:56:26+00:00"
+ "updated": "2026-11-29T01:22:21+00:00"
 }
