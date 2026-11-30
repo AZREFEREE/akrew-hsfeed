@@ -1,4 +1,71 @@
 {
- "changes": [],
- "run_at": "2026-11-29T22:43:22+00:00"
+ "changes": [
+  {
+   "fields": {
+    "time": [
+     "18:00",
+     "18:30"
+    ]
+   },
+   "game": {
+    "away": "Desert View",
+    "date": "2027-01-21",
+    "gender": "boys",
+    "home": "Nogales",
+    "level": "Varsity",
+    "location": "Nogales High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "18:30"
+   },
+   "id": "2467998",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "16:00",
+     "16:30"
+    ]
+   },
+   "game": {
+    "away": "Desert View",
+    "date": "2027-01-21",
+    "gender": "boys",
+    "home": "Nogales",
+    "level": "JV",
+    "location": "Nogales High School",
+    "tags": [],
+    "time": "16:30"
+   },
+   "id": "2467999",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "date": [
+     "2027-01-20",
+     "2027-01-21"
+    ],
+    "time": [
+     "16:00",
+     "15:00"
+    ]
+   },
+   "game": {
+    "away": "Desert View",
+    "date": "2027-01-21",
+    "gender": "boys",
+    "home": "Nogales",
+    "level": "Freshman/Sophomore",
+    "location": "Nogales High School",
+    "tags": [],
+    "time": "15:00"
+   },
+   "id": "2468000",
+   "kind": "changed"
+  }
+ ],
+ "run_at": "2026-11-30T08:36:51+00:00"
 }

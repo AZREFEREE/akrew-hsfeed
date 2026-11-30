@@ -90100,35 +90100,6 @@
   },
   {
    "away": {
-    "mascot": "Jaguars",
-    "name": "Desert View",
-    "program": "2858",
-    "squad": "frso",
-    "team": "225970"
-   },
-   "date": "2027-01-20",
-   "gender": "boys",
-   "home": {
-    "mascot": "Apaches",
-    "name": "Nogales",
-    "program": "404",
-    "squad": "frso",
-    "team": "227024"
-   },
-   "id": "2468000",
-   "level": "Freshman/Sophomore",
-   "listed_in": [
-    "5A"
-   ],
-   "location": "Nogales High School",
-   "page_level": "Freshman/Sophomore",
-   "result": null,
-   "tags": [],
-   "time": "16:00",
-   "time_raw": "4:00 pm"
-  },
-  {
-   "away": {
     "mascot": "Demons",
     "name": "Greenway",
     "program": "2265",
@@ -93901,8 +93872,8 @@
    "tags": [
     "Region"
    ],
-   "time": "18:00",
-   "time_raw": "6:00 pm"
+   "time": "18:30",
+   "time_raw": "6:30 pm"
   },
   {
    "away": {
@@ -93930,8 +93901,37 @@
    "page_level": "JV",
    "result": null,
    "tags": [],
-   "time": "16:00",
-   "time_raw": "4:00 pm"
+   "time": "16:30",
+   "time_raw": "4:30 pm"
+  },
+  {
+   "away": {
+    "mascot": "Jaguars",
+    "name": "Desert View",
+    "program": "2858",
+    "squad": "frso",
+    "team": "225970"
+   },
+   "date": "2027-01-21",
+   "gender": "boys",
+   "home": {
+    "mascot": "Apaches",
+    "name": "Nogales",
+    "program": "404",
+    "squad": "frso",
+    "team": "227024"
+   },
+   "id": "2468000",
+   "level": "Freshman/Sophomore",
+   "listed_in": [
+    "5A"
+   ],
+   "location": "Nogales High School",
+   "page_level": "Freshman/Sophomore",
+   "result": null,
+   "tags": [],
+   "time": "15:00",
+   "time_raw": "3:00 pm"
   },
   {
    "away": {
@@ -142868,5 +142868,5 @@
    ]
   }
  ],
- "updated": "2026-11-29T22:43:22+00:00"
+ "updated": "2026-11-30T08:36:51+00:00"
 }
