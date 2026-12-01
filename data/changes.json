@@ -1,52 +1,852 @@
 {
  "changes": [
   {
+   "game": {
+    "away": "Chandler",
+    "date": "2026-12-10",
+    "gender": "boys",
+    "home": "Red Mountain",
+    "level": "Freshman/Sophomore",
+    "location": "Red Mountain High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2586989",
+   "kind": "added"
+  },
+  {
    "fields": {
+    "date": [
+     "2026-12-17",
+     "2026-12-16"
+    ],
     "time": [
      "18:00",
-     "18:30"
+     "16:00"
     ]
    },
    "game": {
-    "away": "Desert View",
-    "date": "2027-01-21",
+    "away": "Tolleson Union",
+    "date": "2026-12-16",
     "gender": "boys",
-    "home": "Nogales",
+    "home": "Alhambra",
+    "level": "Freshman/Sophomore",
+    "location": "Alhambra High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2459538",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "19:00",
+     "18:00"
+    ]
+   },
+   "game": {
+    "away": "Paradise Valley",
+    "date": "2026-12-09",
+    "gender": "boys",
+    "home": "Betty H. Fairfax",
     "level": "Varsity",
-    "location": "Nogales High School",
+    "location": "Betty H. Fairfax High School",
     "tags": [
      "Region"
     ],
-    "time": "18:30"
+    "time": "18:00"
    },
-   "id": "2467998",
+   "id": "2488658",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "18:00",
+     "17:00"
+    ]
+   },
+   "game": {
+    "away": "Buckeye Union",
+    "date": "2026-12-10",
+    "gender": "boys",
+    "home": "Central",
+    "level": "Varsity",
+    "location": "Central High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "17:00"
+   },
+   "id": "2488618",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "North",
+    "date": "2026-12-14",
+    "gender": "boys",
+    "home": "Centennial",
+    "level": "Varsity",
+    "location": "Centennial High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2585962",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Sunrise Mountain",
+    "date": "2026-12-14",
+    "gender": "boys",
+    "home": "Metro Tech",
+    "level": "Varsity",
+    "location": "Metro Tech High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2585960",
+   "kind": "added"
+  },
+  {
+   "fields": {
+    "time": [
+     "19:00",
+     "18:00"
+    ]
+   },
+   "game": {
+    "away": "Betty H. Fairfax",
+    "date": "2027-01-11",
+    "gender": "boys",
+    "home": "Independence",
+    "level": "Varsity",
+    "location": "Independence High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2477605",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "date": [
+     "2027-01-19",
+     "2027-01-18"
+    ]
+   },
+   "game": {
+    "away": "Maricopa",
+    "date": "2027-01-18",
+    "gender": "boys",
+    "home": "Betty H. Fairfax",
+    "level": "Varsity",
+    "location": "Betty H. Fairfax High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2488676",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "18:00",
+     "17:00"
+    ]
+   },
+   "game": {
+    "away": "Betty H. Fairfax",
+    "date": "2027-02-02",
+    "gender": "boys",
+    "home": "Central",
+    "level": "Varsity",
+    "location": "Central High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "17:00"
+   },
+   "id": "2488650",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "17:00",
+     "16:00"
+    ]
+   },
+   "game": {
+    "away": "Paradise Valley",
+    "date": "2026-12-09",
+    "gender": "boys",
+    "home": "Betty H. Fairfax",
+    "level": "JV",
+    "location": "Betty H. Fairfax High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2488659",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "North",
+    "date": "2026-12-14",
+    "gender": "boys",
+    "home": "Centennial",
+    "level": "JV",
+    "location": "Centennial High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2585963",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Sunrise Mountain",
+    "date": "2026-12-14",
+    "gender": "boys",
+    "home": "Metro Tech",
+    "level": "JV",
+    "location": "Metro Tech High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2585961",
+   "kind": "added"
+  },
+  {
+   "fields": {
+    "time": [
+     "17:00",
+     "16:00"
+    ]
+   },
+   "game": {
+    "away": "Betty H. Fairfax",
+    "date": "2027-01-11",
+    "gender": "boys",
+    "home": "Independence",
+    "level": "JV",
+    "location": "Independence High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2477606",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "date": [
+     "2027-01-19",
+     "2027-01-18"
+    ]
+   },
+   "game": {
+    "away": "Maricopa",
+    "date": "2027-01-18",
+    "gender": "boys",
+    "home": "Betty H. Fairfax",
+    "level": "JV",
+    "location": "Betty H. Fairfax High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2488677",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "away": [
+     "Crismon",
+     "Goodyear"
+    ],
+    "date": [
+     "2026-12-03",
+     "2026-12-17"
+    ],
+    "home": [
+     "Goodyear",
+     "Crismon"
+    ],
+    "location": [
+     "Goodyear High School",
+     "Crismon High School"
+    ]
+   },
+   "game": {
+    "away": "Goodyear",
+    "date": "2026-12-17",
+    "gender": "boys",
+    "home": "Crismon",
+    "level": "Varsity",
+    "location": "Crismon High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2483784",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "date": [
+     "2026-12-12",
+     "2026-12-10"
+    ]
+   },
+   "game": {
+    "away": "ALA - Ironwood",
+    "date": "2026-12-10",
+    "gender": "boys",
+    "home": "Crismon",
+    "level": "Freshman/Sophomore",
+    "location": "Crismon High School",
+    "tags": [],
+    "time": "17:00"
+   },
+   "id": "2579429",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "away": [
+     "Crismon",
+     "Goodyear"
+    ],
+    "date": [
+     "2026-12-03",
+     "2026-12-17"
+    ],
+    "home": [
+     "Goodyear",
+     "Crismon"
+    ],
+    "location": [
+     "Goodyear High School",
+     "Crismon High School"
+    ]
+   },
+   "game": {
+    "away": "Goodyear",
+    "date": "2026-12-17",
+    "gender": "boys",
+    "home": "Crismon",
+    "level": "JV",
+    "location": "Crismon High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2483786",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "location": [
+     "Heritage Academy Gateway",
+     "Arizona Athletic Grounds"
+    ]
+   },
+   "game": {
+    "away": "Valley Christian",
+    "date": "2027-01-11",
+    "gender": "boys",
+    "home": "Heritage Acad Gateway",
+    "level": "Varsity",
+    "location": "Arizona Athletic Grounds",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2532897",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "location": [
+     "Heritage Academy Gateway",
+     "Arizona Athletic Grounds"
+    ]
+   },
+   "game": {
+    "away": "San Tan Foothills",
+    "date": "2027-01-19",
+    "gender": "boys",
+    "home": "Heritage Acad Gateway",
+    "level": "Varsity",
+    "location": "Arizona Athletic Grounds",
+    "tags": [
+     "Region"
+    ],
+    "time": "18:00"
+   },
+   "id": "2522236",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "location": [
+     "Kingman Academy High School",
+     "Kingman High School"
+    ]
+   },
+   "game": {
+    "away": "Maryvale Prep",
+    "date": "2026-12-01",
+    "gender": "boys",
+    "home": "Kingman Academy",
+    "level": "Varsity",
+    "location": "Kingman High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "18:00"
+   },
+   "id": "2448998",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "18:00",
+     "15:45"
+    ]
+   },
+   "game": {
+    "away": "Sedona Red Rock",
+    "date": "2026-12-07",
+    "gender": "boys",
+    "home": "Horizon Honors",
+    "level": "Varsity",
+    "location": "Pecos Park",
+    "tags": [
+     "Region"
+    ],
+    "time": "15:45"
+   },
+   "id": "2440176",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "location": [
+     "Kingman Academy High School",
+     "Kingman High School"
+    ]
+   },
+   "game": {
+    "away": "Mohave Accelerated",
+    "date": "2027-01-05",
+    "gender": "boys",
+    "home": "Kingman Academy",
+    "level": "Varsity",
+    "location": "Kingman High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "18:00"
+   },
+   "id": "2448954",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "location": [
+     "Kingman Academy High School",
+     "Kingman High School"
+    ]
+   },
+   "game": {
+    "away": "Wickenburg",
+    "date": "2027-01-07",
+    "gender": "boys",
+    "home": "Kingman Academy",
+    "level": "Varsity",
+    "location": "Kingman High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "18:00"
+   },
+   "id": "2448958",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "location": [
+     "Kingman Academy High School",
+     "Kingman High School"
+    ]
+   },
+   "game": {
+    "away": "Parker",
+    "date": "2027-01-21",
+    "gender": "boys",
+    "home": "Kingman Academy",
+    "level": "Varsity",
+    "location": "Kingman High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "18:00"
+   },
+   "id": "2448970",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "Glendale Prep",
+    "date": "2027-01-22",
+    "gender": "boys",
+    "home": "San Tan Charter",
+    "level": "Varsity",
+    "location": "San Tan Charter High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2586030",
+   "kind": "added"
+  },
+  {
+   "fields": {
+    "location": [
+     "Kingman Academy High School",
+     "Kingman High School"
+    ]
+   },
+   "game": {
+    "away": "Glendale Prep",
+    "date": "2027-01-29",
+    "gender": "boys",
+    "home": "Kingman Academy",
+    "level": "Varsity",
+    "location": "Kingman High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "18:00"
+   },
+   "id": "2448910",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "19:00",
+     "17:30"
+    ]
+   },
+   "game": {
+    "away": "Williams Field",
+    "date": "2026-12-09",
+    "gender": "girls",
+    "home": "Hamilton",
+    "level": "Varsity",
+    "location": "Hamilton High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "17:30"
+   },
+   "id": "2464344",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "date": [
+     "2027-01-06",
+     "2027-01-05"
+    ],
+    "time": [
+     "18:00",
+     "19:00"
+    ]
+   },
+   "game": {
+    "away": "Chaparral",
+    "date": "2027-01-05",
+    "gender": "girls",
+    "home": "Desert Vista",
+    "level": "Varsity",
+    "location": "Desert Vista High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "19:00"
+   },
+   "id": "2463868",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "17:00",
+     "15:30"
+    ]
+   },
+   "game": {
+    "away": "Williams Field",
+    "date": "2026-12-09",
+    "gender": "girls",
+    "home": "Hamilton",
+    "level": "JV",
+    "location": "Hamilton High School",
+    "tags": [],
+    "time": "15:30"
+   },
+   "id": "2464345",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "date": [
+     "2027-01-06",
+     "2027-01-05"
+    ],
+    "time": [
+     "16:00",
+     "17:00"
+    ]
+   },
+   "game": {
+    "away": "Chaparral",
+    "date": "2027-01-05",
+    "gender": "girls",
+    "home": "Desert Vista",
+    "level": "JV",
+    "location": "Desert Vista High School",
+    "tags": [],
+    "time": "17:00"
+   },
+   "id": "2463869",
    "kind": "changed"
   },
   {
    "fields": {
     "time": [
      "16:00",
-     "16:30"
+     "17:00"
     ]
    },
    "game": {
-    "away": "Desert View",
-    "date": "2027-01-21",
-    "gender": "boys",
-    "home": "Nogales",
-    "level": "JV",
-    "location": "Nogales High School",
+    "away": "AZ College Prep",
+    "date": "2027-01-18",
+    "gender": "girls",
+    "home": "Chaparral",
+    "level": "Freshman/Sophomore",
+    "location": "Chaparral High School",
     "tags": [],
-    "time": "16:30"
+    "time": "17:00"
    },
-   "id": "2467999",
+   "id": "2575310",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "Red Mountain",
+    "date": "2027-02-04",
+    "gender": "girls",
+    "home": "Desert Vista",
+    "level": "Freshman/Sophomore",
+    "location": "Desert Vista High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2586973",
+   "kind": "added"
+  },
+  {
+   "fields": {
+    "time": [
+     "16:00",
+     "17:00"
+    ]
+   },
+   "game": {
+    "away": "Xavier Prep",
+    "date": "2026-12-08",
+    "gender": "girls",
+    "home": "Chaparral",
+    "level": "Freshman/Sophomore",
+    "location": "Chaparral High School",
+    "tags": [],
+    "time": "17:00"
+   },
+   "id": "2575313",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "Chaparral",
+    "date": "2027-01-05",
+    "gender": "girls",
+    "home": "Desert Vista",
+    "level": "Freshman/Sophomore",
+    "location": "Desert Vista High School",
+    "tags": [],
+    "time": "15:00"
+   },
+   "id": "2586575",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "San Miguel",
+    "date": "2027-01-22",
+    "gender": "girls",
+    "home": "Cholla",
+    "level": "Varsity",
+    "location": "Cholla High Magnet School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2586573",
+   "kind": "added"
+  },
+  {
+   "fields": {
+    "time": [
+     "18:00",
+     "17:00"
+    ]
+   },
+   "game": {
+    "away": "Shadow Mountain",
+    "date": "2026-12-01",
+    "gender": "girls",
+    "home": "St. Mary's",
+    "level": "Varsity",
+    "location": "Monterey Park",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "17:00"
+   },
+   "id": "2476999",
    "kind": "changed"
   },
   {
    "fields": {
-    "date": [
-     "2027-01-20",
-     "2027-01-21"
+    "away": [
+     "Douglas",
+     "Empire"
+    ],
+    "home": [
+     "Empire",
+     "Douglas"
+    ],
+    "location": [
+     "Empire High School",
+     "Douglas High School"
+    ],
+    "time": [
+     "18:00",
+     "16:00"
+    ]
+   },
+   "game": {
+    "away": "Empire",
+    "date": "2026-12-02",
+    "gender": "girls",
+    "home": "Douglas",
+    "level": "Varsity",
+    "location": "Douglas High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "16:00"
+   },
+   "id": "2515185",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "16:00",
+     "18:00"
+    ]
+   },
+   "game": {
+    "away": "Cactus",
+    "date": "2026-12-09",
+    "gender": "girls",
+    "home": "Glendale",
+    "level": "Varsity",
+    "location": "Glendale High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2480871",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "18:00",
+     "16:00"
+    ]
+   },
+   "game": {
+    "away": "Moon Valley",
+    "date": "2027-01-20",
+    "gender": "girls",
+    "home": "Tempe",
+    "level": "Varsity",
+    "location": "Tempe High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2485740",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "17:00",
+     "16:00"
+    ]
+   },
+   "game": {
+    "away": "St. John Paul II",
+    "date": "2026-12-02",
+    "gender": "girls",
+    "home": "Cortez",
+    "level": "JV",
+    "location": "Cortez High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2585841",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "location": [
+     "American Leadership Academy - QC",
+     "Benjamin Franklin High School"
     ],
     "time": [
      "16:00",
@@ -54,18 +854,302 @@
     ]
    },
    "game": {
-    "away": "Desert View",
-    "date": "2027-01-21",
-    "gender": "boys",
-    "home": "Nogales",
-    "level": "Freshman/Sophomore",
-    "location": "Nogales High School",
+    "away": "ALA - QC",
+    "date": "2027-01-07",
+    "gender": "girls",
+    "home": "Benjamin Franklin",
+    "level": "JV",
+    "location": "Benjamin Franklin High School",
     "tags": [],
     "time": "15:00"
    },
-   "id": "2468000",
+   "id": "2537966",
    "kind": "changed"
+  },
+  {
+   "fields": {
+    "location": [
+     "Heritage Academy Gateway",
+     "Arizona Athletic Grounds"
+    ],
+    "time": [
+     "16:00",
+     "18:00"
+    ]
+   },
+   "game": {
+    "away": "Valley Christian",
+    "date": "2027-01-11",
+    "gender": "girls",
+    "home": "Heritage Acad Gateway",
+    "level": "Varsity",
+    "location": "Arizona Athletic Grounds",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2532898",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "location": [
+     "Heritage Academy Gateway",
+     "Arizona Athletic Grounds"
+    ],
+    "time": [
+     "16:00",
+     "18:00"
+    ]
+   },
+   "game": {
+    "away": "San Tan Foothills",
+    "date": "2027-01-19",
+    "gender": "girls",
+    "home": "Heritage Acad Gateway",
+    "level": "Varsity",
+    "location": "Arizona Athletic Grounds",
+    "tags": [
+     "Region"
+    ],
+    "time": "18:00"
+   },
+   "id": "2522237",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "location": [
+     "Kingman Academy High School",
+     "Kingman High School"
+    ]
+   },
+   "game": {
+    "away": "Maryvale Prep",
+    "date": "2026-12-01",
+    "gender": "girls",
+    "home": "Kingman Academy",
+    "level": "Varsity",
+    "location": "Kingman High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2448999",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "location": [
+     "Kingman Academy High School",
+     "Kingman High School"
+    ]
+   },
+   "game": {
+    "away": "San Miguel",
+    "date": "2026-12-18",
+    "gender": "girls",
+    "home": "Kingman Academy",
+    "level": "Varsity",
+    "location": "Kingman High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "13:00"
+   },
+   "id": "2530491",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "location": [
+     "Kingman Academy High School",
+     "Kingman High School"
+    ]
+   },
+   "game": {
+    "away": "Mohave Accelerated",
+    "date": "2027-01-05",
+    "gender": "girls",
+    "home": "Kingman Academy",
+    "level": "Varsity",
+    "location": "Kingman High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2448955",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "location": [
+     "Kingman Academy High School",
+     "Kingman High School"
+    ]
+   },
+   "game": {
+    "away": "Wickenburg",
+    "date": "2027-01-07",
+    "gender": "girls",
+    "home": "Kingman Academy",
+    "level": "Varsity",
+    "location": "Kingman High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2448959",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "date": [
+     "2027-01-11",
+     "2027-01-12"
+    ],
+    "time": [
+     "18:00",
+     "15:45"
+    ]
+   },
+   "game": {
+    "away": "Heritage Acad Laveen",
+    "date": "2027-01-12",
+    "gender": "girls",
+    "home": "Horizon Honors",
+    "level": "Varsity",
+    "location": "Pecos Park",
+    "tags": [
+     "Region"
+    ],
+    "time": "15:45"
+   },
+   "id": "2440344",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "location": [
+     "Kingman Academy High School",
+     "Kingman High School"
+    ]
+   },
+   "game": {
+    "away": "Parker",
+    "date": "2027-01-21",
+    "gender": "girls",
+    "home": "Kingman Academy",
+    "level": "Varsity",
+    "location": "Kingman High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2448971",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "Glendale Prep",
+    "date": "2027-01-22",
+    "gender": "girls",
+    "home": "San Tan Charter",
+    "level": "Varsity",
+    "location": "San Tan Charter High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "16:00"
+   },
+   "id": "2586031",
+   "kind": "added"
+  },
+  {
+   "fields": {
+    "location": [
+     "Kingman Academy High School",
+     "Kingman High School"
+    ]
+   },
+   "game": {
+    "away": "Glendale Prep",
+    "date": "2027-01-29",
+    "gender": "girls",
+    "home": "Kingman Academy",
+    "level": "Varsity",
+    "location": "Kingman High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2448911",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "Empire",
+    "date": "2026-12-02",
+    "gender": "boys",
+    "home": "Douglas",
+    "level": "JV",
+    "location": "Douglas High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2515184",
+   "kind": "removed"
+  },
+  {
+   "game": {
+    "away": "Douglas",
+    "date": "2026-12-02",
+    "gender": "girls",
+    "home": "Empire",
+    "level": "JV",
+    "location": "Empire High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2574063",
+   "kind": "removed"
+  },
+  {
+   "game": {
+    "away": "North",
+    "date": "2026-12-15",
+    "gender": "boys",
+    "home": "Metro Tech",
+    "level": "Varsity",
+    "location": "Metro Tech High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2480771",
+   "kind": "removed"
+  },
+  {
+   "game": {
+    "away": "North",
+    "date": "2026-12-15",
+    "gender": "boys",
+    "home": "Metro Tech",
+    "level": "JV",
+    "location": "Metro Tech High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2480772",
+   "kind": "removed"
   }
  ],
- "run_at": "2026-11-30T08:36:51+00:00"
+ "run_at": "2026-12-01T02:27:06+00:00"
 }

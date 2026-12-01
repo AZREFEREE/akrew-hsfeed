@@ -2734,13 +2734,13 @@
    "venue": "Kingman High School"
   },
   {
-   "area_suggested": "",
+   "area_suggested": "Outlying",
    "class": "2A",
    "class_boys": "2A",
    "class_girls": "2A",
    "key": "kingman academy",
-   "lat": null,
-   "lon": null,
+   "lat": 35.2235942,
+   "lon": -114.0280521,
    "mascot": "Tigers",
    "program_boys": "9175",
    "program_girls": "9176",
@@ -2756,7 +2756,7 @@
      "varsity": "211846"
     }
    },
-   "venue": "Kingman Academy High School"
+   "venue": "Kingman High School"
   },
   {
    "area_suggested": "Outlying",
@@ -5796,5 +5796,5 @@
    "venue": "Yuma Catholic"
   }
  ],
- "updated": "2026-11-30T08:36:51+00:00"
+ "updated": "2026-12-01T02:27:06+00:00"
 }
