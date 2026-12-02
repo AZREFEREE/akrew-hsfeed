@@ -3286,7 +3286,6 @@
    "school": "Mohave",
    "teams": {
     "boys": {
-     "jv": "218720",
      "varsity": "218718"
     },
     "girls": {
@@ -3411,6 +3410,7 @@
    "school": "Mountain Ridge",
    "teams": {
     "boys": {
+     "freshman-sophomore": "236392",
      "jv": "219209",
      "jv-2": "219211",
      "varsity": "219207"
@@ -5796,5 +5796,5 @@
    "venue": "Yuma Catholic"
   }
  ],
- "updated": "2026-12-01T22:46:40+00:00"
+ "updated": "2026-12-02T21:41:19+00:00"
 }
