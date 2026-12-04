@@ -1,6 +1,286 @@
 {
  "changes": [
   {
+   "fields": {
+    "time": [
+     "18:00",
+     "19:00"
+    ]
+   },
+   "game": {
+    "away": "Sunnyside",
+    "date": "2027-01-26",
+    "gender": "boys",
+    "home": "Higley",
+    "level": "Varsity",
+    "location": "Higley High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "19:00"
+   },
+   "id": "2465564",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "date": [
+     "2026-12-16",
+     "2027-02-01"
+    ]
+   },
+   "game": {
+    "away": "Kofa",
+    "date": "2027-02-01",
+    "gender": "boys",
+    "home": "Cibola",
+    "level": "Varsity",
+    "location": "Cibola High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2464530",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "16:00",
+     "17:00"
+    ]
+   },
+   "game": {
+    "away": "Sunnyside",
+    "date": "2027-01-26",
+    "gender": "boys",
+    "home": "Higley",
+    "level": "JV",
+    "location": "Higley High School",
+    "tags": [],
+    "time": "17:00"
+   },
+   "id": "2465565",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "date": [
+     "2026-12-16",
+     "2027-02-01"
+    ]
+   },
+   "game": {
+    "away": "Kofa",
+    "date": "2027-02-01",
+    "gender": "boys",
+    "home": "Cibola",
+    "level": "JV",
+    "location": "Cibola High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2464531",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "away": [
+     "Higley",
+     "Sunnyside"
+    ],
+    "home": [
+     "Sunnyside",
+     "Higley"
+    ],
+    "location": [
+     "Sunnyside High School",
+     "Higley High School"
+    ]
+   },
+   "game": {
+    "away": "Sunnyside",
+    "date": "2027-01-26",
+    "gender": "boys",
+    "home": "Higley",
+    "level": "Freshman/Sophomore",
+    "location": "Higley High School",
+    "tags": [],
+    "time": "15:00"
+   },
+   "id": "2589775",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "McClintock",
+    "date": "2026-12-07",
+    "gender": "boys",
+    "home": "Skyline",
+    "level": "Varsity",
+    "location": "Skyline High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "18:00"
+   },
+   "id": "2590107",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Cholla",
+    "date": "2026-12-15",
+    "gender": "boys",
+    "home": "Catalina",
+    "level": "Varsity",
+    "location": "Catalina Magnet High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2590300",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "McClintock",
+    "date": "2026-12-07",
+    "gender": "boys",
+    "home": "Skyline",
+    "level": "JV",
+    "location": "Skyline High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2590108",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Cholla",
+    "date": "2026-12-15",
+    "gender": "boys",
+    "home": "Catalina",
+    "level": "JV",
+    "location": "Catalina Magnet High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2590301",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Douglas",
+    "date": "2027-01-05",
+    "gender": "boys",
+    "home": "Canyon Del Oro",
+    "level": "Freshman/Sophomore",
+    "location": "Canyon Del Oro High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2590371",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Highland Prep",
+    "date": "2027-01-08",
+    "gender": "boys",
+    "home": "Yuma",
+    "level": "Varsity",
+    "location": "Yuma High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "16:00"
+   },
+   "id": "2590298",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "ALA - Anthem South",
+    "date": "2027-01-18",
+    "gender": "boys",
+    "home": "Fountain Hills",
+    "level": "Varsity",
+    "location": "Fountain Hills High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2590372",
+   "kind": "added"
+  },
+  {
+   "fields": {
+    "date": [
+     "2026-12-16",
+     "2027-02-01"
+    ]
+   },
+   "game": {
+    "away": "Cibola",
+    "date": "2027-02-01",
+    "gender": "girls",
+    "home": "Kofa",
+    "level": "Varsity",
+    "location": "Kofa High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2464533",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "16:00",
+     "15:00"
+    ]
+   },
+   "game": {
+    "away": "Red Mountain",
+    "date": "2027-01-08",
+    "gender": "girls",
+    "home": "Trevor G. Browne",
+    "level": "Freshman/Sophomore",
+    "location": "Trevor G. Browne High School",
+    "tags": [],
+    "time": "15:00"
+   },
+   "id": "2464591",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "16:00",
+     "17:00"
+    ]
+   },
+   "game": {
+    "away": "Red Mountain",
+    "date": "2027-01-08",
+    "gender": "girls",
+    "home": "Trevor G. Browne",
+    "level": "JV",
+    "location": "Trevor G. Browne High School",
+    "tags": [],
+    "time": "17:00"
+   },
+   "id": "2464590",
+   "kind": "changed"
+  },
+  {
    "game": {
     "away": "Desert Vista",
     "date": "2027-01-13",
@@ -12,8 +292,104 @@
     "time": "17:00"
    },
    "id": "2465206",
+   "kind": "added"
+  },
+  {
+   "fields": {
+    "date": [
+     "2026-12-16",
+     "2027-02-01"
+    ]
+   },
+   "game": {
+    "away": "Cibola",
+    "date": "2027-02-01",
+    "gender": "girls",
+    "home": "Kofa",
+    "level": "JV",
+    "location": "Kofa High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2464534",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "ALA - Ironwood",
+    "date": "2027-01-20",
+    "gender": "girls",
+    "home": "Combs",
+    "level": "JV",
+    "location": "Combs High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2590364",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Highland Prep",
+    "date": "2027-01-08",
+    "gender": "girls",
+    "home": "Yuma",
+    "level": "Varsity",
+    "location": "Yuma High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2590299",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Glendale Prep",
+    "date": "2027-01-15",
+    "gender": "girls",
+    "home": "Arete Prep",
+    "level": "Varsity",
+    "location": "Arete Preparatory Academy",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2590389",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Douglas",
+    "date": "2026-12-04",
+    "gender": "girls",
+    "home": "Nogales",
+    "level": "Varsity",
+    "location": "Nogales High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2515128",
+   "kind": "removed"
+  },
+  {
+   "game": {
+    "away": "Douglas",
+    "date": "2026-12-04",
+    "gender": "girls",
+    "home": "Nogales",
+    "level": "JV",
+    "location": "Nogales High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2515129",
    "kind": "removed"
   }
  ],
- "run_at": "2026-12-04T13:54:38+00:00"
+ "run_at": "2026-12-04T23:19:19+00:00"
 }

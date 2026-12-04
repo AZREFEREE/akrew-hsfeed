@@ -2560,6 +2560,130 @@
   },
   {
    "away": {
+    "mascot": "Toros",
+    "name": "Somerton",
+    "program": "13779",
+    "squad": "varsity",
+    "team": "221454"
+   },
+   "date": "2026-12-01",
+   "gender": "boys",
+   "home": {
+    "mascot": "Raiders",
+    "name": "Cibola",
+    "program": "383",
+    "squad": "varsity",
+    "team": "217242"
+   },
+   "id": "2463890",
+   "level": "Varsity",
+   "listed_in": [
+    "4A",
+    "6A"
+   ],
+   "location": "Cibola High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Toros",
+    "name": "Somerton",
+    "program": "13779",
+    "squad": "jv",
+    "team": "221452"
+   },
+   "date": "2026-12-01",
+   "gender": "boys",
+   "home": {
+    "mascot": "Raiders",
+    "name": "Cibola",
+    "program": "383",
+    "squad": "jv",
+    "team": "217244"
+   },
+   "id": "2463891",
+   "level": "JV",
+   "listed_in": [
+    "4A",
+    "6A"
+   ],
+   "location": "Cibola High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Raiders",
+    "name": "Cibola",
+    "program": "428",
+    "squad": "varsity",
+    "team": "217252"
+   },
+   "date": "2026-12-01",
+   "gender": "girls",
+   "home": {
+    "mascot": "Toros",
+    "name": "Somerton",
+    "program": "13780",
+    "squad": "varsity",
+    "team": "221458"
+   },
+   "id": "2463892",
+   "level": "Varsity",
+   "listed_in": [
+    "4A",
+    "6A"
+   ],
+   "location": "Somerton High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Raiders",
+    "name": "Cibola",
+    "program": "428",
+    "squad": "jv",
+    "team": "217254"
+   },
+   "date": "2026-12-01",
+   "gender": "girls",
+   "home": {
+    "mascot": "Toros",
+    "name": "Somerton",
+    "program": "13780",
+    "squad": "jv",
+    "team": "221456"
+   },
+   "id": "2463893",
+   "level": "JV",
+   "listed_in": [
+    "4A",
+    "6A"
+   ],
+   "location": "Somerton High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Cardinals",
     "name": "Glendale",
     "program": "2245",
@@ -4199,66 +4323,6 @@
   },
   {
    "away": {
-    "mascot": "Chargers",
-    "name": "McClintock",
-    "program": "2818",
-    "squad": "varsity",
-    "team": "223770"
-   },
-   "date": "2026-12-02",
-   "gender": "boys",
-   "home": {
-    "mascot": "Coyotes",
-    "name": "Skyline",
-    "program": "2101",
-    "squad": "varsity",
-    "team": "221366"
-   },
-   "id": "2474254",
-   "level": "Varsity",
-   "listed_in": [
-    "5A"
-   ],
-   "location": "Skyline High School",
-   "page_level": "Varsity",
-   "result": null,
-   "tags": [
-    "Region"
-   ],
-   "time": "18:00",
-   "time_raw": "6:00 pm"
-  },
-  {
-   "away": {
-    "mascot": "Chargers",
-    "name": "McClintock",
-    "program": "2818",
-    "squad": "jv",
-    "team": "223772"
-   },
-   "date": "2026-12-02",
-   "gender": "boys",
-   "home": {
-    "mascot": "Coyotes",
-    "name": "Skyline",
-    "program": "2101",
-    "squad": "jv",
-    "team": "221368"
-   },
-   "id": "2474255",
-   "level": "JV",
-   "listed_in": [
-    "5A"
-   ],
-   "location": "Skyline High School",
-   "page_level": "JV",
-   "result": null,
-   "tags": [],
-   "time": "16:00",
-   "time_raw": "4:00 pm"
-  },
-  {
-   "away": {
     "mascot": "Jaguars",
     "name": "South Mountain",
     "program": "2142",
@@ -5591,7 +5655,7 @@
    ],
    "location": "Greenway High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "4-0",
    "tags": [
     "Freedom"
    ],
@@ -5651,7 +5715,7 @@
    ],
    "location": "Poston Butte High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "1-0",
    "tags": [
     "Freedom"
    ],
@@ -5742,7 +5806,7 @@
    ],
    "location": "Mesquite High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "1-3",
    "tags": [
     "Freedom"
    ],
@@ -5924,7 +5988,7 @@
    ],
    "location": "Tempe High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "8-0",
    "tags": [
     "Freedom"
    ],
@@ -5984,7 +6048,7 @@
    ],
    "location": "American Leadership Academy - QC",
    "page_level": "Varsity",
-   "result": null,
+   "result": "3-0",
    "tags": [
     "Freedom"
    ],
@@ -6871,68 +6935,6 @@
    ],
    "time": "18:00",
    "time_raw": "6:00 pm"
-  },
-  {
-   "away": {
-    "mascot": "Bulldogs",
-    "name": "Douglas",
-    "program": "989",
-    "squad": "varsity",
-    "team": "214416"
-   },
-   "date": "2026-12-04",
-   "gender": "girls",
-   "home": {
-    "mascot": "Apaches",
-    "name": "Nogales",
-    "program": "449",
-    "squad": "varsity",
-    "team": "227026"
-   },
-   "id": "2515128",
-   "level": "Varsity",
-   "listed_in": [
-    "4A",
-    "5A"
-   ],
-   "location": "Nogales High School",
-   "page_level": "Varsity",
-   "result": null,
-   "tags": [
-    "Freedom"
-   ],
-   "time": "18:00",
-   "time_raw": "6:00 pm"
-  },
-  {
-   "away": {
-    "mascot": "Bulldogs",
-    "name": "Douglas",
-    "program": "989",
-    "squad": "jv",
-    "team": "214418"
-   },
-   "date": "2026-12-04",
-   "gender": "girls",
-   "home": {
-    "mascot": "Apaches",
-    "name": "Nogales",
-    "program": "449",
-    "squad": "jv",
-    "team": "227028"
-   },
-   "id": "2515129",
-   "level": "JV",
-   "listed_in": [
-    "4A",
-    "5A"
-   ],
-   "location": "Nogales High School",
-   "page_level": "JV",
-   "result": null,
-   "tags": [],
-   "time": "16:00",
-   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -13884,6 +13886,66 @@
     "4A"
    ],
    "location": "Walden Grove High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Chargers",
+    "name": "McClintock",
+    "program": "2818",
+    "squad": "varsity",
+    "team": "223770"
+   },
+   "date": "2026-12-07",
+   "gender": "boys",
+   "home": {
+    "mascot": "Coyotes",
+    "name": "Skyline",
+    "program": "2101",
+    "squad": "varsity",
+    "team": "221366"
+   },
+   "id": "2590107",
+   "level": "Varsity",
+   "listed_in": [
+    "5A"
+   ],
+   "location": "Skyline High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Region"
+   ],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Chargers",
+    "name": "McClintock",
+    "program": "2818",
+    "squad": "jv",
+    "team": "223772"
+   },
+   "date": "2026-12-07",
+   "gender": "boys",
+   "home": {
+    "mascot": "Coyotes",
+    "name": "Skyline",
+    "program": "2101",
+    "squad": "jv",
+    "team": "221368"
+   },
+   "id": "2590108",
+   "level": "JV",
+   "listed_in": [
+    "5A"
+   ],
+   "location": "Skyline High School",
    "page_level": "JV",
    "result": null,
    "tags": [],
@@ -36625,6 +36687,68 @@
   },
   {
    "away": {
+    "mascot": "Chargers",
+    "name": "Cholla",
+    "program": "403",
+    "squad": "varsity",
+    "team": "221022"
+   },
+   "date": "2026-12-15",
+   "gender": "boys",
+   "home": {
+    "mascot": "Trojans",
+    "name": "Catalina",
+    "program": "410",
+    "squad": "varsity",
+    "team": "228042"
+   },
+   "id": "2590300",
+   "level": "Varsity",
+   "listed_in": [
+    "2A",
+    "5A"
+   ],
+   "location": "Catalina Magnet High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Chargers",
+    "name": "Cholla",
+    "program": "403",
+    "squad": "jv",
+    "team": "221024"
+   },
+   "date": "2026-12-15",
+   "gender": "boys",
+   "home": {
+    "mascot": "Trojans",
+    "name": "Catalina",
+    "program": "410",
+    "squad": "jv",
+    "team": "228044"
+   },
+   "id": "2590301",
+   "level": "JV",
+   "listed_in": [
+    "2A",
+    "5A"
+   ],
+   "location": "Catalina Magnet High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Falcons",
     "name": "Fountain Hills",
     "program": "1692",
@@ -37618,130 +37742,6 @@
     "6A"
    ],
    "location": "Millennium High School",
-   "page_level": "JV",
-   "result": null,
-   "tags": [],
-   "time": "16:00",
-   "time_raw": "4:00 pm"
-  },
-  {
-   "away": {
-    "mascot": "Kings",
-    "name": "Kofa",
-    "program": "3221",
-    "squad": "varsity",
-    "team": "229462"
-   },
-   "date": "2026-12-16",
-   "gender": "boys",
-   "home": {
-    "mascot": "Raiders",
-    "name": "Cibola",
-    "program": "383",
-    "squad": "varsity",
-    "team": "217242"
-   },
-   "id": "2464530",
-   "level": "Varsity",
-   "listed_in": [
-    "4A",
-    "6A"
-   ],
-   "location": "Cibola High School",
-   "page_level": "Varsity",
-   "result": null,
-   "tags": [
-    "Freedom"
-   ],
-   "time": "18:00",
-   "time_raw": "6:00 pm"
-  },
-  {
-   "away": {
-    "mascot": "Kings",
-    "name": "Kofa",
-    "program": "3221",
-    "squad": "jv",
-    "team": "229464"
-   },
-   "date": "2026-12-16",
-   "gender": "boys",
-   "home": {
-    "mascot": "Raiders",
-    "name": "Cibola",
-    "program": "383",
-    "squad": "jv",
-    "team": "217244"
-   },
-   "id": "2464531",
-   "level": "JV",
-   "listed_in": [
-    "4A",
-    "6A"
-   ],
-   "location": "Cibola High School",
-   "page_level": "JV",
-   "result": null,
-   "tags": [],
-   "time": "16:00",
-   "time_raw": "4:00 pm"
-  },
-  {
-   "away": {
-    "mascot": "Raiders",
-    "name": "Cibola",
-    "program": "428",
-    "squad": "varsity",
-    "team": "217252"
-   },
-   "date": "2026-12-16",
-   "gender": "girls",
-   "home": {
-    "mascot": "Kings",
-    "name": "Kofa",
-    "program": "3222",
-    "squad": "varsity",
-    "team": "229468"
-   },
-   "id": "2464533",
-   "level": "Varsity",
-   "listed_in": [
-    "4A",
-    "6A"
-   ],
-   "location": "Kofa High School",
-   "page_level": "Varsity",
-   "result": null,
-   "tags": [
-    "Freedom"
-   ],
-   "time": "18:00",
-   "time_raw": "6:00 pm"
-  },
-  {
-   "away": {
-    "mascot": "Raiders",
-    "name": "Cibola",
-    "program": "428",
-    "squad": "jv",
-    "team": "217254"
-   },
-   "date": "2026-12-16",
-   "gender": "girls",
-   "home": {
-    "mascot": "Kings",
-    "name": "Kofa",
-    "program": "3222",
-    "squad": "jv",
-    "team": "229470"
-   },
-   "id": "2464534",
-   "level": "JV",
-   "listed_in": [
-    "4A",
-    "6A"
-   ],
-   "location": "Kofa High School",
    "page_level": "JV",
    "result": null,
    "tags": [],
@@ -45040,6 +45040,36 @@
    "tags": [],
    "time": "15:00",
    "time_raw": "3:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Bulldogs",
+    "name": "Douglas",
+    "program": "988",
+    "squad": "frso",
+    "team": "214414"
+   },
+   "date": "2027-01-05",
+   "gender": "boys",
+   "home": {
+    "mascot": "Dorado",
+    "name": "Canyon Del Oro",
+    "program": "402",
+    "squad": "frso",
+    "team": "236620"
+   },
+   "id": "2590371",
+   "level": "Freshman/Sophomore",
+   "listed_in": [
+    "4A",
+    "5A"
+   ],
+   "location": "Canyon Del Oro High School",
+   "page_level": "Freshman/Sophomore",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -54389,8 +54419,8 @@
    "page_level": "JV",
    "result": null,
    "tags": [],
-   "time": "16:00",
-   "time_raw": "4:00 pm"
+   "time": "17:00",
+   "time_raw": "5:00 pm"
   },
   {
    "away": {
@@ -54418,8 +54448,8 @@
    "page_level": "JV",
    "result": null,
    "tags": [],
-   "time": "16:00",
-   "time_raw": "4:00 pm"
+   "time": "15:00",
+   "time_raw": "3:00 pm"
   },
   {
    "away": {
@@ -60185,6 +60215,68 @@
    "tags": [],
    "time": "16:30",
    "time_raw": "4:30 pm"
+  },
+  {
+   "away": {
+    "mascot": "Honey Badgers",
+    "name": "Highland Prep",
+    "program": "12801",
+    "squad": "varsity",
+    "team": "224944"
+   },
+   "date": "2027-01-08",
+   "gender": "boys",
+   "home": {
+    "mascot": "Criminals",
+    "name": "Yuma",
+    "program": "3017",
+    "squad": "varsity",
+    "team": "213894"
+   },
+   "id": "2590298",
+   "level": "Varsity",
+   "listed_in": [
+    "3A"
+   ],
+   "location": "Yuma High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Honey Badgers",
+    "name": "Highland Prep",
+    "program": "12802",
+    "squad": "varsity",
+    "team": "224946"
+   },
+   "date": "2027-01-08",
+   "gender": "girls",
+   "home": {
+    "mascot": "Criminals",
+    "name": "Yuma",
+    "program": "3018",
+    "squad": "varsity",
+    "team": "213898"
+   },
+   "id": "2590299",
+   "level": "Varsity",
+   "listed_in": [
+    "3A"
+   ],
+   "location": "Yuma High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
   },
   {
    "away": {
@@ -70319,6 +70411,35 @@
    ],
    "time": "19:00",
    "time_raw": "7:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Thunder",
+    "name": "Desert Vista",
+    "program": "2036",
+    "squad": "jv",
+    "team": "221668"
+   },
+   "date": "2027-01-13",
+   "gender": "girls",
+   "home": {
+    "mascot": "Mountain Lions",
+    "name": "Mountain Ridge",
+    "program": "3444",
+    "squad": "jv",
+    "team": "219215"
+   },
+   "id": "2465206",
+   "level": "JV",
+   "listed_in": [
+    "6A"
+   ],
+   "location": "Mountain Ridge High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "17:00",
+   "time_raw": "5:00 pm"
   },
   {
    "away": {
@@ -81806,6 +81927,37 @@
   },
   {
    "away": {
+    "mascot": "Griffins",
+    "name": "Glendale Prep",
+    "program": "4290",
+    "squad": "varsity",
+    "team": "230040"
+   },
+   "date": "2027-01-15",
+   "gender": "girls",
+   "home": {
+    "mascot": "Chargers",
+    "name": "Arete Prep",
+    "program": "4003",
+    "squad": "varsity",
+    "team": "214300"
+   },
+   "id": "2590389",
+   "level": "Varsity",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Arete Preparatory Academy",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Pumas",
     "name": "Perry",
     "program": "2164",
@@ -82347,6 +82499,37 @@
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Titans",
+    "name": "ALA - Anthem South",
+    "program": "13348",
+    "squad": "varsity",
+    "team": "228104"
+   },
+   "date": "2027-01-18",
+   "gender": "boys",
+   "home": {
+    "mascot": "Falcons",
+    "name": "Fountain Hills",
+    "program": "1692",
+    "squad": "varsity",
+    "team": "224126"
+   },
+   "id": "2590372",
+   "level": "Varsity",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Fountain Hills High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
   },
   {
    "away": {
@@ -92660,6 +92843,36 @@
    ],
    "location": "Flowing Wells High School",
    "page_level": "Freshman/Sophomore",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Warriors",
+    "name": "ALA - Ironwood",
+    "program": "11388",
+    "squad": "jv",
+    "team": "212364"
+   },
+   "date": "2027-01-20",
+   "gender": "girls",
+   "home": {
+    "mascot": "Coyotes",
+    "name": "Combs",
+    "program": "3194",
+    "squad": "jv",
+    "team": "235108"
+   },
+   "id": "2590364",
+   "level": "JV",
+   "listed_in": [
+    "3A",
+    "4A"
+   ],
+   "location": "Combs High School",
+   "page_level": "JV",
    "result": null,
    "tags": [],
    "time": "16:00",
@@ -106406,8 +106619,8 @@
    "tags": [
     "Region"
    ],
-   "time": "18:00",
-   "time_raw": "6:00 pm"
+   "time": "19:00",
+   "time_raw": "7:00 pm"
   },
   {
    "away": {
@@ -106435,8 +106648,8 @@
    "page_level": "JV",
    "result": null,
    "tags": [],
-   "time": "16:00",
-   "time_raw": "4:00 pm"
+   "time": "17:00",
+   "time_raw": "5:00 pm"
   },
   {
    "away": {
@@ -112082,27 +112295,27 @@
   },
   {
    "away": {
-    "mascot": "Knights",
-    "name": "Higley",
-    "program": "2477",
-    "squad": "frso",
-    "team": "235041"
-   },
-   "date": "2027-01-26",
-   "gender": "boys",
-   "home": {
     "mascot": "Blue Devils",
     "name": "Sunnyside",
     "program": "387",
     "squad": "frso",
     "team": "211758"
    },
+   "date": "2027-01-26",
+   "gender": "boys",
+   "home": {
+    "mascot": "Knights",
+    "name": "Higley",
+    "program": "2477",
+    "squad": "frso",
+    "team": "235041"
+   },
    "id": "2589775",
    "level": "Freshman/Sophomore",
    "listed_in": [
     "6A"
    ],
-   "location": "Sunnyside High School",
+   "location": "Higley High School",
    "page_level": "Freshman/Sophomore",
    "result": null,
    "tags": [],
@@ -124101,6 +124314,130 @@
     "6A"
    ],
    "location": "Tolleson High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Kings",
+    "name": "Kofa",
+    "program": "3221",
+    "squad": "varsity",
+    "team": "229462"
+   },
+   "date": "2027-02-01",
+   "gender": "boys",
+   "home": {
+    "mascot": "Raiders",
+    "name": "Cibola",
+    "program": "383",
+    "squad": "varsity",
+    "team": "217242"
+   },
+   "id": "2464530",
+   "level": "Varsity",
+   "listed_in": [
+    "4A",
+    "6A"
+   ],
+   "location": "Cibola High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Kings",
+    "name": "Kofa",
+    "program": "3221",
+    "squad": "jv",
+    "team": "229464"
+   },
+   "date": "2027-02-01",
+   "gender": "boys",
+   "home": {
+    "mascot": "Raiders",
+    "name": "Cibola",
+    "program": "383",
+    "squad": "jv",
+    "team": "217244"
+   },
+   "id": "2464531",
+   "level": "JV",
+   "listed_in": [
+    "4A",
+    "6A"
+   ],
+   "location": "Cibola High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Raiders",
+    "name": "Cibola",
+    "program": "428",
+    "squad": "varsity",
+    "team": "217252"
+   },
+   "date": "2027-02-01",
+   "gender": "girls",
+   "home": {
+    "mascot": "Kings",
+    "name": "Kofa",
+    "program": "3222",
+    "squad": "varsity",
+    "team": "229468"
+   },
+   "id": "2464533",
+   "level": "Varsity",
+   "listed_in": [
+    "4A",
+    "6A"
+   ],
+   "location": "Kofa High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Raiders",
+    "name": "Cibola",
+    "program": "428",
+    "squad": "jv",
+    "team": "217254"
+   },
+   "date": "2027-02-01",
+   "gender": "girls",
+   "home": {
+    "mascot": "Kings",
+    "name": "Kofa",
+    "program": "3222",
+    "squad": "jv",
+    "team": "229470"
+   },
+   "id": "2464534",
+   "level": "JV",
+   "listed_in": [
+    "4A",
+    "6A"
+   ],
+   "location": "Kofa High School",
    "page_level": "JV",
    "result": null,
    "tags": [],
@@ -142889,6 +143226,7 @@
     "Freedom",
     "Freedom",
     "Freedom",
+    "Freedom",
     "Freedom"
    ]
   },
@@ -142959,6 +143297,7 @@
    "name": "6th Annual Rams Boys Soccer Tournament",
    "tags": [
     "Invitational",
+    "Freedom",
     "Freedom",
     "Freedom",
     "Freedom",
@@ -143141,6 +143480,7 @@
     "Freedom",
     "Freedom",
     "Freedom",
+    "Freedom",
     "Freedom"
    ]
   },
@@ -143187,6 +143527,10 @@
     "Freedom",
     "Freedom",
     "Freedom",
+    "Freedom",
+    "Freedom",
+    "Freedom",
+    "Freedom",
     "Freedom"
    ]
   },
@@ -143199,6 +143543,10 @@
    "name": "PXU Copa",
    "tags": [
     "Invitational",
+    "Freedom",
+    "Freedom",
+    "Freedom",
+    "Freedom",
     "Freedom",
     "Freedom",
     "Freedom",
@@ -143450,5 +143798,5 @@
    ]
   }
  ],
- "updated": "2026-12-04T13:54:38+00:00"
+ "updated": "2026-12-04T23:19:19+00:00"
 }
