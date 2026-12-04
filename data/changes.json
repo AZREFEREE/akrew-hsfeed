@@ -1,604 +1,476 @@
 {
  "changes": [
   {
-   "game": {
-    "away": "Sunnyside",
-    "date": "2026-12-17",
-    "gender": "boys",
-    "home": "Perry",
-    "level": "Varsity",
-    "location": "Basha High School",
-    "tags": [
-     "Freedom"
-    ],
-    "time": "19:00"
-   },
-   "id": "2464022",
-   "kind": "added"
-  },
-  {
    "fields": {
     "date": [
-     "2026-12-10",
-     "2027-01-22"
+     "2026-12-07",
+     "2026-12-08"
     ]
    },
    "game": {
-    "away": "Mountain View (Mesa)",
-    "date": "2027-01-22",
-    "gender": "boys",
-    "home": "Carl Hayden",
-    "level": "Varsity",
-    "location": "Carl Hayden Community High School",
-    "tags": [
-     "Freedom"
-    ],
-    "time": "18:00"
-   },
-   "id": "2464360",
-   "kind": "changed"
-  },
-  {
-   "game": {
-    "away": "Highland",
+    "away": "Camelback",
     "date": "2026-12-08",
     "gender": "boys",
-    "home": "Mesa",
+    "home": "Cactus Canyon",
     "level": "Freshman/Sophomore",
-    "location": "Mesa High School",
+    "location": "Cactus Canyon High School",
     "tags": [],
     "time": "18:00"
    },
-   "id": "2589476",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Desert Vista",
-    "date": "2026-12-15",
-    "gender": "boys",
-    "home": "Maryvale",
-    "level": "Freshman/Sophomore",
-    "location": "Maryvale High School",
-    "tags": [],
-    "time": "14:00"
-   },
-   "id": "2464250",
-   "kind": "added"
-  },
-  {
-   "fields": {
-    "date": [
-     "2026-12-10",
-     "2027-01-22"
-    ],
-    "time": [
-     "14:00",
-     "18:00"
-    ]
-   },
-   "game": {
-    "away": "Mountain View (Mesa)",
-    "date": "2027-01-22",
-    "gender": "boys",
-    "home": "Carl Hayden",
-    "level": "Freshman/Sophomore",
-    "location": "Carl Hayden Community High School",
-    "tags": [],
-    "time": "18:00"
-   },
-   "id": "2464362",
+   "id": "2578529",
    "kind": "changed"
   },
   {
+   "game": {
+    "away": "Higley",
+    "date": "2027-01-26",
+    "gender": "boys",
+    "home": "Sunnyside",
+    "level": "Freshman/Sophomore",
+    "location": "Sunnyside High School",
+    "tags": [],
+    "time": "15:00"
+   },
+   "id": "2589775",
+   "kind": "added"
+  },
+  {
    "fields": {
     "date": [
-     "2026-12-04",
-     "2027-01-05"
+     "2026-12-07",
+     "2026-12-08"
     ]
    },
    "game": {
-    "away": "Horizon",
-    "date": "2027-01-05",
+    "away": "Mountain View (Marana)",
+    "date": "2026-12-08",
     "gender": "boys",
-    "home": "Greenway",
+    "home": "Pueblo",
     "level": "Varsity",
-    "location": "Greenway High School",
+    "location": "Pueblo High School",
     "tags": [
      "Freedom"
     ],
     "time": "18:00"
    },
-   "id": "2476682",
+   "id": "2467960",
    "kind": "changed"
   },
   {
    "game": {
-    "away": "Dysart",
-    "date": "2026-12-17",
+    "away": "North",
+    "date": "2026-12-15",
     "gender": "boys",
-    "home": "Peoria",
+    "home": "Metro Tech",
+    "level": "Varsity",
+    "location": "Metro Tech High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2480771",
+   "kind": "added"
+  },
+  {
+   "fields": {
+    "date": [
+     "2026-12-07",
+     "2026-12-08"
+    ]
+   },
+   "game": {
+    "away": "Mountain View (Marana)",
+    "date": "2026-12-08",
+    "gender": "boys",
+    "home": "Pueblo",
     "level": "JV",
-    "location": "Peoria High School",
+    "location": "Pueblo High School",
     "tags": [],
     "time": "16:00"
    },
-   "id": "2484434",
+   "id": "2467961",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "North",
+    "date": "2026-12-15",
+    "gender": "boys",
+    "home": "Metro Tech",
+    "level": "JV",
+    "location": "Metro Tech High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2480772",
    "kind": "added"
   },
   {
    "game": {
-    "away": "Kofa",
-    "date": "2026-12-09",
+    "away": "Ironwood Ridge",
+    "date": "2026-12-11",
     "gender": "boys",
-    "home": "Vincent Memorial (CA), See St. Vincent Memorial Catholic",
+    "home": "Canyon Del Oro",
     "level": "Freshman/Sophomore",
-    "location": "Vincent Memorial (CA), See St. Vincent Memorial Catholic",
+    "location": "Canyon Del Oro High School",
     "tags": [],
+    "time": "16:00"
+   },
+   "id": "2589996",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Willow Canyon",
+    "date": "2027-02-01",
+    "gender": "boys",
+    "home": "Dysart",
+    "level": "Freshman/Sophomore",
+    "location": "Dysart High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2589868",
+   "kind": "added"
+  },
+  {
+   "fields": {
+    "location": [
+     "Anderson Auto Group Fieldhouse",
+     "River Valley High School"
+    ]
+   },
+   "game": {
+    "away": "Mohave Accelerated",
+    "date": "2026-12-07",
+    "gender": "boys",
+    "home": "River Valley",
+    "level": "Varsity",
+    "location": "River Valley High School",
+    "tags": [
+     "Freedom"
+    ],
     "time": "18:00"
    },
-   "id": "2589506",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Central (El Centro, CA)",
-    "date": "2027-01-06",
-    "gender": "boys",
-    "home": "Kofa",
-    "level": "Freshman/Sophomore",
-    "location": "Central (CA) (El Centro CA)",
-    "tags": [],
-    "time": "17:30"
-   },
-   "id": "2589508",
-   "kind": "added"
+   "id": "2533782",
+   "kind": "changed"
   },
   {
    "fields": {
     "away": [
-     "ALA - Vistancia",
-     "Odyssey Institute"
+     "San Miguel",
+     "Pusch Ridge"
     ],
     "home": [
-     "Odyssey Institute",
-     "ALA - Vistancia"
+     "Pusch Ridge",
+     "San Miguel"
     ],
     "location": [
-     "The Odyssey for Advanced and International Studies",
-     "American Leadership Academy - Vistancia"
+     "Pusch Ridge Christian Academy",
+     "Kino Sports Complex"
     ]
    },
    "game": {
-    "away": "Odyssey Institute",
-    "date": "2027-01-13",
+    "away": "Pusch Ridge",
+    "date": "2026-12-07",
     "gender": "boys",
-    "home": "ALA - Vistancia",
+    "home": "San Miguel",
     "level": "Varsity",
-    "location": "American Leadership Academy - Vistancia",
+    "location": "Kino Sports Complex",
     "tags": [
-     "Region"
+     "Freedom"
     ],
     "time": "18:00"
    },
-   "id": "2522450",
+   "id": "2514487",
    "kind": "changed"
   },
   {
    "game": {
-    "away": "Tonopah Valley",
-    "date": "2027-01-19",
+    "away": "Benjamin Franklin",
+    "date": "2026-12-11",
     "gender": "boys",
-    "home": "Mohave",
+    "home": "St. John Paul II",
     "level": "Varsity",
-    "location": "Anderson Auto Group Fieldhouse",
+    "location": "St. John Paul II Catholic High School",
     "tags": [
-     "Region"
+     "Freedom"
     ],
-    "time": "18:00"
+    "time": "15:30"
    },
-   "id": "2522574",
+   "id": "2589799",
    "kind": "added"
   },
   {
-   "game": {
-    "away": "St. John Paul II",
-    "date": "2027-01-11",
-    "gender": "boys",
-    "home": "Rancho Solano Prep",
-    "level": "JV",
-    "location": "Rancho Solano Preparatory School",
-    "tags": [],
-    "time": "15:00"
+   "fields": {
+    "date": [
+     "2026-12-17",
+     "2026-12-14"
+    ]
    },
-   "id": "2589334",
+   "game": {
+    "away": "Wickenburg",
+    "date": "2026-12-14",
+    "gender": "boys",
+    "home": "Tonopah Valley",
+    "level": "Varsity",
+    "location": "Tonopah Valley High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2520798",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "date": [
+     "2026-12-07",
+     "2027-01-07"
+    ]
+   },
+   "game": {
+    "away": "Highland Prep West",
+    "date": "2027-01-07",
+    "gender": "boys",
+    "home": "Valley Christian",
+    "level": "Varsity",
+    "location": "Valley Christian High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2532912",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "Benjamin Franklin",
+    "date": "2026-12-11",
+    "gender": "boys",
+    "home": "St. John Paul II",
+    "level": "JV",
+    "location": "St. John Paul II Catholic High School",
+    "tags": [],
+    "time": "13:30"
+   },
+   "id": "2589800",
    "kind": "added"
   },
   {
    "fields": {
     "date": [
      "2026-12-11",
-     "2027-01-25"
-    ],
-    "time": [
-     "16:00",
-     "17:30"
+     "2026-12-16"
     ]
    },
    "game": {
-    "away": "St. John Paul II",
-    "date": "2027-01-25",
+    "away": "The Gregory School",
+    "date": "2026-12-16",
     "gender": "boys",
-    "home": "Trivium Prep",
-    "level": "JV",
-    "location": "Trivium Preparatory Academy",
-    "tags": [],
-    "time": "17:30"
-   },
-   "id": "2569328",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "date": [
-     "2026-12-02",
-     "2026-12-11"
-    ]
-   },
-   "game": {
-    "away": "Parker",
-    "date": "2026-12-11",
-    "gender": "boys",
-    "home": "Trivium Prep",
+    "home": "Santa Rita",
     "level": "Varsity",
-    "location": "Trivium Preparatory Academy",
+    "location": "Santa Rita High School",
     "tags": [
      "Region"
     ],
     "time": "18:00"
    },
-   "id": "2449050",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "time": [
-     "18:00",
-     "19:00"
-    ]
-   },
-   "game": {
-    "away": "Scottsdale Christian",
-    "date": "2027-01-11",
-    "gender": "boys",
-    "home": "Rancho Solano Prep",
-    "level": "Varsity",
-    "location": "Rancho Solano Preparatory School",
-    "tags": [
-     "Region"
-    ],
-    "time": "19:00"
-   },
-   "id": "2447484",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "date": [
-     "2026-12-03",
-     "2026-12-14"
-    ]
-   },
-   "game": {
-    "away": "Trivium Prep",
-    "date": "2026-12-14",
-    "gender": "boys",
-    "home": "Arete Prep",
-    "level": "JV",
-    "location": "Arete Preparatory Academy",
-    "tags": [],
-    "time": "18:00"
-   },
-   "id": "2576404",
-   "kind": "changed"
-  },
-  {
-   "game": {
-    "away": "Heritage Acad Laveen",
-    "date": "2027-01-22",
-    "gender": "boys",
-    "home": "Horizon Honors",
-    "level": "JV",
-    "location": "Pecos Park",
-    "tags": [],
-    "time": "15:45"
-   },
-   "id": "2589492",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Basha",
-    "date": "2027-01-15",
-    "gender": "girls",
-    "home": "Chaparral",
-    "level": "Freshman/Sophomore",
-    "location": "Chaparral High School",
-    "tags": [],
-    "time": "17:00"
-   },
-   "id": "2589494",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Sunnyslope",
-    "date": "2027-01-19",
-    "gender": "girls",
-    "home": "Saguaro",
-    "level": "Freshman/Sophomore",
-    "location": "Saguaro High School",
-    "tags": [],
-    "time": "17:00"
-   },
-   "id": "2589477",
-   "kind": "added"
-  },
-  {
-   "fields": {
-    "date": [
-     "2027-01-18",
-     "2027-01-22"
-    ]
-   },
-   "game": {
-    "away": "AZ College Prep",
-    "date": "2027-01-22",
-    "gender": "girls",
-    "home": "Chaparral",
-    "level": "Freshman/Sophomore",
-    "location": "Chaparral High School",
-    "tags": [],
-    "time": "17:00"
-   },
-   "id": "2575310",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "date": [
-     "2026-12-02",
-     "2027-01-06"
-    ]
-   },
-   "game": {
-    "away": "West Point",
-    "date": "2027-01-06",
-    "gender": "girls",
-    "home": "Maryvale",
-    "level": "Freshman/Sophomore",
-    "location": "Maryvale High School",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2459831",
+   "id": "2460720",
    "kind": "changed"
   },
   {
    "fields": {
     "date": [
      "2026-12-15",
-     "2026-12-14"
-    ],
-    "time": [
-     "17:00",
-     "16:00"
+     "2027-01-21"
     ]
    },
    "game": {
-    "away": "Sahuaro",
-    "date": "2026-12-14",
+    "away": "Desert Vista",
+    "date": "2027-01-21",
     "gender": "girls",
-    "home": "Rincon/University",
-    "level": "Varsity",
-    "location": "Rincon High School",
-    "tags": [
-     "Freedom"
-    ],
+    "home": "Basha",
+    "level": "Freshman/Sophomore",
+    "location": "Basha High School",
+    "tags": [],
     "time": "16:00"
    },
-   "id": "2514960",
+   "id": "2576411",
    "kind": "changed"
   },
   {
    "game": {
-    "away": "Deer Valley",
-    "date": "2027-01-06",
+    "away": "Cibola",
+    "date": "2027-01-27",
     "gender": "girls",
-    "home": "Moon Valley",
-    "level": "JV",
-    "location": "Moon Valley High School",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2480640",
-   "kind": "added"
-  },
-  {
-   "fields": {
-    "away": [
-     "Saguaro",
-     "Combs"
-    ],
-    "home": [
-     "Combs",
-     "Saguaro"
-    ],
-    "location": [
-     "Combs High School",
-     "Saguaro High School"
-    ]
-   },
-   "game": {
-    "away": "Combs",
-    "date": "2027-01-06",
-    "gender": "girls",
-    "home": "Saguaro",
-    "level": "JV",
-    "location": "Saguaro High School",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2579534",
-   "kind": "changed"
-  },
-  {
-   "game": {
-    "away": "Greenway",
-    "date": "2027-01-14",
-    "gender": "girls",
-    "home": "Washington",
-    "level": "JV",
-    "location": "Washington High School",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2476746",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Kofa",
-    "date": "2026-12-09",
-    "gender": "girls",
-    "home": "Vincent Memorial (CA), See St. Vincent Memorial Catholic",
+    "home": "Yuma",
     "level": "Freshman/Sophomore",
-    "location": "Vincent Memorial (CA), See St. Vincent Memorial Catholic",
+    "location": "Yuma High School",
     "tags": [],
     "time": "16:00"
    },
-   "id": "2589507",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Kofa",
-    "date": "2027-01-06",
-    "gender": "girls",
-    "home": "Central (El Centro, CA)",
-    "level": "Freshman/Sophomore",
-    "location": "Central (CA) (El Centro CA)",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2589509",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "San Miguel",
-    "date": "2026-12-10",
-    "gender": "girls",
-    "home": "Amphitheater",
-    "level": "Varsity",
-    "location": "Amphitheater High School",
-    "tags": [
-     "Freedom"
-    ],
-    "time": "18:00"
-   },
-   "id": "2589512",
+   "id": "2589867",
    "kind": "added"
   },
   {
    "fields": {
     "date": [
-     "2026-12-11",
-     "2027-01-05"
+     "2026-12-01",
+     "2026-12-07"
     ],
     "time": [
-     "16:00",
+     "18:00",
      "19:00"
     ]
    },
    "game": {
-    "away": "ALA - Ironwood",
-    "date": "2027-01-05",
+    "away": "Barry Goldwater",
+    "date": "2026-12-07",
     "gender": "girls",
-    "home": "Madison Highland",
+    "home": "Lee Williams",
     "level": "Varsity",
-    "location": "Madison Highland Prep",
+    "location": "Lee Williams High School",
     "tags": [
      "Freedom"
     ],
     "time": "19:00"
    },
-   "id": "2530185",
+   "id": "2476802",
    "kind": "changed"
   },
   {
    "fields": {
     "date": [
-     "2026-12-02",
-     "2027-01-08"
+     "2026-12-01",
+     "2026-12-07"
     ],
     "time": [
      "16:00",
-     "18:00"
+     "17:00"
     ]
    },
    "game": {
-    "away": "Highland Prep West",
-    "date": "2027-01-08",
+    "away": "Barry Goldwater",
+    "date": "2026-12-07",
     "gender": "girls",
-    "home": "Madison Highland",
-    "level": "Varsity",
-    "location": "Madison Highland Prep",
-    "tags": [
-     "Freedom"
-    ],
-    "time": "18:00"
+    "home": "Lee Williams",
+    "level": "JV",
+    "location": "Lee Williams High School",
+    "tags": [],
+    "time": "17:00"
    },
-   "id": "2529113",
+   "id": "2476803",
    "kind": "changed"
   },
   {
    "fields": {
-    "away": [
-     "ALA - Vistancia",
-     "Odyssey Institute"
-    ],
-    "home": [
-     "Odyssey Institute",
-     "ALA - Vistancia"
-    ],
     "location": [
-     "The Odyssey for Advanced and International Studies",
-     "American Leadership Academy - Vistancia"
+     "Anderson Auto Group Fieldhouse",
+     "River Valley High School"
     ]
    },
    "game": {
-    "away": "Odyssey Institute",
-    "date": "2027-01-13",
+    "away": "Mohave Accelerated",
+    "date": "2026-12-07",
+    "gender": "girls",
+    "home": "River Valley",
+    "level": "Varsity",
+    "location": "River Valley High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "16:00"
+   },
+   "id": "2533783",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "18:00",
+     "17:00"
+    ]
+   },
+   "game": {
+    "away": "Gilbert Christian",
+    "date": "2026-12-07",
     "gender": "girls",
     "home": "ALA - Vistancia",
     "level": "Varsity",
     "location": "American Leadership Academy - Vistancia",
     "tags": [
-     "Region"
+     "Freedom"
     ],
-    "time": "16:00"
+    "time": "17:00"
    },
-   "id": "2522452",
+   "id": "2534585",
    "kind": "changed"
   },
   {
    "fields": {
-    "time": [
-     "15:45",
-     "19:00"
+    "date": [
+     "2026-12-17",
+     "2026-12-14"
     ]
    },
+   "game": {
+    "away": "Wickenburg",
+    "date": "2026-12-14",
+    "gender": "girls",
+    "home": "Tonopah Valley",
+    "level": "Varsity",
+    "location": "Tonopah Valley High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "16:00"
+   },
+   "id": "2520799",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "Gilbert Christian",
+    "date": "2026-12-14",
+    "gender": "girls",
+    "home": "San Tan Foothills",
+    "level": "Varsity",
+    "location": "San Tan Foothills High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "17:00"
+   },
+   "id": "2589774",
+   "kind": "added"
+  },
+  {
+   "fields": {
+    "date": [
+     "2026-12-07",
+     "2027-01-07"
+    ]
+   },
+   "game": {
+    "away": "Highland Prep West",
+    "date": "2027-01-07",
+    "gender": "girls",
+    "home": "Valley Christian",
+    "level": "Varsity",
+    "location": "Valley Christian High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "16:00"
+   },
+   "id": "2532914",
+   "kind": "changed"
+  },
+  {
    "game": {
     "away": "Phoenix Country Day",
     "date": "2026-12-07",
@@ -612,230 +484,8 @@
     "time": "19:00"
    },
    "id": "2532000",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "date": [
-     "2026-12-02",
-     "2026-12-11"
-    ]
-   },
-   "game": {
-    "away": "Parker",
-    "date": "2026-12-11",
-    "gender": "girls",
-    "home": "Trivium Prep",
-    "level": "Varsity",
-    "location": "Trivium Preparatory Academy",
-    "tags": [
-     "Region"
-    ],
-    "time": "16:00"
-   },
-   "id": "2449051",
-   "kind": "changed"
-  },
-  {
-   "game": {
-    "away": "Mohave Accelerated",
-    "date": "2027-01-05",
-    "gender": "girls",
-    "home": "Kingman Academy",
-    "level": "Varsity",
-    "location": "Kingman High School",
-    "tags": [
-     "Region"
-    ],
-    "time": "16:00"
-   },
-   "id": "2448955",
-   "kind": "added"
-  },
-  {
-   "fields": {
-    "time": [
-     "16:00",
-     "17:00"
-    ]
-   },
-   "game": {
-    "away": "Scottsdale Christian",
-    "date": "2027-01-11",
-    "gender": "girls",
-    "home": "Rancho Solano Prep",
-    "level": "Varsity",
-    "location": "Rancho Solano Preparatory School",
-    "tags": [
-     "Region"
-    ],
-    "time": "17:00"
-   },
-   "id": "2447485",
-   "kind": "changed"
-  },
-  {
-   "game": {
-    "away": "Scottsdale Christian",
-    "date": "2027-01-21",
-    "gender": "girls",
-    "home": "San Tan Charter",
-    "level": "Varsity",
-    "location": "San Tan Charter High School",
-    "tags": [
-     "Region"
-    ],
-    "time": "16:00"
-   },
-   "id": "2447553",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Highland Prep",
-    "date": "2026-12-02",
-    "gender": "boys",
-    "home": "Yuma",
-    "level": "Varsity",
-    "location": "Yuma High School",
-    "tags": [
-     "Freedom"
-    ],
-    "time": "18:00"
-   },
-   "id": "2530162",
-   "kind": "removed"
-  },
-  {
-   "game": {
-    "away": "Highland Prep",
-    "date": "2026-12-02",
-    "gender": "girls",
-    "home": "Yuma",
-    "level": "Varsity",
-    "location": "Yuma High School",
-    "tags": [
-     "Freedom"
-    ],
-    "time": "16:00"
-   },
-   "id": "2530163",
-   "kind": "removed"
-  },
-  {
-   "game": {
-    "away": "Heritage Acad Laveen",
-    "date": "2026-12-02",
-    "gender": "boys",
-    "home": "Horizon Honors",
-    "level": "JV",
-    "location": "Pecos Park",
-    "tags": [],
-    "time": "15:45"
-   },
-   "id": "2530382",
-   "kind": "removed"
-  },
-  {
-   "game": {
-    "away": "San Miguel",
-    "date": "2026-12-02",
-    "gender": "girls",
-    "home": "Amphitheater",
-    "level": "Varsity",
-    "location": "Amphitheater High School",
-    "tags": [
-     "Freedom"
-    ],
-    "time": "18:00"
-   },
-   "id": "2533842",
-   "kind": "removed"
-  },
-  {
-   "game": {
-    "away": "AZ College Prep",
-    "date": "2026-12-04",
-    "gender": "girls",
-    "home": "San Luis",
-    "level": "Freshman/Sophomore",
-    "location": "San Luis High School",
-    "tags": [],
-    "time": "14:00"
-   },
-   "id": "2466203",
-   "kind": "removed"
-  },
-  {
-   "game": {
-    "away": "Chandler",
-    "date": "2027-01-08",
-    "gender": "boys",
-    "home": "Tolleson Union",
-    "level": "Freshman/Sophomore",
-    "location": "Tolleson High School",
-    "tags": [],
-    "time": "14:00"
-   },
-   "id": "2459584",
-   "kind": "removed"
-  },
-  {
-   "game": {
-    "away": "Mohave",
-    "date": "2027-01-11",
-    "gender": "boys",
-    "home": "Lee Williams",
-    "level": "JV",
-    "location": "Lee Williams High School",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2502447",
-   "kind": "removed"
-  },
-  {
-   "game": {
-    "away": "Douglas",
-    "date": "2027-01-11",
-    "gender": "boys",
-    "home": "Sunnyside",
-    "level": "Freshman/Sophomore",
-    "location": "Sunnyside High School",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2520048",
-   "kind": "removed"
-  },
-  {
-   "game": {
-    "away": "Mohave",
-    "date": "2027-01-21",
-    "gender": "boys",
-    "home": "St. John Paul II",
-    "level": "JV",
-    "location": "St. John Paul II Catholic High School",
-    "tags": [],
-    "time": "13:30"
-   },
-   "id": "2522627",
-   "kind": "removed"
-  },
-  {
-   "game": {
-    "away": "Mohave",
-    "date": "2027-02-04",
-    "gender": "boys",
-    "home": "Odyssey Institute",
-    "level": "JV",
-    "location": "The Odyssey for Advanced and International Studies",
-    "tags": [],
-    "time": "14:00"
-   },
-   "id": "2522835",
    "kind": "removed"
   }
  ],
- "run_at": "2026-12-02T21:41:19+00:00"
+ "run_at": "2026-12-04T01:11:18+00:00"
 }
