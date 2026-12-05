@@ -2,76 +2,46 @@
  "changes": [
   {
    "game": {
-    "away": "Raymond S. Kellis",
-    "date": "2027-01-15",
+    "away": "Mohave",
+    "date": "2027-01-11",
     "gender": "boys",
-    "home": "Trevor G. Browne",
-    "level": "Freshman/Sophomore",
-    "location": "Trevor G. Browne High School",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2590405",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Nogales",
-    "date": "2026-12-14",
-    "gender": "boys",
-    "home": "Canyon Del Oro",
-    "level": "Freshman/Sophomore",
-    "location": "Canyon Del Oro High School",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2590404",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Canyon Del Oro",
-    "date": "2026-12-16",
-    "gender": "boys",
-    "home": "Flowing Wells",
-    "level": "Freshman/Sophomore",
-    "location": "Flowing Wells High School",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2590401",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Douglas",
-    "date": "2027-01-04",
-    "gender": "girls",
-    "home": "Nogales",
-    "level": "Varsity",
-    "location": "Nogales High School",
-    "tags": [
-     "Freedom"
-    ],
-    "time": "18:00"
-   },
-   "id": "2590402",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Douglas",
-    "date": "2027-01-04",
-    "gender": "girls",
-    "home": "Nogales",
+    "home": "Lee Williams",
     "level": "JV",
-    "location": "Nogales High School",
+    "location": "Lee Williams High School",
     "tags": [],
     "time": "16:00"
    },
-   "id": "2590403",
+   "id": "2502447",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Mohave",
+    "date": "2027-01-21",
+    "gender": "boys",
+    "home": "St. John Paul II",
+    "level": "JV",
+    "location": "St. John Paul II Catholic High School",
+    "tags": [],
+    "time": "13:30"
+   },
+   "id": "2522627",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Mohave",
+    "date": "2027-02-04",
+    "gender": "boys",
+    "home": "Odyssey Institute",
+    "level": "JV",
+    "location": "The Odyssey for Advanced and International Studies",
+    "tags": [],
+    "time": "14:00"
+   },
+   "id": "2522835",
    "kind": "added"
   }
  ],
- "run_at": "2026-12-05T07:57:47+00:00"
+ "run_at": "2026-12-05T17:16:31+00:00"
 }

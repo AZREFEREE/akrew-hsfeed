@@ -6875,6 +6875,35 @@
   },
   {
    "away": {
+    "mascot": "Knights",
+    "name": "AZ College Prep",
+    "program": "8036",
+    "squad": "jv-2",
+    "team": "226186"
+   },
+   "date": "2026-12-04",
+   "gender": "girls",
+   "home": {
+    "mascot": "Sidewinders",
+    "name": "San Luis",
+    "program": "426",
+    "squad": "frso",
+    "team": "229132"
+   },
+   "id": "2466203",
+   "level": "Freshman/Sophomore",
+   "listed_in": [
+    "6A"
+   ],
+   "location": "San Luis High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "14:00",
+   "time_raw": "2:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Cougars",
     "name": "Sahuaro",
     "program": "445",
@@ -7114,7 +7143,7 @@
    ],
    "location": "American Leadership Academy - Mesa North",
    "page_level": "Varsity",
-   "result": null,
+   "result": "8-0",
    "tags": [
     "Freedom"
    ],
@@ -64008,6 +64037,36 @@
   },
   {
    "away": {
+    "mascot": "Thunderbirds",
+    "name": "Mohave",
+    "program": "1676",
+    "squad": "jv",
+    "team": "218720"
+   },
+   "date": "2027-01-11",
+   "gender": "boys",
+   "home": {
+    "mascot": "Volunteers",
+    "name": "Lee Williams",
+    "program": "5706",
+    "squad": "jv",
+    "team": "229596"
+   },
+   "id": "2502447",
+   "level": "JV",
+   "listed_in": [
+    "3A",
+    "4A"
+   ],
+   "location": "Lee Williams High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Volunteers",
     "name": "Lee Williams",
     "program": "5835",
@@ -97114,6 +97173,35 @@
    ],
    "time": "15:30",
    "time_raw": "3:30 pm"
+  },
+  {
+   "away": {
+    "mascot": "Thunderbirds",
+    "name": "Mohave",
+    "program": "1676",
+    "squad": "jv",
+    "team": "218720"
+   },
+   "date": "2027-01-21",
+   "gender": "boys",
+   "home": {
+    "mascot": "Lions",
+    "name": "St. John Paul II",
+    "program": "12295",
+    "squad": "jv",
+    "team": "212232"
+   },
+   "id": "2522627",
+   "level": "JV",
+   "listed_in": [
+    "3A"
+   ],
+   "location": "St. John Paul II Catholic High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "13:30",
+   "time_raw": "1:30 pm"
   },
   {
    "away": {
@@ -142863,6 +142951,35 @@
    "away": {
     "mascot": "Thunderbirds",
     "name": "Mohave",
+    "program": "1676",
+    "squad": "jv",
+    "team": "218720"
+   },
+   "date": "2027-02-04",
+   "gender": "boys",
+   "home": {
+    "mascot": "Minotaurs",
+    "name": "Odyssey Institute",
+    "program": "6937",
+    "squad": "jv",
+    "team": "223868"
+   },
+   "id": "2522835",
+   "level": "JV",
+   "listed_in": [
+    "3A"
+   ],
+   "location": "The Odyssey for Advanced and International Studies",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "14:00",
+   "time_raw": "2:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Thunderbirds",
+    "name": "Mohave",
     "program": "1677",
     "squad": "varsity",
     "team": "218722"
@@ -143993,5 +144110,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T07:57:47+00:00"
+ "updated": "2026-12-05T17:16:31+00:00"
 }
