@@ -3288,6 +3288,37 @@
   },
   {
    "away": {
+    "mascot": "Heroes",
+    "name": "Heritage Acad Mesa",
+    "program": "15226",
+    "squad": "varsity",
+    "team": "233535"
+   },
+   "date": "2026-12-01",
+   "gender": "girls",
+   "home": {
+    "mascot": "Heroes",
+    "name": "Heritage Acad Laveen",
+    "program": "11992",
+    "squad": "varsity",
+    "team": "214166"
+   },
+   "id": "2528262",
+   "level": "Varsity",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Heritage Academy Laveen",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "15:30",
+   "time_raw": "3:30 pm"
+  },
+  {
+   "away": {
     "mascot": "Shamrocks",
     "name": "Yuma Catholic",
     "program": "1407",
@@ -6500,7 +6531,7 @@
    ],
    "location": "Heritage Academy Laveen",
    "page_level": "Varsity",
-   "result": null,
+   "result": "3-0",
    "tags": [
     "Region"
    ],
@@ -6562,7 +6593,7 @@
    ],
    "location": "Eagles Soccer Complex",
    "page_level": "Varsity",
-   "result": null,
+   "result": "7-0",
    "tags": [
     "Region"
    ],
@@ -6594,7 +6625,7 @@
    ],
    "location": "Pueblo High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "1-3",
    "tags": [
     "Freedom"
    ],
@@ -6656,7 +6687,7 @@
    ],
    "location": "Somerton High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "2-0",
    "tags": [
     "Freedom"
    ],
@@ -6688,7 +6719,7 @@
    ],
    "location": "Somerton High School",
    "page_level": "JV",
-   "result": null,
+   "result": "5-1",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -6717,7 +6748,7 @@
    ],
    "location": "Arizona College Prep",
    "page_level": "Varsity",
-   "result": null,
+   "result": "1-2",
    "tags": [
     "Freedom"
    ],
@@ -6777,7 +6808,7 @@
    ],
    "location": "Arizona College Prep",
    "page_level": "JV",
-   "result": null,
+   "result": "1-3",
    "tags": [],
    "time": "15:00",
    "time_raw": "3:00 pm"
@@ -6867,7 +6898,7 @@
    ],
    "location": "EAC Mickelson Field",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-11",
    "tags": [
     "Freedom"
    ],
@@ -6929,7 +6960,7 @@
    ],
    "location": "Douglas High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "2-3",
    "tags": [
     "Freedom"
    ],
@@ -6960,7 +6991,7 @@
    ],
    "location": "Gilbert Christian High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-15",
    "tags": [
     "Freedom"
    ],
@@ -7021,7 +7052,7 @@
    ],
    "location": "Safford High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "2-1",
    "tags": [
     "Freedom"
    ],
@@ -7144,7 +7175,7 @@
    ],
    "location": "Gilbert Classical Academy",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-7",
    "tags": [
     "Freedom"
    ],
@@ -7238,7 +7269,7 @@
    ],
    "location": "Catalina Magnet High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "11-0",
    "tags": [
     "Freedom"
    ],
@@ -31820,6 +31851,35 @@
   },
   {
    "away": {
+    "mascot": "Apaches",
+    "name": "Nogales",
+    "program": "404",
+    "squad": "frso",
+    "team": "227024"
+   },
+   "date": "2026-12-14",
+   "gender": "boys",
+   "home": {
+    "mascot": "Dorado",
+    "name": "Canyon Del Oro",
+    "program": "402",
+    "squad": "frso",
+    "team": "236620"
+   },
+   "id": "2590404",
+   "level": "Freshman/Sophomore",
+   "listed_in": [
+    "5A"
+   ],
+   "location": "Canyon Del Oro High School",
+   "page_level": "Freshman/Sophomore",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Scorpions",
     "name": "Sedona Red Rock",
     "program": "417",
@@ -38237,6 +38297,35 @@
   },
   {
    "away": {
+    "mascot": "Dorado",
+    "name": "Canyon Del Oro",
+    "program": "402",
+    "squad": "frso",
+    "team": "236620"
+   },
+   "date": "2026-12-16",
+   "gender": "boys",
+   "home": {
+    "mascot": "Caballeros",
+    "name": "Flowing Wells",
+    "program": "399",
+    "squad": "frso",
+    "team": "216780"
+   },
+   "id": "2590401",
+   "level": "Freshman/Sophomore",
+   "listed_in": [
+    "5A"
+   ],
+   "location": "Flowing Wells High School",
+   "page_level": "Freshman/Sophomore",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Eagles",
     "name": "Phoenix Country Day",
     "program": "10250",
@@ -41793,6 +41882,68 @@
     "6A"
    ],
    "location": "Tucson High Magnet School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Bulldogs",
+    "name": "Douglas",
+    "program": "989",
+    "squad": "varsity",
+    "team": "214416"
+   },
+   "date": "2027-01-04",
+   "gender": "girls",
+   "home": {
+    "mascot": "Apaches",
+    "name": "Nogales",
+    "program": "449",
+    "squad": "varsity",
+    "team": "227026"
+   },
+   "id": "2590402",
+   "level": "Varsity",
+   "listed_in": [
+    "4A",
+    "5A"
+   ],
+   "location": "Nogales High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Bulldogs",
+    "name": "Douglas",
+    "program": "989",
+    "squad": "jv",
+    "team": "214418"
+   },
+   "date": "2027-01-04",
+   "gender": "girls",
+   "home": {
+    "mascot": "Apaches",
+    "name": "Nogales",
+    "program": "449",
+    "squad": "jv",
+    "team": "227028"
+   },
+   "id": "2590403",
+   "level": "JV",
+   "listed_in": [
+    "4A",
+    "5A"
+   ],
+   "location": "Nogales High School",
    "page_level": "JV",
    "result": null,
    "tags": [],
@@ -81955,6 +82106,36 @@
    ],
    "time": "18:00",
    "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Cougars",
+    "name": "Raymond S. Kellis",
+    "program": "398",
+    "squad": "jv-2",
+    "team": "235128"
+   },
+   "date": "2027-01-15",
+   "gender": "boys",
+   "home": {
+    "mascot": "Bruins",
+    "name": "Trevor G. Browne",
+    "program": "379",
+    "squad": "frso",
+    "team": "221164"
+   },
+   "id": "2590405",
+   "level": "Freshman/Sophomore",
+   "listed_in": [
+    "5A",
+    "6A"
+   ],
+   "location": "Trevor G. Browne High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -143183,6 +143364,12 @@
     "Freedom",
     "Freedom",
     "Freedom",
+    "Freedom",
+    "Freedom",
+    "Freedom",
+    "Freedom",
+    "Freedom",
+    "Freedom",
     "Freedom"
    ]
   },
@@ -143195,6 +143382,14 @@
    "name": "Coyote Classic Soccer Tournament",
    "tags": [
     "Invitational",
+    "Freedom",
+    "Freedom",
+    "Freedom",
+    "Freedom",
+    "Freedom",
+    "Freedom",
+    "Freedom",
+    "Freedom",
     "Freedom",
     "Freedom",
     "Freedom",
@@ -143798,5 +143993,5 @@
    ]
   }
  ],
- "updated": "2026-12-04T23:19:19+00:00"
+ "updated": "2026-12-05T07:57:47+00:00"
 }
