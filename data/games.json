@@ -5026,6 +5026,97 @@
   },
   {
    "away": {
+    "mascot": "Honey Badgers",
+    "name": "Highland Prep",
+    "program": "12801",
+    "squad": "varsity",
+    "team": "224944"
+   },
+   "date": "2026-12-02",
+   "gender": "boys",
+   "home": {
+    "mascot": "Criminals",
+    "name": "Yuma",
+    "program": "3017",
+    "squad": "varsity",
+    "team": "213894"
+   },
+   "id": "2530162",
+   "level": "Varsity",
+   "listed_in": [
+    "3A"
+   ],
+   "location": "Yuma High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Honey Badgers",
+    "name": "Highland Prep",
+    "program": "12802",
+    "squad": "varsity",
+    "team": "224946"
+   },
+   "date": "2026-12-02",
+   "gender": "girls",
+   "home": {
+    "mascot": "Criminals",
+    "name": "Yuma",
+    "program": "3018",
+    "squad": "varsity",
+    "team": "213898"
+   },
+   "id": "2530163",
+   "level": "Varsity",
+   "listed_in": [
+    "3A"
+   ],
+   "location": "Yuma High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Heroes",
+    "name": "Heritage Acad Laveen",
+    "program": "11503",
+    "squad": "jv",
+    "team": "214164"
+   },
+   "date": "2026-12-02",
+   "gender": "boys",
+   "home": {
+    "mascot": "Eagles",
+    "name": "Horizon Honors",
+    "program": "1113",
+    "squad": "jv",
+    "team": "227588"
+   },
+   "id": "2530382",
+   "level": "JV",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Pecos Park",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "15:45",
+   "time_raw": "3:45 pm"
+  },
+  {
+   "away": {
     "mascot": "Rangers",
     "name": "ALA - Radiance",
     "program": "15107",
@@ -5081,6 +5172,38 @@
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Vipers",
+    "name": "San Miguel",
+    "program": "7365",
+    "squad": "varsity",
+    "team": "211946"
+   },
+   "date": "2026-12-02",
+   "gender": "girls",
+   "home": {
+    "mascot": "Panthers",
+    "name": "Amphitheater",
+    "program": "2206",
+    "squad": "varsity",
+    "team": "221572"
+   },
+   "id": "2533842",
+   "level": "Varsity",
+   "listed_in": [
+    "2A",
+    "3A"
+   ],
+   "location": "Amphitheater High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
   },
   {
    "away": {
@@ -7390,7 +7513,7 @@
    ],
    "location": "San Tan Foothills High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "1-8",
    "tags": [
     "Freedom"
    ],
@@ -53426,6 +53549,35 @@
   },
   {
    "away": {
+    "mascot": "Wolves",
+    "name": "Chandler",
+    "program": "377",
+    "squad": "frso",
+    "team": "214848"
+   },
+   "date": "2027-01-08",
+   "gender": "boys",
+   "home": {
+    "mascot": "Wolverines",
+    "name": "Tolleson Union",
+    "program": "3347",
+    "squad": "frso",
+    "team": "213192"
+   },
+   "id": "2459584",
+   "level": "Freshman/Sophomore",
+   "listed_in": [
+    "6A"
+   ],
+   "location": "Tolleson High School",
+   "page_level": "Freshman/Sophomore",
+   "result": null,
+   "tags": [],
+   "time": "14:00",
+   "time_raw": "2:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Wolverines",
     "name": "Tolleson Union",
     "program": "3348",
@@ -64910,6 +65062,36 @@
    ],
    "location": "Sunrise Mountain High School",
    "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Bulldogs",
+    "name": "Douglas",
+    "program": "988",
+    "squad": "frso",
+    "team": "214414"
+   },
+   "date": "2027-01-11",
+   "gender": "boys",
+   "home": {
+    "mascot": "Blue Devils",
+    "name": "Sunnyside",
+    "program": "387",
+    "squad": "frso",
+    "team": "211758"
+   },
+   "id": "2520048",
+   "level": "Freshman/Sophomore",
+   "listed_in": [
+    "4A",
+    "6A"
+   ],
+   "location": "Sunnyside High School",
+   "page_level": "Freshman/Sophomore",
    "result": null,
    "tags": [],
    "time": "16:00",
@@ -143816,6 +143998,8 @@
     "Freedom",
     "Freedom",
     "Freedom",
+    "Freedom",
+    "Freedom",
     "Freedom"
    ]
   },
@@ -144110,5 +144294,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T17:16:31+00:00"
+ "updated": "2026-12-06T01:45:19+00:00"
 }

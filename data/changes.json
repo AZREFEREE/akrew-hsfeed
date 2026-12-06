@@ -2,46 +2,32 @@
  "changes": [
   {
    "game": {
-    "away": "Mohave",
-    "date": "2027-01-11",
+    "away": "Chandler",
+    "date": "2027-01-08",
     "gender": "boys",
-    "home": "Lee Williams",
-    "level": "JV",
-    "location": "Lee Williams High School",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2502447",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Mohave",
-    "date": "2027-01-21",
-    "gender": "boys",
-    "home": "St. John Paul II",
-    "level": "JV",
-    "location": "St. John Paul II Catholic High School",
-    "tags": [],
-    "time": "13:30"
-   },
-   "id": "2522627",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Mohave",
-    "date": "2027-02-04",
-    "gender": "boys",
-    "home": "Odyssey Institute",
-    "level": "JV",
-    "location": "The Odyssey for Advanced and International Studies",
+    "home": "Tolleson Union",
+    "level": "Freshman/Sophomore",
+    "location": "Tolleson High School",
     "tags": [],
     "time": "14:00"
    },
-   "id": "2522835",
+   "id": "2459584",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Douglas",
+    "date": "2027-01-11",
+    "gender": "boys",
+    "home": "Sunnyside",
+    "level": "Freshman/Sophomore",
+    "location": "Sunnyside High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2520048",
    "kind": "added"
   }
  ],
- "run_at": "2026-12-05T17:16:31+00:00"
+ "run_at": "2026-12-06T01:45:19+00:00"
 }

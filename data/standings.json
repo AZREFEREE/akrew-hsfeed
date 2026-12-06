@@ -5282,6 +5282,21 @@
   },
   {
    "class": "3A",
+   "conf": "0-0",
+   "conf_pct": 0.0,
+   "gender": "girls",
+   "name": "San Tan Foothills",
+   "overall": "1-0",
+   "overall_pct": 1.0,
+   "program": "2321",
+   "region": "3A East",
+   "region_rec": "0-0",
+   "region_rec_pct": 0.0,
+   "tb": "Tie",
+   "team": "226798"
+  },
+  {
+   "class": "3A",
    "conf": "0-1",
    "conf_pct": 0.0,
    "gender": "girls",
@@ -5339,21 +5354,6 @@
    "region_rec_pct": 0.0,
    "tb": "Has Not Played",
    "team": "232509"
-  },
-  {
-   "class": "3A",
-   "conf": "0-0",
-   "conf_pct": 0.0,
-   "gender": "girls",
-   "name": "San Tan Foothills",
-   "overall": "0-0",
-   "overall_pct": 0.0,
-   "program": "2321",
-   "region": "3A East",
-   "region_rec": "0-0",
-   "region_rec_pct": 0.0,
-   "tb": "Has Not Played",
-   "team": "226798"
   },
   {
    "class": "3A",
@@ -5781,13 +5781,13 @@
    "conf_pct": 0.0,
    "gender": "girls",
    "name": "Globe",
-   "overall": "0-1",
+   "overall": "0-2",
    "overall_pct": 0.0,
    "program": "1597",
    "region": "2A East",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "Tie",
+   "tb": "0-0",
    "team": "221286"
   },
   {
@@ -6286,5 +6286,5 @@
    "team": "211876"
   }
  ],
- "updated": "2026-12-05T17:16:31+00:00"
+ "updated": "2026-12-06T01:45:19+00:00"
 }
