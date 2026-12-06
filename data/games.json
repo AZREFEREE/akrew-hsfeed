@@ -5938,6 +5938,66 @@
   },
   {
    "away": {
+    "mascot": "Wildcats",
+    "name": "Mesquite",
+    "program": "384",
+    "squad": "varsity",
+    "team": "216636"
+   },
+   "date": "2026-12-03",
+   "gender": "boys",
+   "home": {
+    "mascot": "Toros",
+    "name": "Somerton",
+    "program": "13779",
+    "squad": "varsity",
+    "team": "221454"
+   },
+   "id": "2484672",
+   "level": "Varsity",
+   "listed_in": [
+    "4A"
+   ],
+   "location": "Somerton High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Wildcats",
+    "name": "Mesquite",
+    "program": "384",
+    "squad": "jv",
+    "team": "216638"
+   },
+   "date": "2026-12-03",
+   "gender": "boys",
+   "home": {
+    "mascot": "Toros",
+    "name": "Somerton",
+    "program": "13779",
+    "squad": "jv",
+    "team": "221452"
+   },
+   "id": "2484673",
+   "level": "JV",
+   "listed_in": [
+    "4A"
+   ],
+   "location": "Somerton High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Toros",
     "name": "Somerton",
     "program": "13780",
@@ -6382,6 +6442,68 @@
    ],
    "location": "Lee Williams High School",
    "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Heroes",
+    "name": "Heritage Acad Gateway",
+    "program": "15191",
+    "squad": "varsity",
+    "team": "232589"
+   },
+   "date": "2026-12-03",
+   "gender": "girls",
+   "home": {
+    "mascot": "Heroes",
+    "name": "Heritage Acad Laveen",
+    "program": "11992",
+    "squad": "varsity",
+    "team": "214166"
+   },
+   "id": "2530758",
+   "level": "Varsity",
+   "listed_in": [
+    "2A",
+    "3A"
+   ],
+   "location": "Heritage Academy Laveen",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "15:30",
+   "time_raw": "3:30 pm"
+  },
+  {
+   "away": {
+    "mascot": "Lancers",
+    "name": "Salpointe Catholic",
+    "program": "3696",
+    "squad": "frso",
+    "team": "212073"
+   },
+   "date": "2026-12-03",
+   "gender": "boys",
+   "home": {
+    "mascot": "Nighthawks",
+    "name": "Ironwood Ridge",
+    "program": "396",
+    "squad": "frso",
+    "team": "221988"
+   },
+   "id": "2534640",
+   "level": "Freshman/Sophomore",
+   "listed_in": [
+    "4A",
+    "5A"
+   ],
+   "location": "Ironwood Ridge High School",
+   "page_level": "Freshman/Sophomore",
    "result": null,
    "tags": [],
    "time": "16:00",
@@ -13432,6 +13554,37 @@
    ],
    "time": "18:00",
    "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Eagles",
+    "name": "Phoenix Country Day",
+    "program": "2516",
+    "squad": "varsity",
+    "team": "218841"
+   },
+   "date": "2026-12-07",
+   "gender": "girls",
+   "home": {
+    "mascot": "Griffins",
+    "name": "Glendale Prep",
+    "program": "4290",
+    "squad": "varsity",
+    "team": "230040"
+   },
+   "id": "2532000",
+   "level": "Varsity",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Glendale Preparatory Academy",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "19:00",
+   "time_raw": "7:00 pm"
   },
   {
    "away": {
@@ -144294,5 +144447,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T13:37:52+00:00"
+ "updated": "2026-12-06T22:48:58+00:00"
 }
