@@ -1,21 +1,25 @@
 {
  "changes": [
   {
-   "game": {
-    "away": "Phoenix Country Day",
-    "date": "2026-12-07",
-    "gender": "girls",
-    "home": "Glendale Prep",
-    "level": "Varsity",
-    "location": "Glendale Preparatory Academy",
-    "tags": [
-     "Freedom"
-    ],
-    "time": "19:00"
+   "fields": {
+    "time": [
+     "17:00",
+     "16:00"
+    ]
    },
-   "id": "2532000",
-   "kind": "added"
+   "game": {
+    "away": "Vista Grande",
+    "date": "2026-12-07",
+    "gender": "boys",
+    "home": "Cholla",
+    "level": "JV",
+    "location": "Cholla High Magnet School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2505717",
+   "kind": "changed"
   }
  ],
- "run_at": "2026-12-06T22:48:58+00:00"
+ "run_at": "2026-12-07T08:27:46+00:00"
 }
