@@ -1756,6 +1756,7 @@
    "school": "Desert Sunrise",
    "teams": {
     "boys": {
+     "frso": "236884",
      "jv": "223684",
      "varsity": "223682"
     },
@@ -3155,6 +3156,7 @@
      "varsity": "216636"
     },
     "girls": {
+     "jv": "236894",
      "varsity": "216640"
     }
    },
@@ -4867,23 +4869,20 @@
    "area_suggested": "Tucson",
    "class": "2A",
    "class_boys": "2A",
-   "class_girls": "2A",
+   "class_girls": "",
    "key": "st augustine",
    "lat": 32.2032442,
    "lon": -110.8041126,
    "mascot": "Wolves",
    "program_boys": "5445",
-   "program_girls": "8016",
+   "program_girls": null,
    "region": "South",
    "region_boys": "South",
-   "region_girls": "South",
+   "region_girls": "",
    "school": "St. Augustine",
    "teams": {
     "boys": {
      "varsity": "230835"
-    },
-    "girls": {
-     "varsity": "233607"
     }
    },
    "venue": "St. Augustine Catholic High School"
@@ -5613,23 +5612,20 @@
    "area_suggested": "Outlying",
    "class": "2A",
    "class_boys": "2A",
-   "class_girls": "2A",
+   "class_girls": "",
    "key": "wickenburg",
    "lat": 33.9544172,
    "lon": -112.7798277,
    "mascot": "Wranglers",
    "program_boys": "415",
-   "program_girls": "8024",
+   "program_girls": null,
    "region": "West",
    "region_boys": "West",
-   "region_girls": "West",
+   "region_girls": "",
    "school": "Wickenburg",
    "teams": {
     "boys": {
      "varsity": "213276"
-    },
-    "girls": {
-     "varsity": "213278"
     }
    },
    "venue": "Wickenburg High School"
@@ -5797,5 +5793,5 @@
    "venue": "Yuma Catholic"
   }
  ],
- "updated": "2026-12-07T08:27:46+00:00"
+ "updated": "2026-12-08T02:14:07+00:00"
 }
