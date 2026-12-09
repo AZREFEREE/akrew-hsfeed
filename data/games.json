@@ -10996,7 +10996,7 @@
    ],
    "location": "McClintock High School",
    "page_level": "JV",
-   "result": null,
+   "result": "3-5",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -14072,7 +14072,7 @@
    ],
    "location": "Skyline High School",
    "page_level": "JV",
-   "result": null,
+   "result": "4-2",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -14130,7 +14130,7 @@
    ],
    "location": "Higley High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "10-1",
    "tags": [
     "Freedom"
    ],
@@ -14161,7 +14161,7 @@
    ],
    "location": "Higley High School",
    "page_level": "JV",
-   "result": null,
+   "result": "2-1",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -14190,7 +14190,7 @@
    ],
    "location": "Sunnyslope High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "2-1",
    "tags": [
     "Freedom"
    ],
@@ -14250,7 +14250,7 @@
    ],
    "location": "Pueblo High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "1-1",
    "tags": [
     "Freedom"
    ],
@@ -14339,7 +14339,7 @@
    ],
    "location": "Copper Canyon High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-2",
    "tags": [
     "Freedom"
    ],
@@ -14370,7 +14370,7 @@
    ],
    "location": "Copper Canyon High School",
    "page_level": "JV",
-   "result": null,
+   "result": "0-6",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -14459,7 +14459,7 @@
    ],
    "location": "Westview High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "6-0",
    "tags": [
     "Region"
    ],
@@ -14490,7 +14490,7 @@
    ],
    "location": "Westview High School",
    "page_level": "JV",
-   "result": null,
+   "result": "6-0",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -14609,7 +14609,7 @@
    ],
    "location": "EAC Mickelson Field",
    "page_level": "Varsity",
-   "result": null,
+   "result": "4-0",
    "tags": [
     "Freedom"
    ],
@@ -14640,7 +14640,7 @@
    ],
    "location": "EAC Mickelson Field",
    "page_level": "JV",
-   "result": null,
+   "result": "1-0",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -14669,7 +14669,7 @@
    ],
    "location": "Yuma High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "1-0",
    "tags": [
     "Freedom"
    ],
@@ -14852,7 +14852,7 @@
    ],
    "location": "Sierra Linda High School",
    "page_level": "JV",
-   "result": null,
+   "result": "6-0",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -14882,7 +14882,7 @@
    ],
    "location": "Independence High School",
    "page_level": "Freshman/Sophomore",
-   "result": null,
+   "result": "0-3",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -14971,7 +14971,7 @@
    ],
    "location": "Heritage Academy Laveen",
    "page_level": "JV",
-   "result": null,
+   "result": "5-0",
    "tags": [],
    "time": "15:45",
    "time_raw": "3:45 pm"
@@ -15001,7 +15001,7 @@
    ],
    "location": "Chaparral High School",
    "page_level": "Freshman/Sophomore",
-   "result": null,
+   "result": "3-0",
    "tags": [],
    "time": "17:00",
    "time_raw": "5:00 pm"
@@ -15176,7 +15176,7 @@
    ],
    "location": "Mesa High School",
    "page_level": "JV",
-   "result": null,
+   "result": "3-2",
    "tags": [],
    "time": "18:00",
    "time_raw": "6:00 pm"
@@ -18871,35 +18871,6 @@
    ],
    "time": "18:00",
    "time_raw": "6:00 pm"
-  },
-  {
-   "away": {
-    "mascot": "Rockets",
-    "name": "Moon Valley",
-    "program": "2767",
-    "squad": "jv",
-    "team": "224382"
-   },
-   "date": "2026-12-09",
-   "gender": "boys",
-   "home": {
-    "mascot": "Rattlers",
-    "name": "North Canyon",
-    "program": "386",
-    "squad": "jv",
-    "team": "228804"
-   },
-   "id": "2476867",
-   "level": "JV",
-   "listed_in": [
-    "4A"
-   ],
-   "location": "North Canyon High School",
-   "page_level": "JV",
-   "result": null,
-   "tags": [],
-   "time": "16:00",
-   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -26783,35 +26754,6 @@
   },
   {
    "away": {
-    "mascot": "Owls",
-    "name": "Agua Fria",
-    "program": "3474",
-    "squad": "jv",
-    "team": "222758"
-   },
-   "date": "2026-12-11",
-   "gender": "boys",
-   "home": {
-    "mascot": "Rockets",
-    "name": "Moon Valley",
-    "program": "2767",
-    "squad": "jv",
-    "team": "224382"
-   },
-   "id": "2485285",
-   "level": "JV",
-   "listed_in": [
-    "4A"
-   ],
-   "location": "Moon Valley High School",
-   "page_level": "JV",
-   "result": null,
-   "tags": [],
-   "time": "16:00",
-   "time_raw": "4:00 pm"
-  },
-  {
-   "away": {
     "mascot": "Patriots",
     "name": "Independence",
     "program": "2899",
@@ -30816,35 +30758,6 @@
    ],
    "time": "18:00",
    "time_raw": "6:00 pm"
-  },
-  {
-   "away": {
-    "mascot": "Rockets",
-    "name": "Moon Valley",
-    "program": "2767",
-    "squad": "jv",
-    "team": "224382"
-   },
-   "date": "2026-12-14",
-   "gender": "boys",
-   "home": {
-    "mascot": "Marauders",
-    "name": "Mingus Union",
-    "program": "411",
-    "squad": "jv",
-    "team": "224298"
-   },
-   "id": "2493713",
-   "level": "JV",
-   "listed_in": [
-    "4A"
-   ],
-   "location": "Mingus Union High School",
-   "page_level": "JV",
-   "result": null,
-   "tags": [],
-   "time": "16:00",
-   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -41486,6 +41399,35 @@
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Titans",
+    "name": "Chandler Prep",
+    "program": "3650",
+    "squad": "jv",
+    "team": "219123"
+   },
+   "date": "2026-12-18",
+   "gender": "boys",
+   "home": {
+    "mascot": "Chargers",
+    "name": "Arete Prep",
+    "program": "4002",
+    "squad": "jv",
+    "team": "235082"
+   },
+   "id": "2592111",
+   "level": "JV",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Arete Preparatory Academy",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
   },
   {
    "away": {
@@ -54563,8 +54505,8 @@
    "tags": [
     "Freedom"
    ],
-   "time": "18:00",
-   "time_raw": "6:00 pm"
+   "time": "19:00",
+   "time_raw": "7:00 pm"
   },
   {
    "away": {
@@ -82302,6 +82244,35 @@
   },
   {
    "away": {
+    "mascot": "Eagles",
+    "name": "Horizon Honors",
+    "program": "1113",
+    "squad": "jv",
+    "team": "227588"
+   },
+   "date": "2027-01-15",
+   "gender": "boys",
+   "home": {
+    "mascot": "Spartans",
+    "name": "Scottsdale Prep",
+    "program": "3726",
+    "squad": "jv",
+    "team": "236961"
+   },
+   "id": "2592114",
+   "level": "JV",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Scottsdale Preparatory Academy",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Pumas",
     "name": "Perry",
     "program": "2164",
@@ -87436,6 +87407,66 @@
    "tags": [],
    "time": "17:00",
    "time_raw": "5:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Eagles",
+    "name": "Anthem Prep",
+    "program": "7378",
+    "squad": "varsity",
+    "team": "215444"
+   },
+   "date": "2027-01-19",
+   "gender": "girls",
+   "home": {
+    "mascot": "Crimson Knights",
+    "name": "Trivium Prep",
+    "program": "7678",
+    "squad": "varsity",
+    "team": "212012"
+   },
+   "id": "2591962",
+   "level": "Varsity",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Trivium Preparatory Academy",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Eagles",
+    "name": "Horizon Honors",
+    "program": "1113",
+    "squad": "jv",
+    "team": "227588"
+   },
+   "date": "2027-01-19",
+   "gender": "boys",
+   "home": {
+    "mascot": "Chargers",
+    "name": "Arete Prep",
+    "program": "4002",
+    "squad": "jv",
+    "team": "235082"
+   },
+   "id": "2592122",
+   "level": "JV",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Arete Preparatory Academy",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "15:45",
+   "time_raw": "3:45 pm"
   },
   {
    "away": {
@@ -125307,8 +125338,8 @@
    "page_level": "Freshman/Sophomore",
    "result": null,
    "tags": [],
-   "time": "18:00",
-   "time_raw": "6:00 pm"
+   "time": "14:00",
+   "time_raw": "2:00 pm"
   },
   {
    "away": {
@@ -144499,5 +144530,5 @@
    ]
   }
  ],
- "updated": "2026-12-09T01:54:44+00:00"
+ "updated": "2026-12-09T17:59:24+00:00"
 }

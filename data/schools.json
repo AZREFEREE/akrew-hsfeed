@@ -4644,6 +4644,7 @@
    "school": "Scottsdale Prep",
    "teams": {
     "boys": {
+     "jv": "236961",
      "varsity": "213370"
     }
    },
@@ -5793,5 +5794,5 @@
    "venue": "Yuma Catholic"
   }
  ],
- "updated": "2026-12-09T01:54:44+00:00"
+ "updated": "2026-12-09T17:59:24+00:00"
 }
