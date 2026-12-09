@@ -4,86 +4,264 @@
    "fields": {
     "time": [
      "18:00",
-     "19:00"
+     "18:30"
     ]
    },
    "game": {
-    "away": "Metro Tech",
-    "date": "2027-01-14",
-    "gender": "girls",
-    "home": "Sierra Linda",
+    "away": "Salpointe Catholic",
+    "date": "2026-12-11",
+    "gender": "boys",
+    "home": "Tucson",
     "level": "Varsity",
-    "location": "Sierra Linda High School",
+    "location": "Tucson High Magnet School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:30"
+   },
+   "id": "2463990",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "16:00",
+     "16:30"
+    ]
+   },
+   "game": {
+    "away": "Salpointe Catholic",
+    "date": "2026-12-11",
+    "gender": "boys",
+    "home": "Tucson",
+    "level": "JV",
+    "location": "Tucson High Magnet School",
+    "tags": [],
+    "time": "16:30"
+   },
+   "id": "2463991",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "15:00",
+     "14:00"
+    ]
+   },
+   "game": {
+    "away": "Desert Vista",
+    "date": "2026-12-14",
+    "gender": "boys",
+    "home": "Maryvale",
+    "level": "Freshman/Sophomore",
+    "location": "Maryvale High School",
+    "tags": [],
+    "time": "14:00"
+   },
+   "id": "2464250",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "Willow Canyon",
+    "date": "2027-01-18",
+    "gender": "boys",
+    "home": "Valley Vista",
+    "level": "Freshman/Sophomore",
+    "location": "Valley Vista High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2591462",
+   "kind": "added"
+  },
+  {
+   "fields": {
+    "away": [
+     "Ironwood",
+     "Willow Canyon"
+    ],
+    "home": [
+     "Willow Canyon",
+     "Ironwood"
+    ],
+    "location": [
+     "Willow Canyon High School",
+     "Ironwood High School"
+    ]
+   },
+   "game": {
+    "away": "Willow Canyon",
+    "date": "2027-01-21",
+    "gender": "boys",
+    "home": "Ironwood",
+    "level": "Varsity",
+    "location": "Ironwood High School",
     "tags": [
      "Region"
     ],
-    "time": "19:00"
-   },
-   "id": "2477798",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "time": [
-     "16:00",
-     "17:00"
-    ]
-   },
-   "game": {
-    "away": "Metro Tech",
-    "date": "2027-01-14",
-    "gender": "girls",
-    "home": "Sierra Linda",
-    "level": "JV",
-    "location": "Sierra Linda High School",
-    "tags": [],
-    "time": "17:00"
-   },
-   "id": "2477799",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "time": [
-     "16:00",
-     "18:00"
-    ]
-   },
-   "game": {
-    "away": "North Canyon",
-    "date": "2027-01-20",
-    "gender": "girls",
-    "home": "Combs",
-    "level": "Varsity",
-    "location": "Combs High School",
-    "tags": [
-     "Freedom"
-    ],
     "time": "18:00"
    },
-   "id": "2476862",
+   "id": "2458701",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "away": [
+     "Ironwood",
+     "Willow Canyon"
+    ],
+    "home": [
+     "Willow Canyon",
+     "Ironwood"
+    ],
+    "location": [
+     "Willow Canyon High School",
+     "Ironwood High School"
+    ]
+   },
+   "game": {
+    "away": "Willow Canyon",
+    "date": "2027-01-21",
+    "gender": "boys",
+    "home": "Ironwood",
+    "level": "JV",
+    "location": "Ironwood High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2458702",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "Sierra Linda",
+    "date": "2027-01-07",
+    "gender": "boys",
+    "home": "Willow Canyon",
+    "level": "Freshman/Sophomore",
+    "location": "Willow Canyon High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2591463",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Independence",
+    "date": "2027-01-15",
+    "gender": "boys",
+    "home": "Copper Canyon",
+    "level": "Freshman/Sophomore",
+    "location": "Copper Canyon High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2591944",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Copper Canyon",
+    "date": "2027-01-25",
+    "gender": "boys",
+    "home": "Sierra Linda",
+    "level": "Freshman/Sophomore",
+    "location": "Sierra Linda High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2591755",
+   "kind": "added"
+  },
+  {
+   "fields": {
+    "time": [
+     "16:00",
+     "15:30"
+    ]
+   },
+   "game": {
+    "away": "Andrada Polytechnic",
+    "date": "2027-01-11",
+    "gender": "boys",
+    "home": "St. Augustine",
+    "level": "Varsity",
+    "location": "St. Augustine Catholic High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "15:30"
+   },
+   "id": "2531422",
    "kind": "changed"
   },
   {
    "fields": {
     "time": [
      "16:00",
-     "17:00"
+     "14:00"
     ]
    },
    "game": {
-    "away": "Trivium Prep",
-    "date": "2026-12-14",
-    "gender": "girls",
-    "home": "Odyssey Institute",
+    "away": "Anthem Prep",
+    "date": "2026-12-09",
+    "gender": "boys",
+    "home": "Tempe Prep",
     "level": "Varsity",
-    "location": "The Odyssey for Advanced and International Studies",
+    "location": "Tempe Sports Complex",
     "tags": [
-     "Freedom"
+     "Region"
     ],
-    "time": "17:00"
+    "time": "14:00"
    },
-   "id": "2523960",
+   "id": "2440288",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "18:00",
+     "15:45"
+    ]
+   },
+   "game": {
+    "away": "Phoenix Christian",
+    "date": "2026-12-14",
+    "gender": "boys",
+    "home": "Horizon Honors",
+    "level": "Varsity",
+    "location": "Pecos Park",
+    "tags": [
+     "Region"
+    ],
+    "time": "15:45"
+   },
+   "id": "2440292",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "16:00",
+     "15:30"
+    ]
+   },
+   "game": {
+    "away": "Morenci",
+    "date": "2026-12-16",
+    "gender": "boys",
+    "home": "St. Augustine",
+    "level": "Varsity",
+    "location": "St. Augustine Catholic High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "15:30"
+   },
+   "id": "2460666",
    "kind": "changed"
   },
   {
@@ -96,56 +274,368 @@
    "game": {
     "away": "ALA - Mesa North",
     "date": "2026-12-17",
-    "gender": "girls",
+    "gender": "boys",
     "home": "San Tan Charter",
     "level": "Varsity",
     "location": "San Tan Charter High School",
     "tags": [
      "Region"
     ],
-    "time": "16:00"
+    "time": "18:00"
    },
-   "id": "2447419",
+   "id": "2447418",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "16:00",
+     "15:30"
+    ]
+   },
+   "game": {
+    "away": "Desert Christian",
+    "date": "2027-01-15",
+    "gender": "boys",
+    "home": "St. Augustine",
+    "level": "Varsity",
+    "location": "St. Augustine Catholic High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "15:30"
+   },
+   "id": "2460638",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "16:00",
+     "15:30"
+    ]
+   },
+   "game": {
+    "away": "Santa Cruz Valley",
+    "date": "2027-01-27",
+    "gender": "boys",
+    "home": "St. Augustine",
+    "level": "Varsity",
+    "location": "St. Augustine Catholic High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "15:30"
+   },
+   "id": "2460593",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "16:00",
+     "15:30"
+    ]
+   },
+   "game": {
+    "away": "Santa Rita",
+    "date": "2027-01-29",
+    "gender": "boys",
+    "home": "St. Augustine",
+    "level": "Varsity",
+    "location": "St. Augustine Catholic High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "15:30"
+   },
+   "id": "2460674",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "16:00",
+     "15:30"
+    ]
+   },
+   "game": {
+    "away": "San Miguel",
+    "date": "2027-02-02",
+    "gender": "boys",
+    "home": "St. Augustine",
+    "level": "Varsity",
+    "location": "St. Augustine Catholic High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "15:30"
+   },
+   "id": "2460565",
    "kind": "changed"
   },
   {
    "fields": {
     "date": [
-     "2026-12-11",
-     "2027-01-11"
+     "2026-12-09",
+     "2026-12-17"
     ]
    },
    "game": {
-    "away": "Desert Christian",
-    "date": "2027-01-11",
+    "away": "ALA - Mesa North",
+    "date": "2026-12-17",
+    "gender": "boys",
+    "home": "San Tan Charter",
+    "level": "JV",
+    "location": "San Tan Charter High School",
+    "tags": [],
+    "time": "14:00"
+   },
+   "id": "2563806",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "Horizon Honors",
+    "date": "2027-01-20",
+    "gender": "boys",
+    "home": "ALA - Mesa North",
+    "level": "JV",
+    "location": "American Leadership Academy - Mesa North",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2591945",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Chandler Prep",
+    "date": "2027-01-27",
+    "gender": "boys",
+    "home": "ALA - Mesa North",
+    "level": "JV",
+    "location": "American Leadership Academy - Mesa North",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2591947",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "ALA - Anthem South",
+    "date": "2027-02-03",
+    "gender": "boys",
+    "home": "Arete Prep",
+    "level": "JV",
+    "location": "Arete Preparatory Academy",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2591942",
+   "kind": "added"
+  },
+  {
+   "fields": {
+    "date": [
+     "2026-12-09",
+     "2026-12-14"
+    ]
+   },
+   "game": {
+    "away": "Williams Field",
+    "date": "2026-12-14",
     "gender": "girls",
-    "home": "ALA - Anthem South",
+    "home": "Hamilton",
     "level": "Varsity",
-    "location": "American Leadership Academy - Anthem South",
+    "location": "Hamilton High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "17:30"
+   },
+   "id": "2464344",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "date": [
+     "2026-12-09",
+     "2026-12-14"
+    ]
+   },
+   "game": {
+    "away": "Williams Field",
+    "date": "2026-12-14",
+    "gender": "girls",
+    "home": "Hamilton",
+    "level": "JV",
+    "location": "Hamilton High School",
+    "tags": [],
+    "time": "15:30"
+   },
+   "id": "2464345",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "Campo Verde",
+    "date": "2026-12-17",
+    "gender": "girls",
+    "home": "Desert Ridge",
+    "level": "JV",
+    "location": "Desert Ridge High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2576574",
+   "kind": "added"
+  },
+  {
+   "fields": {
+    "away": [
+     "Willow Canyon",
+     "Ironwood"
+    ],
+    "home": [
+     "Ironwood",
+     "Willow Canyon"
+    ],
+    "location": [
+     "Ironwood High School",
+     "Willow Canyon High School"
+    ]
+   },
+   "game": {
+    "away": "Ironwood",
+    "date": "2027-01-21",
+    "gender": "girls",
+    "home": "Willow Canyon",
+    "level": "Varsity",
+    "location": "Willow Canyon High School",
     "tags": [
      "Region"
     ],
     "time": "18:00"
    },
-   "id": "2462811",
+   "id": "2458703",
    "kind": "changed"
   },
   {
    "game": {
-    "away": "Desert Christian",
+    "away": "Goodyear",
+    "date": "2027-01-04",
+    "gender": "girls",
+    "home": "Copper Canyon",
+    "level": "Freshman/Sophomore",
+    "location": "Copper Canyon High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2591941",
+   "kind": "added"
+  },
+  {
+   "fields": {
+    "away": [
+     "Willow Canyon",
+     "Ironwood"
+    ],
+    "home": [
+     "Ironwood",
+     "Willow Canyon"
+    ],
+    "location": [
+     "Ironwood High School",
+     "Willow Canyon High School"
+    ]
+   },
+   "game": {
+    "away": "Ironwood",
+    "date": "2027-01-21",
+    "gender": "girls",
+    "home": "Willow Canyon",
+    "level": "JV",
+    "location": "Willow Canyon High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2458704",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "Copper Canyon",
     "date": "2027-01-25",
     "gender": "girls",
-    "home": "ALA - Anthem South",
+    "home": "Sierra Linda",
+    "level": "Freshman/Sophomore",
+    "location": "Sierra Linda High School",
+    "tags": [],
+    "time": "18:00"
+   },
+   "id": "2591756",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Sierra Linda",
+    "date": "2027-02-03",
+    "gender": "girls",
+    "home": "Copper Canyon",
+    "level": "Freshman/Sophomore",
+    "location": "Copper Canyon High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2591757",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "St. John Paul II",
+    "date": "2027-01-08",
+    "gender": "girls",
+    "home": "ALA - West Foothills",
+    "level": "JV",
+    "location": "American Leadership Academy - West Foothills",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2591935",
+   "kind": "added"
+  },
+  {
+   "fields": {
+    "away": [
+     "Desert Christian",
+     "ALA - Anthem South"
+    ],
+    "home": [
+     "ALA - Anthem South",
+     "Desert Christian"
+    ],
+    "location": [
+     "American Leadership Academy - Anthem South",
+     "Desert Christian High School"
+    ]
+   },
+   "game": {
+    "away": "ALA - Anthem South",
+    "date": "2027-01-25",
+    "gender": "girls",
+    "home": "Desert Christian",
     "level": "Varsity",
-    "location": "American Leadership Academy - Anthem South",
+    "location": "Desert Christian High School",
     "tags": [
      "Region"
     ],
     "time": "16:00"
    },
    "id": "2591392",
-   "kind": "added"
+   "kind": "changed"
   }
  ],
- "run_at": "2026-12-08T15:37:46+00:00"
+ "run_at": "2026-12-09T01:54:44+00:00"
 }
