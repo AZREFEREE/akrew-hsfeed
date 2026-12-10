@@ -1,45 +1,215 @@
 {
  "changes": [
   {
+   "fields": {
+    "time": [
+     "19:00",
+     "18:00"
+    ]
+   },
    "game": {
-    "away": "Chandler Prep",
-    "date": "2026-12-18",
+    "away": "West Point",
+    "date": "2026-12-10",
     "gender": "boys",
-    "home": "Arete Prep",
-    "level": "JV",
-    "location": "Arete Preparatory Academy",
-    "tags": [],
+    "home": "Gila Ridge",
+    "level": "Varsity",
+    "location": "Gila Ridge High School",
+    "tags": [
+     "Freedom"
+    ],
     "time": "18:00"
    },
-   "id": "2592111",
-   "kind": "added"
+   "id": "2459876",
+   "kind": "changed"
   },
   {
+   "fields": {
+    "date": [
+     "2026-12-09",
+     "2027-01-14"
+    ]
+   },
    "game": {
-    "away": "Horizon Honors",
-    "date": "2027-01-15",
+    "away": "West Point",
+    "date": "2027-01-14",
     "gender": "boys",
-    "home": "Scottsdale Prep",
+    "home": "Queen Creek",
+    "level": "Varsity",
+    "location": "Queen Creek High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2459864",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "date": [
+     "2027-02-03",
+     "2027-01-18"
+    ]
+   },
+   "game": {
+    "away": "Carl Hayden",
+    "date": "2027-01-18",
+    "gender": "boys",
+    "home": "Trevor G. Browne",
+    "level": "Varsity",
+    "location": "Trevor G. Browne High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "19:00"
+   },
+   "id": "2466008",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "17:00",
+     "16:00"
+    ]
+   },
+   "game": {
+    "away": "West Point",
+    "date": "2026-12-10",
+    "gender": "boys",
+    "home": "Gila Ridge",
     "level": "JV",
-    "location": "Scottsdale Preparatory Academy",
+    "location": "Gila Ridge High School",
     "tags": [],
     "time": "16:00"
    },
-   "id": "2592114",
+   "id": "2459877",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "date": [
+     "2026-12-09",
+     "2027-01-14"
+    ]
+   },
+   "game": {
+    "away": "West Point",
+    "date": "2027-01-14",
+    "gender": "boys",
+    "home": "Queen Creek",
+    "level": "JV",
+    "location": "Queen Creek High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2459865",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "date": [
+     "2027-02-03",
+     "2027-01-18"
+    ]
+   },
+   "game": {
+    "away": "Carl Hayden",
+    "date": "2027-01-18",
+    "gender": "boys",
+    "home": "Trevor G. Browne",
+    "level": "JV",
+    "location": "Trevor G. Browne High School",
+    "tags": [],
+    "time": "17:00"
+   },
+   "id": "2466009",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "Copper Canyon",
+    "date": "2027-01-12",
+    "gender": "boys",
+    "home": "West Point",
+    "level": "Freshman/Sophomore",
+    "location": "West Point High School",
+    "tags": [],
+    "time": "18:00"
+   },
+   "id": "2592278",
+   "kind": "added"
+  },
+  {
+   "fields": {
+    "date": [
+     "2027-02-03",
+     "2027-01-18"
+    ]
+   },
+   "game": {
+    "away": "Carl Hayden",
+    "date": "2027-01-18",
+    "gender": "boys",
+    "home": "Trevor G. Browne",
+    "level": "Freshman/Sophomore",
+    "location": "Trevor G. Browne High School",
+    "tags": [],
+    "time": "15:00"
+   },
+   "id": "2466010",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "18:00",
+     "17:00"
+    ]
+   },
+   "game": {
+    "away": "Cactus",
+    "date": "2027-01-18",
+    "gender": "boys",
+    "home": "Lee Williams",
+    "level": "Varsity",
+    "location": "Lee Williams High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "17:00"
+   },
+   "id": "2497797",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "Cactus Shadows",
+    "date": "2027-01-19",
+    "gender": "boys",
+    "home": "Flagstaff",
+    "level": "Varsity",
+    "location": "Flagstaff High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "15:00"
+   },
+   "id": "2592156",
    "kind": "added"
   },
   {
    "game": {
-    "away": "Horizon Honors",
+    "away": "Cactus Shadows",
     "date": "2027-01-19",
     "gender": "boys",
-    "home": "Arete Prep",
+    "home": "Flagstaff",
     "level": "JV",
-    "location": "Arete Preparatory Academy",
+    "location": "Flagstaff High School",
     "tags": [],
-    "time": "15:45"
+    "time": "13:00"
    },
-   "id": "2592122",
+   "id": "2592157",
    "kind": "added"
   },
   {
@@ -50,98 +220,254 @@
     ]
    },
    "game": {
-    "away": "Red Mountain",
-    "date": "2027-01-08",
-    "gender": "girls",
-    "home": "Trevor G. Browne",
+    "away": "Madison Highland",
+    "date": "2026-12-17",
+    "gender": "boys",
+    "home": "Highland Prep",
     "level": "Varsity",
-    "location": "Trevor G. Browne High School",
+    "location": "Highland Prep",
     "tags": [
      "Freedom"
     ],
     "time": "19:00"
    },
-   "id": "2464589",
+   "id": "2530158",
    "kind": "changed"
   },
   {
    "fields": {
     "time": [
      "18:00",
-     "14:00"
+     "16:00"
     ]
    },
    "game": {
-    "away": "Maryvale",
-    "date": "2027-02-01",
-    "gender": "girls",
-    "home": "Trevor G. Browne",
-    "level": "Freshman/Sophomore",
-    "location": "Trevor G. Browne High School",
-    "tags": [],
-    "time": "14:00"
+    "away": "Amphitheater",
+    "date": "2027-01-27",
+    "gender": "boys",
+    "home": "Pusch Ridge",
+    "level": "Varsity",
+    "location": "Pusch Ridge Christian Academy",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
    },
-   "id": "2465849",
+   "id": "2522706",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "date": [
+     "2026-12-09",
+     "2027-01-04"
+    ],
+    "time": [
+     "14:00",
+     "17:00"
+    ]
+   },
+   "game": {
+    "away": "Anthem Prep",
+    "date": "2027-01-04",
+    "gender": "boys",
+    "home": "Tempe Prep",
+    "level": "Varsity",
+    "location": "Tempe Sports Complex",
+    "tags": [
+     "Region"
+    ],
+    "time": "17:00"
+   },
+   "id": "2440288",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "16:00",
+     "15:30"
+    ]
+   },
+   "game": {
+    "away": "Catalina",
+    "date": "2027-01-22",
+    "gender": "boys",
+    "home": "St. Augustine",
+    "level": "Varsity",
+    "location": "St. Augustine Catholic High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "15:30"
+   },
+   "id": "2460664",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "19:00",
+     "18:00"
+    ]
+   },
+   "game": {
+    "away": "Mesa",
+    "date": "2027-01-06",
+    "gender": "girls",
+    "home": "Perry",
+    "level": "Varsity",
+    "location": "Perry High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2465157",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "17:00",
+     "16:00"
+    ]
+   },
+   "game": {
+    "away": "Mesa",
+    "date": "2027-01-06",
+    "gender": "girls",
+    "home": "Perry",
+    "level": "JV",
+    "location": "Perry High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2465158",
    "kind": "changed"
   },
   {
    "game": {
-    "away": "Anthem Prep",
-    "date": "2027-01-19",
+    "away": "Copper Canyon",
+    "date": "2027-01-12",
     "gender": "girls",
-    "home": "Trivium Prep",
+    "home": "West Point",
+    "level": "Freshman/Sophomore",
+    "location": "West Point High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2592279",
+   "kind": "added"
+  },
+  {
+   "fields": {
+    "time": [
+     "16:00",
+     "17:00"
+    ]
+   },
+   "game": {
+    "away": "Madison Highland",
+    "date": "2026-12-17",
+    "gender": "girls",
+    "home": "Highland Prep",
     "level": "Varsity",
-    "location": "Trivium Preparatory Academy",
+    "location": "Highland Prep",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "17:00"
+   },
+   "id": "2530159",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "16:00",
+     "18:00"
+    ]
+   },
+   "game": {
+    "away": "Pusch Ridge",
+    "date": "2027-01-27",
+    "gender": "girls",
+    "home": "Amphitheater",
+    "level": "Varsity",
+    "location": "Amphitheater High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "18:00"
+   },
+   "id": "2522707",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "date": [
+     "2026-12-09",
+     "2027-01-04"
+    ],
+    "time": [
+     "16:00",
+     "19:00"
+    ]
+   },
+   "game": {
+    "away": "Anthem Prep",
+    "date": "2027-01-04",
+    "gender": "girls",
+    "home": "Tempe Prep",
+    "level": "Varsity",
+    "location": "Tempe Sports Complex",
+    "tags": [
+     "Region"
+    ],
+    "time": "19:00"
+   },
+   "id": "2440289",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "North Phoenix Preparatory",
+    "date": "2027-01-07",
+    "gender": "girls",
+    "home": "Rancho Solano Prep",
+    "level": "Varsity",
+    "location": "Rancho Solano Preparatory School",
     "tags": [
      "Freedom"
     ],
     "time": "16:00"
    },
-   "id": "2591962",
+   "id": "2592282",
    "kind": "added"
   },
   {
+   "fields": {
+    "time": [
+     "18:00",
+     "16:00"
+    ]
+   },
    "game": {
-    "away": "Moon Valley",
-    "date": "2026-12-09",
-    "gender": "boys",
-    "home": "North Canyon",
-    "level": "JV",
-    "location": "North Canyon High School",
-    "tags": [],
+    "away": "ALA - Sierra Vista",
+    "date": "2027-02-01",
+    "gender": "girls",
+    "home": "ALA - Anthem South",
+    "level": "Varsity",
+    "location": "American Leadership Academy - Anthem South",
+    "tags": [
+     "Freedom"
+    ],
     "time": "16:00"
    },
-   "id": "2476867",
-   "kind": "removed"
-  },
-  {
-   "game": {
-    "away": "Agua Fria",
-    "date": "2026-12-11",
-    "gender": "boys",
-    "home": "Moon Valley",
-    "level": "JV",
-    "location": "Moon Valley High School",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2485285",
-   "kind": "removed"
-  },
-  {
-   "game": {
-    "away": "Moon Valley",
-    "date": "2026-12-14",
-    "gender": "boys",
-    "home": "Mingus Union",
-    "level": "JV",
-    "location": "Mingus Union High School",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2493713",
-   "kind": "removed"
+   "id": "2581011",
+   "kind": "changed"
   }
  ],
- "run_at": "2026-12-09T17:59:24+00:00"
+ "run_at": "2026-12-10T08:53:03+00:00"
 }
