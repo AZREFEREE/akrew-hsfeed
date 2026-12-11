@@ -8,62 +8,40 @@
     ]
    },
    "game": {
-    "away": "West Point",
-    "date": "2026-12-10",
+    "away": "Red Mountain",
+    "date": "2027-01-20",
     "gender": "boys",
-    "home": "Gila Ridge",
+    "home": "Dobson",
     "level": "Varsity",
-    "location": "Gila Ridge High School",
-    "tags": [
-     "Freedom"
-    ],
-    "time": "18:00"
-   },
-   "id": "2459876",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "date": [
-     "2026-12-09",
-     "2027-01-14"
-    ]
-   },
-   "game": {
-    "away": "West Point",
-    "date": "2027-01-14",
-    "gender": "boys",
-    "home": "Queen Creek",
-    "level": "Varsity",
-    "location": "Queen Creek High School",
-    "tags": [
-     "Freedom"
-    ],
-    "time": "18:00"
-   },
-   "id": "2459864",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "date": [
-     "2027-02-03",
-     "2027-01-18"
-    ]
-   },
-   "game": {
-    "away": "Carl Hayden",
-    "date": "2027-01-18",
-    "gender": "boys",
-    "home": "Trevor G. Browne",
-    "level": "Varsity",
-    "location": "Trevor G. Browne High School",
+    "location": "Dobson High School",
     "tags": [
      "Region"
     ],
-    "time": "19:00"
+    "time": "18:00"
    },
-   "id": "2466008",
+   "id": "2465324",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "date": [
+     "2026-12-16",
+     "2027-01-22"
+    ]
+   },
+   "game": {
+    "away": "Cactus Canyon",
+    "date": "2027-01-22",
+    "gender": "boys",
+    "home": "Chandler",
+    "level": "Varsity",
+    "location": "Chandler High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2457590",
    "kind": "changed"
   },
   {
@@ -74,324 +52,388 @@
     ]
    },
    "game": {
-    "away": "West Point",
-    "date": "2026-12-10",
+    "away": "Red Mountain",
+    "date": "2027-01-20",
     "gender": "boys",
-    "home": "Gila Ridge",
+    "home": "Dobson",
     "level": "JV",
-    "location": "Gila Ridge High School",
+    "location": "Dobson High School",
     "tags": [],
     "time": "16:00"
    },
-   "id": "2459877",
+   "id": "2465325",
    "kind": "changed"
   },
   {
    "fields": {
     "date": [
-     "2026-12-09",
-     "2027-01-14"
+     "2026-12-16",
+     "2027-01-22"
     ]
    },
    "game": {
-    "away": "West Point",
-    "date": "2027-01-14",
+    "away": "Cactus Canyon",
+    "date": "2027-01-22",
     "gender": "boys",
-    "home": "Queen Creek",
+    "home": "Chandler",
     "level": "JV",
-    "location": "Queen Creek High School",
+    "location": "Chandler High School",
     "tags": [],
     "time": "16:00"
    },
-   "id": "2459865",
+   "id": "2457591",
    "kind": "changed"
   },
   {
    "fields": {
     "date": [
-     "2027-02-03",
-     "2027-01-18"
+     "2026-12-16",
+     "2027-01-22"
     ]
    },
    "game": {
-    "away": "Carl Hayden",
-    "date": "2027-01-18",
+    "away": "Cactus Canyon",
+    "date": "2027-01-22",
     "gender": "boys",
-    "home": "Trevor G. Browne",
-    "level": "JV",
-    "location": "Trevor G. Browne High School",
-    "tags": [],
-    "time": "17:00"
-   },
-   "id": "2466009",
-   "kind": "changed"
-  },
-  {
-   "game": {
-    "away": "Copper Canyon",
-    "date": "2027-01-12",
-    "gender": "boys",
-    "home": "West Point",
+    "home": "Chandler",
     "level": "Freshman/Sophomore",
-    "location": "West Point High School",
+    "location": "Chandler High School",
+    "tags": [],
+    "time": "14:00"
+   },
+   "id": "2457592",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "Mesa",
+    "date": "2027-01-25",
+    "gender": "boys",
+    "home": "Basha",
+    "level": "Freshman/Sophomore",
+    "location": "Basha High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2593116",
+   "kind": "added"
+  },
+  {
+   "fields": {
+    "away": [
+     "Copper Canyon",
+     "Sierra Linda"
+    ],
+    "date": [
+     "2027-01-08",
+     "2027-01-04"
+    ],
+    "home": [
+     "Sierra Linda",
+     "Copper Canyon"
+    ],
+    "location": [
+     "Sierra Linda High School",
+     "Copper Canyon High School"
+    ]
+   },
+   "game": {
+    "away": "Sierra Linda",
+    "date": "2027-01-04",
+    "gender": "boys",
+    "home": "Copper Canyon",
+    "level": "Freshman/Sophomore",
+    "location": "Copper Canyon High School",
     "tags": [],
     "time": "18:00"
    },
-   "id": "2592278",
-   "kind": "added"
+   "id": "2477583",
+   "kind": "changed"
   },
   {
    "fields": {
+    "away": [
+     "St. Augustine",
+     "Sabino"
+    ],
     "date": [
-     "2027-02-03",
-     "2027-01-18"
-    ]
-   },
-   "game": {
-    "away": "Carl Hayden",
-    "date": "2027-01-18",
-    "gender": "boys",
-    "home": "Trevor G. Browne",
-    "level": "Freshman/Sophomore",
-    "location": "Trevor G. Browne High School",
-    "tags": [],
-    "time": "15:00"
-   },
-   "id": "2466010",
-   "kind": "changed"
-  },
-  {
-   "fields": {
+     "2026-12-18",
+     "2027-01-07"
+    ],
+    "home": [
+     "Sabino",
+     "St. Augustine"
+    ],
+    "location": [
+     "Sabino High School",
+     "St. Augustine Catholic High School"
+    ],
     "time": [
      "18:00",
-     "17:00"
-    ]
-   },
-   "game": {
-    "away": "Cactus",
-    "date": "2027-01-18",
-    "gender": "boys",
-    "home": "Lee Williams",
-    "level": "Varsity",
-    "location": "Lee Williams High School",
-    "tags": [
-     "Freedom"
-    ],
-    "time": "17:00"
-   },
-   "id": "2497797",
-   "kind": "changed"
-  },
-  {
-   "game": {
-    "away": "Cactus Shadows",
-    "date": "2027-01-19",
-    "gender": "boys",
-    "home": "Flagstaff",
-    "level": "Varsity",
-    "location": "Flagstaff High School",
-    "tags": [
-     "Freedom"
-    ],
-    "time": "15:00"
-   },
-   "id": "2592156",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Cactus Shadows",
-    "date": "2027-01-19",
-    "gender": "boys",
-    "home": "Flagstaff",
-    "level": "JV",
-    "location": "Flagstaff High School",
-    "tags": [],
-    "time": "13:00"
-   },
-   "id": "2592157",
-   "kind": "added"
-  },
-  {
-   "fields": {
-    "time": [
-     "18:00",
-     "19:00"
-    ]
-   },
-   "game": {
-    "away": "Madison Highland",
-    "date": "2026-12-17",
-    "gender": "boys",
-    "home": "Highland Prep",
-    "level": "Varsity",
-    "location": "Highland Prep",
-    "tags": [
-     "Freedom"
-    ],
-    "time": "19:00"
-   },
-   "id": "2530158",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "time": [
-     "18:00",
-     "16:00"
-    ]
-   },
-   "game": {
-    "away": "Amphitheater",
-    "date": "2027-01-27",
-    "gender": "boys",
-    "home": "Pusch Ridge",
-    "level": "Varsity",
-    "location": "Pusch Ridge Christian Academy",
-    "tags": [
-     "Region"
-    ],
-    "time": "16:00"
-   },
-   "id": "2522706",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "date": [
-     "2026-12-09",
-     "2027-01-04"
-    ],
-    "time": [
-     "14:00",
-     "17:00"
-    ]
-   },
-   "game": {
-    "away": "Anthem Prep",
-    "date": "2027-01-04",
-    "gender": "boys",
-    "home": "Tempe Prep",
-    "level": "Varsity",
-    "location": "Tempe Sports Complex",
-    "tags": [
-     "Region"
-    ],
-    "time": "17:00"
-   },
-   "id": "2440288",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "time": [
-     "16:00",
      "15:30"
     ]
    },
    "game": {
-    "away": "Catalina",
-    "date": "2027-01-22",
+    "away": "Sabino",
+    "date": "2027-01-07",
     "gender": "boys",
     "home": "St. Augustine",
     "level": "Varsity",
     "location": "St. Augustine Catholic High School",
     "tags": [
-     "Region"
+     "Freedom"
     ],
     "time": "15:30"
    },
-   "id": "2460664",
+   "id": "2512806",
    "kind": "changed"
   },
   {
    "fields": {
     "time": [
-     "19:00",
-     "18:00"
+     "18:00",
+     "17:00"
     ]
    },
    "game": {
-    "away": "Mesa",
-    "date": "2027-01-06",
-    "gender": "girls",
-    "home": "Perry",
+    "away": "Catalina",
+    "date": "2026-12-11",
+    "gender": "boys",
+    "home": "ALA - Sierra Vista",
     "level": "Varsity",
-    "location": "Perry High School",
+    "location": "American Leadership Academy - Sierra Vista",
+    "tags": [
+     "Region"
+    ],
+    "time": "17:00"
+   },
+   "id": "2461025",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "Bourgade Catholic",
+    "date": "2026-12-14",
+    "gender": "boys",
+    "home": "Scottsdale Prep",
+    "level": "JV",
+    "location": "Scottsdale Preparatory Academy",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2593101",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Coconino",
+    "date": "2027-01-11",
+    "gender": "girls",
+    "home": "Williams Field",
+    "level": "Varsity",
+    "location": "Williams Field High School",
     "tags": [
      "Freedom"
     ],
     "time": "18:00"
    },
-   "id": "2465157",
+   "id": "2593002",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Coconino",
+    "date": "2027-01-11",
+    "gender": "girls",
+    "home": "Williams Field",
+    "level": "JV",
+    "location": "Williams Field High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2593003",
+   "kind": "added"
+  },
+  {
+   "fields": {
+    "date": [
+     "2026-12-11",
+     "2027-01-18"
+    ]
+   },
+   "game": {
+    "away": "Desert View",
+    "date": "2027-01-18",
+    "gender": "girls",
+    "home": "Douglas",
+    "level": "Varsity",
+    "location": "Douglas High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2494976",
    "kind": "changed"
   },
   {
    "fields": {
     "time": [
-     "17:00",
+     "18:00",
      "16:00"
     ]
    },
    "game": {
-    "away": "Mesa",
-    "date": "2027-01-06",
+    "away": "Maricopa",
+    "date": "2027-01-26",
     "gender": "girls",
-    "home": "Perry",
+    "home": "North",
+    "level": "Varsity",
+    "location": "North High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2474488",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "date": [
+     "2026-12-11",
+     "2027-01-18"
+    ]
+   },
+   "game": {
+    "away": "Desert View",
+    "date": "2027-01-18",
+    "gender": "girls",
+    "home": "Douglas",
     "level": "JV",
-    "location": "Perry High School",
+    "location": "Douglas High School",
     "tags": [],
     "time": "16:00"
    },
-   "id": "2465158",
+   "id": "2494977",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "away": [
+     "Maricopa",
+     "North"
+    ],
+    "home": [
+     "North",
+     "Maricopa"
+    ],
+    "location": [
+     "North High School",
+     "Maricopa High School"
+    ]
+   },
+   "game": {
+    "away": "North",
+    "date": "2027-01-26",
+    "gender": "girls",
+    "home": "Maricopa",
+    "level": "JV",
+    "location": "Maricopa High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2474489",
    "kind": "changed"
   },
   {
    "game": {
-    "away": "Copper Canyon",
-    "date": "2027-01-12",
+    "away": "Poston Butte",
+    "date": "2027-01-26",
     "gender": "girls",
-    "home": "West Point",
-    "level": "Freshman/Sophomore",
-    "location": "West Point High School",
+    "home": "ALA - Gilbert North",
+    "level": "JV",
+    "location": "American Leadership Academy - Gilbert",
     "tags": [],
     "time": "16:00"
    },
-   "id": "2592279",
+   "id": "2593178",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Glendale Prep",
+    "date": "2026-12-14",
+    "gender": "girls",
+    "home": "ALA - Vistancia",
+    "level": "Varsity",
+    "location": "American Leadership Academy - Vistancia",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "16:00"
+   },
+   "id": "2593117",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Wickenburg",
+    "date": "2026-12-14",
+    "gender": "girls",
+    "home": "Tonopah Valley",
+    "level": "Varsity",
+    "location": "Tonopah Valley High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "16:00"
+   },
+   "id": "2520799",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Sabino",
+    "date": "2026-12-18",
+    "gender": "girls",
+    "home": "St. Augustine",
+    "level": "Varsity",
+    "location": "St. Augustine Catholic High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "16:00"
+   },
+   "id": "2512807",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "St. Augustine",
+    "date": "2027-01-11",
+    "gender": "girls",
+    "home": "Andrada Polytechnic",
+    "level": "Varsity",
+    "location": "Andrada Polytechnic High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2531423",
    "kind": "added"
   },
   {
    "fields": {
     "time": [
      "16:00",
-     "17:00"
+     "17:30"
     ]
    },
    "game": {
-    "away": "Madison Highland",
-    "date": "2026-12-17",
-    "gender": "girls",
-    "home": "Highland Prep",
-    "level": "Varsity",
-    "location": "Highland Prep",
-    "tags": [
-     "Freedom"
-    ],
-    "time": "17:00"
-   },
-   "id": "2530159",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "time": [
-     "16:00",
-     "18:00"
-    ]
-   },
-   "game": {
-    "away": "Pusch Ridge",
-    "date": "2027-01-27",
+    "away": "Sabino",
+    "date": "2027-01-13",
     "gender": "girls",
     "home": "Amphitheater",
     "level": "Varsity",
@@ -399,75 +441,345 @@
     "tags": [
      "Region"
     ],
-    "time": "18:00"
+    "time": "17:30"
    },
-   "id": "2522707",
+   "id": "2522447",
    "kind": "changed"
-  },
-  {
-   "fields": {
-    "date": [
-     "2026-12-09",
-     "2027-01-04"
-    ],
-    "time": [
-     "16:00",
-     "19:00"
-    ]
-   },
-   "game": {
-    "away": "Anthem Prep",
-    "date": "2027-01-04",
-    "gender": "girls",
-    "home": "Tempe Prep",
-    "level": "Varsity",
-    "location": "Tempe Sports Complex",
-    "tags": [
-     "Region"
-    ],
-    "time": "19:00"
-   },
-   "id": "2440289",
-   "kind": "changed"
-  },
-  {
-   "game": {
-    "away": "North Phoenix Preparatory",
-    "date": "2027-01-07",
-    "gender": "girls",
-    "home": "Rancho Solano Prep",
-    "level": "Varsity",
-    "location": "Rancho Solano Preparatory School",
-    "tags": [
-     "Freedom"
-    ],
-    "time": "16:00"
-   },
-   "id": "2592282",
-   "kind": "added"
   },
   {
    "fields": {
     "time": [
      "18:00",
-     "16:00"
+     "17:00"
     ]
    },
    "game": {
     "away": "ALA - Sierra Vista",
-    "date": "2027-02-01",
+    "date": "2026-12-11",
     "gender": "girls",
-    "home": "ALA - Anthem South",
+    "home": "Catalina",
     "level": "Varsity",
-    "location": "American Leadership Academy - Anthem South",
+    "location": "Catalina Magnet High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "17:00"
+   },
+   "id": "2462805",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "St. Augustine",
+    "date": "2026-12-16",
+    "gender": "girls",
+    "home": "Santa Cruz Valley",
+    "level": "Varsity",
+    "location": "Santa Cruz Valley Union High School",
     "tags": [
      "Freedom"
     ],
     "time": "16:00"
    },
-   "id": "2581011",
-   "kind": "changed"
+   "id": "2500494",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "North Phoenix Preparatory",
+    "date": "2027-01-05",
+    "gender": "girls",
+    "home": "Wickenburg",
+    "level": "Varsity",
+    "location": "Wickenburg High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2449039",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Wickenburg",
+    "date": "2027-01-07",
+    "gender": "girls",
+    "home": "Kingman Academy",
+    "level": "Varsity",
+    "location": "Kingman High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2448959",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Desert Christian",
+    "date": "2027-01-08",
+    "gender": "girls",
+    "home": "St. Augustine",
+    "level": "Varsity",
+    "location": "St. Augustine Catholic High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "16:00"
+   },
+   "id": "2569446",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Mohave Accelerated",
+    "date": "2027-01-11",
+    "gender": "girls",
+    "home": "Wickenburg",
+    "level": "Varsity",
+    "location": "Wickenburg High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2449015",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "ALA - Anthem South",
+    "date": "2027-01-13",
+    "gender": "girls",
+    "home": "St. Augustine",
+    "level": "Varsity",
+    "location": "St. Augustine Catholic High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2462751",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Anthem Prep",
+    "date": "2027-01-13",
+    "gender": "girls",
+    "home": "Wickenburg",
+    "level": "Varsity",
+    "location": "Wickenburg High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "16:00"
+   },
+   "id": "2529091",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "St. Augustine",
+    "date": "2027-01-15",
+    "gender": "girls",
+    "home": "Desert Christian",
+    "level": "Varsity",
+    "location": "Desert Christian High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2462741",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Wickenburg",
+    "date": "2027-01-19",
+    "gender": "girls",
+    "home": "Trivium Prep",
+    "level": "Varsity",
+    "location": "Trivium Preparatory Academy",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2449059",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "St. Augustine",
+    "date": "2027-01-20",
+    "gender": "girls",
+    "home": "ALA - Sierra Vista",
+    "level": "Varsity",
+    "location": "American Leadership Academy - Sierra Vista",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2462539",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Mountainside",
+    "date": "2027-01-21",
+    "gender": "girls",
+    "home": "Wickenburg",
+    "level": "Varsity",
+    "location": "Wickenburg High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2449031",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "St. Augustine",
+    "date": "2027-01-22",
+    "gender": "girls",
+    "home": "Catalina",
+    "level": "Varsity",
+    "location": "Catalina Magnet High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "18:00"
+   },
+   "id": "2462529",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Santa Cruz Valley",
+    "date": "2027-01-27",
+    "gender": "girls",
+    "home": "St. Augustine",
+    "level": "Varsity",
+    "location": "St. Augustine Catholic High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "14:00"
+   },
+   "id": "2462523",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Wickenburg",
+    "date": "2027-01-27",
+    "gender": "girls",
+    "home": "Parker",
+    "level": "Varsity",
+    "location": "Parker High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2449055",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Heritage Acad Mesa",
+    "date": "2027-02-02",
+    "gender": "girls",
+    "home": "Wickenburg",
+    "level": "Varsity",
+    "location": "Wickenburg High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2448943",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "St. Augustine",
+    "date": "2027-02-02",
+    "gender": "girls",
+    "home": "San Miguel",
+    "level": "Varsity",
+    "location": "Kino Sports Complex South",
+    "tags": [
+     "Region"
+    ],
+    "time": "18:00"
+   },
+   "id": "2462495",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Desert Edge",
+    "date": "2026-12-11",
+    "gender": "girls",
+    "home": "Copper Canyon",
+    "level": "JV",
+    "location": "Copper Canyon High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2491710",
+   "kind": "removed"
+  },
+  {
+   "game": {
+    "away": "West Point",
+    "date": "2026-12-15",
+    "gender": "boys",
+    "home": "Copper Canyon",
+    "level": "Freshman/Sophomore",
+    "location": "Copper Canyon High School",
+    "tags": [],
+    "time": "18:00"
+   },
+   "id": "2459802",
+   "kind": "removed"
+  },
+  {
+   "game": {
+    "away": "Yuma",
+    "date": "2026-12-15",
+    "gender": "boys",
+    "home": "Parker",
+    "level": "JV",
+    "location": "Parker High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2526917",
+   "kind": "removed"
+  },
+  {
+   "game": {
+    "away": "Cholla",
+    "date": "2026-12-15",
+    "gender": "boys",
+    "home": "Catalina",
+    "level": "JV",
+    "location": "Catalina Magnet High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2590301",
+   "kind": "removed"
   }
  ],
- "run_at": "2026-12-10T08:53:03+00:00"
+ "run_at": "2026-12-11T05:57:03+00:00"
 }
