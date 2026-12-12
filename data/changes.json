@@ -1,139 +1,175 @@
 {
  "changes": [
   {
-   "fields": {
-    "time": [
-     "18:00",
-     "17:00"
-    ]
-   },
    "game": {
     "away": "Moon Valley",
     "date": "2026-12-14",
     "gender": "boys",
     "home": "Mingus Union",
-    "level": "Varsity",
+    "level": "JV",
     "location": "Mingus Union High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2493713",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Rancho Solano Prep",
+    "date": "2027-01-22",
+    "gender": "boys",
+    "home": "Tempe Prep",
+    "level": "Varsity",
+    "location": "Rancho Solano Preparatory School",
     "tags": [
      "Freedom"
     ],
     "time": "17:00"
    },
-   "id": "2493712",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "location": [
-     "Kino Sports Complex South",
-     "Kino Sports North Soccer Stadium Complex"
-    ]
-   },
-   "game": {
-    "away": "Kingman Academy",
-    "date": "2026-12-18",
-    "gender": "boys",
-    "home": "San Miguel",
-    "level": "Varsity",
-    "location": "Kino Sports North Soccer Stadium Complex",
-    "tags": [
-     "Freedom"
-    ],
-    "time": "13:00"
-   },
-   "id": "2530490",
-   "kind": "changed"
+   "id": "2593193",
+   "kind": "added"
   },
   {
    "game": {
-    "away": "Rancho Solano Prep",
-    "date": "2027-01-20",
+    "away": "Scottsdale Prep",
+    "date": "2027-01-11",
     "gender": "boys",
-    "home": "Tempe Prep",
+    "home": "Bourgade Catholic",
     "level": "JV",
-    "location": "Rancho Solano Preparatory School",
+    "location": "Bourgade Catholic High School",
     "tags": [],
     "time": "16:00"
    },
-   "id": "2593194",
+   "id": "2593493",
    "kind": "added"
   },
   {
    "game": {
-    "away": "Horizon Honors",
-    "date": "2027-01-21",
-    "gender": "boys",
-    "home": "Tempe Prep",
+    "away": "Central",
+    "date": "2026-12-15",
+    "gender": "girls",
+    "home": "Alhambra",
     "level": "JV",
-    "location": "Tempe Sports Complex",
-    "tags": [],
-    "time": "20:00"
-   },
-   "id": "2593465",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "West Point",
-    "date": "2027-01-22",
-    "gender": "girls",
-    "home": "Washington",
-    "level": "Freshman/Sophomore",
-    "location": "Washington High School",
+    "location": "Alhambra High School",
     "tags": [],
     "time": "16:00"
    },
-   "id": "2593487",
-   "kind": "added"
+   "id": "2480744",
+   "kind": "removed"
   },
   {
    "game": {
-    "away": "Pueblo",
-    "date": "2027-01-29",
+    "away": "Central",
+    "date": "2027-01-06",
     "gender": "girls",
-    "home": "Sabino",
-    "level": "Varsity",
-    "location": "Sabino High School",
-    "tags": [
-     "Freedom"
-    ],
-    "time": "16:00"
-   },
-   "id": "2593488",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Desert View",
-    "date": "2027-02-04",
-    "gender": "girls",
-    "home": "Vista Grande",
-    "level": "Varsity",
-    "location": "Vista Grande High School",
-    "tags": [
-     "Region"
-    ],
+    "home": "Maricopa",
+    "level": "JV",
+    "location": "Maricopa High School",
+    "tags": [],
     "time": "18:00"
    },
-   "id": "2593467",
-   "kind": "added"
+   "id": "2488629",
+   "kind": "removed"
   },
   {
    "game": {
-    "away": "Rancho Solano Prep",
-    "date": "2027-01-22",
+    "away": "Westview",
+    "date": "2027-01-08",
     "gender": "girls",
-    "home": "Tempe Prep",
-    "level": "Varsity",
-    "location": "Rancho Solano Preparatory School",
-    "tags": [
-     "Freedom"
-    ],
-    "time": "15:00"
+    "home": "Central",
+    "level": "JV",
+    "location": "Central High School",
+    "tags": [],
+    "time": "16:00"
    },
-   "id": "2593195",
-   "kind": "added"
+   "id": "2492290",
+   "kind": "removed"
+  },
+  {
+   "game": {
+    "away": "Metro Tech",
+    "date": "2027-01-11",
+    "gender": "girls",
+    "home": "Central",
+    "level": "JV",
+    "location": "Central High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2477620",
+   "kind": "removed"
+  },
+  {
+   "game": {
+    "away": "Central",
+    "date": "2027-01-14",
+    "gender": "girls",
+    "home": "Desert Edge",
+    "level": "JV",
+    "location": "Desert Edge High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2488637",
+   "kind": "removed"
+  },
+  {
+   "game": {
+    "away": "Central",
+    "date": "2027-01-21",
+    "gender": "girls",
+    "home": "McClintock",
+    "level": "JV",
+    "location": "McClintock High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2488645",
+   "kind": "removed"
+  },
+  {
+   "game": {
+    "away": "Verrado",
+    "date": "2027-01-26",
+    "gender": "girls",
+    "home": "Central",
+    "level": "JV",
+    "location": "Central High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2488605",
+   "kind": "removed"
+  },
+  {
+   "game": {
+    "away": "Lake Havasu",
+    "date": "2027-01-28",
+    "gender": "girls",
+    "home": "Central",
+    "level": "JV",
+    "location": "Central High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2482680",
+   "kind": "removed"
+  },
+  {
+   "game": {
+    "away": "Central",
+    "date": "2027-02-02",
+    "gender": "girls",
+    "home": "Betty H. Fairfax",
+    "level": "JV",
+    "location": "Betty H. Fairfax High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2488653",
+   "kind": "removed"
   }
  ],
- "run_at": "2026-12-12T01:36:19+00:00"
+ "run_at": "2026-12-12T19:45:45+00:00"
 }
