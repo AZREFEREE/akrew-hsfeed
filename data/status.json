@@ -1,16 +1,25 @@
 {
- "changes": 43,
- "errors": [],
- "games": 4791,
- "minutes": 29.6,
+ "changes": 8,
+ "errors": [
+  "HTTP 502 on /schedules/soccer-winter-boys/5a/varsity?page=2",
+  "HTTP 502 on /schedules/soccer-winter-boys/5a/jv",
+  "HTTP 502 on /schedules/soccer-winter-boys/5a/fr-so?page=2",
+  "HTTP 502 on /schedules/soccer-winter-boys/4a/varsity?page=7",
+  "HTTP 502 on /schedules/soccer-winter-boys/4a/jv?page=2",
+  "HTTP 502 on /schedules/soccer-winter-boys/3a/varsity?page=4",
+  "HTTP 502 on /schedules/soccer-winter-boys/2a/varsity?page=4"
+ ],
+ "games": 3833,
+ "kept_from_last_run": 964,
+ "minutes": 53.1,
  "quick": false,
  "rankings": 0,
  "rankings_last_season": 466,
- "requests": 173,
- "run_at": "2026-12-11T05:57:03+00:00",
+ "requests": 147,
+ "run_at": "2026-12-12T01:36:19+00:00",
  "schools": 217,
  "season": "2026-2027",
  "source": "https://azpreps365.com",
  "standings": 417,
- "tournament_days": 26
+ "tournament_days": 24
 }
