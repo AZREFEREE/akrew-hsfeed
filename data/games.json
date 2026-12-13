@@ -17841,6 +17841,36 @@
   },
   {
    "away": {
+    "mascot": "Toros",
+    "name": "Somerton",
+    "program": "13779",
+    "squad": "jv",
+    "team": "221452"
+   },
+   "date": "2026-12-09",
+   "gender": "boys",
+   "home": {
+    "mascot": "Sidewinders",
+    "name": "San Luis",
+    "program": "381",
+    "squad": "jv",
+    "team": "229124"
+   },
+   "id": "2464353",
+   "level": "JV",
+   "listed_in": [
+    "4A",
+    "6A"
+   ],
+   "location": "San Luis High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Sidewinders",
     "name": "San Luis",
     "program": "426",
@@ -17870,6 +17900,36 @@
    ],
    "time": "18:00",
    "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Sidewinders",
+    "name": "San Luis",
+    "program": "426",
+    "squad": "jv",
+    "team": "229130"
+   },
+   "date": "2026-12-09",
+   "gender": "girls",
+   "home": {
+    "mascot": "Toros",
+    "name": "Somerton",
+    "program": "13780",
+    "squad": "jv",
+    "team": "221456"
+   },
+   "id": "2464355",
+   "level": "JV",
+   "listed_in": [
+    "4A",
+    "6A"
+   ],
+   "location": "Somerton High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -28453,7 +28513,7 @@
    ],
    "location": "Red Mountain High School",
    "page_level": "JV",
-   "result": null,
+   "result": "4-1",
    "tags": [],
    "time": "12:00",
    "time_raw": "12:00 pm"
@@ -28482,7 +28542,7 @@
    ],
    "location": "Red Mountain High School",
    "page_level": "JV",
-   "result": null,
+   "result": "3-0",
    "tags": [],
    "time": "14:00",
    "time_raw": "2:00 pm"
@@ -145287,6 +145347,7 @@
     "Freedom",
     "Freedom",
     "Freedom",
+    "Freedom",
     "Freedom"
    ]
   },
@@ -145438,5 +145499,5 @@
    ]
   }
  ],
- "updated": "2026-12-12T19:45:45+00:00"
+ "updated": "2026-12-13T08:41:25+00:00"
 }
