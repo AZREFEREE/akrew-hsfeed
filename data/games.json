@@ -4902,6 +4902,130 @@
   },
   {
    "away": {
+    "mascot": "Dust Devil",
+    "name": "Santa Cruz Valley",
+    "program": "3784",
+    "squad": "varsity",
+    "team": "229528"
+   },
+   "date": "2026-12-02",
+   "gender": "boys",
+   "home": {
+    "mascot": "Titans",
+    "name": "Chandler Prep",
+    "program": "3650",
+    "squad": "varsity",
+    "team": "219121"
+   },
+   "id": "2523270",
+   "level": "Varsity",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Seton Catholic High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Dust Devil",
+    "name": "Santa Cruz Valley",
+    "program": "3785",
+    "squad": "varsity",
+    "team": "229530"
+   },
+   "date": "2026-12-02",
+   "gender": "girls",
+   "home": {
+    "mascot": "Titans",
+    "name": "Chandler Prep",
+    "program": "3651",
+    "squad": "varsity",
+    "team": "219125"
+   },
+   "id": "2523271",
+   "level": "Varsity",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Seton Catholic High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Knights",
+    "name": "Tempe Prep",
+    "program": "1465",
+    "squad": "varsity",
+    "team": "217742"
+   },
+   "date": "2026-12-02",
+   "gender": "boys",
+   "home": {
+    "mascot": "Mustangs",
+    "name": "Rancho Solano Prep",
+    "program": "13393",
+    "squad": "varsity",
+    "team": "213328"
+   },
+   "id": "2528554",
+   "level": "Varsity",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Rancho Solano Preparatory School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "19:00",
+   "time_raw": "7:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Knights",
+    "name": "Tempe Prep",
+    "program": "1466",
+    "squad": "varsity",
+    "team": "217744"
+   },
+   "date": "2026-12-02",
+   "gender": "girls",
+   "home": {
+    "mascot": "Mustangs",
+    "name": "Rancho Solano Prep",
+    "program": "10287",
+    "squad": "varsity",
+    "team": "213330"
+   },
+   "id": "2528555",
+   "level": "Varsity",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Rancho Solano Preparatory School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "17:00",
+   "time_raw": "5:00 pm"
+  },
+  {
+   "away": {
     "mascot": "",
     "name": "Calexico (CA) (Calexico CA)",
     "program": "5543",
@@ -5351,6 +5475,35 @@
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Knights",
+    "name": "Tempe Prep",
+    "program": "1465",
+    "squad": "jv",
+    "team": "235078"
+   },
+   "date": "2026-12-02",
+   "gender": "boys",
+   "home": {
+    "mascot": "Mustangs",
+    "name": "Rancho Solano Prep",
+    "program": "13393",
+    "squad": "jv",
+    "team": "235104"
+   },
+   "id": "2580937",
+   "level": "JV",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Rancho Solano Preparatory School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "15:00",
+   "time_raw": "3:00 pm"
   },
   {
    "away": {
@@ -22525,7 +22678,7 @@
    ],
    "location": "Valley Vista High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "7-1",
    "tags": [
     "Freedom"
    ],
@@ -25719,7 +25872,7 @@
    ],
    "location": "Sierra Linda High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "10-0",
    "tags": [
     "Freedom"
    ],
@@ -26350,7 +26503,7 @@
    ],
    "location": "Tempe High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "3-1",
    "tags": [
     "Freedom"
    ],
@@ -26441,12 +26594,41 @@
    ],
    "location": "Eastmark High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-6",
    "tags": [
     "Freedom"
    ],
    "time": "18:00",
    "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Sabercats",
+    "name": "Saguaro",
+    "program": "1713",
+    "squad": "jv",
+    "team": "211486"
+   },
+   "date": "2026-12-11",
+   "gender": "girls",
+   "home": {
+    "mascot": "Firebirds",
+    "name": "Eastmark",
+    "program": "12249",
+    "squad": "jv",
+    "team": "230758"
+   },
+   "id": "2480948",
+   "level": "JV",
+   "listed_in": [
+    "4A"
+   ],
+   "location": "Eastmark High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -26652,7 +26834,7 @@
    ],
    "location": "Glendale High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-0",
    "tags": [
     "Freedom"
    ],
@@ -33784,6 +33966,35 @@
   },
   {
    "away": {
+    "mascot": "Bobcats",
+    "name": "Central",
+    "program": "3635",
+    "squad": "jv",
+    "team": "218614"
+   },
+   "date": "2026-12-15",
+   "gender": "girls",
+   "home": {
+    "mascot": "Lions",
+    "name": "Alhambra",
+    "program": "1490",
+    "squad": "jv",
+    "team": "223046"
+   },
+   "id": "2480744",
+   "level": "JV",
+   "listed_in": [
+    "5A"
+   ],
+   "location": "Alhambra High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Mustangs",
     "name": "North",
     "program": "385",
@@ -35727,8 +35938,8 @@
    "tags": [
     "Freedom"
    ],
-   "time": "18:00",
-   "time_raw": "6:00 pm"
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -36521,7 +36732,7 @@
     "2A",
     "3A"
    ],
-   "location": "Heritage Academy - Maricopa",
+   "location": "Copper Sky Recreation Complex",
    "page_level": "JV",
    "result": null,
    "tags": [],
@@ -41480,7 +41691,7 @@
    "listed_in": [
     "2A"
    ],
-   "location": "Tempe Sports Complex",
+   "location": "Anthem Preparatory Academy",
    "page_level": "Varsity",
    "result": null,
    "tags": [
@@ -41511,7 +41722,7 @@
    "listed_in": [
     "2A"
    ],
-   "location": "Tempe Sports Complex",
+   "location": "Anthem Preparatory Academy",
    "page_level": "Varsity",
    "result": null,
    "tags": [
@@ -41850,8 +42061,8 @@
    "page_level": "JV",
    "result": null,
    "tags": [],
-   "time": "17:00",
-   "time_raw": "5:00 pm"
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -41881,8 +42092,8 @@
    "tags": [
     "Region"
    ],
-   "time": "18:00",
-   "time_raw": "6:00 pm"
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -48591,6 +48802,35 @@
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Bobcats",
+    "name": "Central",
+    "program": "3635",
+    "squad": "jv",
+    "team": "218614"
+   },
+   "date": "2027-01-06",
+   "gender": "girls",
+   "home": {
+    "mascot": "Rams",
+    "name": "Maricopa",
+    "program": "1663",
+    "squad": "jv",
+    "team": "228174"
+   },
+   "id": "2488629",
+   "level": "JV",
+   "listed_in": [
+    "5A"
+   ],
+   "location": "Maricopa High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
   },
   {
    "away": {
@@ -58709,6 +58949,35 @@
   },
   {
    "away": {
+    "mascot": "Knights",
+    "name": "Westview",
+    "program": "3368",
+    "squad": "jv",
+    "team": "215370"
+   },
+   "date": "2027-01-08",
+   "gender": "girls",
+   "home": {
+    "mascot": "Bobcats",
+    "name": "Central",
+    "program": "3635",
+    "squad": "jv",
+    "team": "218614"
+   },
+   "id": "2492290",
+   "level": "JV",
+   "listed_in": [
+    "5A"
+   ],
+   "location": "Central High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Skyhawks",
     "name": "Deer Valley",
     "program": "3675",
@@ -63618,6 +63887,35 @@
    ],
    "time": "18:00",
    "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Knights",
+    "name": "Metro Tech",
+    "program": "8231",
+    "squad": "jv",
+    "team": "230376"
+   },
+   "date": "2027-01-11",
+   "gender": "girls",
+   "home": {
+    "mascot": "Bobcats",
+    "name": "Central",
+    "program": "3635",
+    "squad": "jv",
+    "team": "218614"
+   },
+   "id": "2477620",
+   "level": "JV",
+   "listed_in": [
+    "5A"
+   ],
+   "location": "Central High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -72912,7 +73210,7 @@
    "listed_in": [
     "3A"
    ],
-   "location": "Anderson Auto Group Fieldhouse",
+   "location": "Rotary Park City of Bullhead City",
    "page_level": "Varsity",
    "result": null,
    "tags": [
@@ -75892,6 +76190,35 @@
    ],
    "time": "18:00",
    "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Bobcats",
+    "name": "Central",
+    "program": "3635",
+    "squad": "jv",
+    "team": "218614"
+   },
+   "date": "2027-01-14",
+   "gender": "girls",
+   "home": {
+    "mascot": "Scorpions",
+    "name": "Desert Edge",
+    "program": "2226",
+    "squad": "jv",
+    "team": "211584"
+   },
+   "id": "2488637",
+   "level": "JV",
+   "listed_in": [
+    "5A"
+   ],
+   "location": "Desert Edge High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -88239,6 +88566,65 @@
   },
   {
    "away": {
+    "mascot": "Eagles",
+    "name": "Scottsdale Christian",
+    "program": "2340",
+    "squad": "jv",
+    "team": "227524"
+   },
+   "date": "2027-01-19",
+   "gender": "boys",
+   "home": {
+    "mascot": "Mavericks",
+    "name": "ALA - Mesa North",
+    "program": "14349",
+    "squad": "jv",
+    "team": "225780"
+   },
+   "id": "2593546",
+   "level": "JV",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "American Leadership Academy - Mesa North",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Panthers",
+    "name": "Maryvale",
+    "program": "427",
+    "squad": "frso",
+    "team": "218516"
+   },
+   "date": "2027-01-19",
+   "gender": "girls",
+   "home": {
+    "mascot": "Aztecs",
+    "name": "Copper Canyon",
+    "program": "3386",
+    "squad": "frso",
+    "team": "235093"
+   },
+   "id": "2593577",
+   "level": "Freshman/Sophomore",
+   "listed_in": [
+    "5A",
+    "6A"
+   ],
+   "location": "Copper Canyon High School",
+   "page_level": "Freshman/Sophomore",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Roughriders",
     "name": "Youngker",
     "program": "1770",
@@ -90158,8 +90544,8 @@
    "page_level": "JV",
    "result": null,
    "tags": [],
-   "time": "17:30",
-   "time_raw": "5:30 pm"
+   "time": "17:00",
+   "time_raw": "5:00 pm"
   },
   {
    "away": {
@@ -90187,8 +90573,8 @@
    "page_level": "JV",
    "result": null,
    "tags": [],
-   "time": "16:00",
-   "time_raw": "4:00 pm"
+   "time": "15:00",
+   "time_raw": "3:00 pm"
   },
   {
    "away": {
@@ -96622,6 +97008,35 @@
    ],
    "time": "18:00",
    "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Bobcats",
+    "name": "Central",
+    "program": "3635",
+    "squad": "jv",
+    "team": "218614"
+   },
+   "date": "2027-01-21",
+   "gender": "girls",
+   "home": {
+    "mascot": "Chargers",
+    "name": "McClintock",
+    "program": "2819",
+    "squad": "jv",
+    "team": "223776"
+   },
+   "id": "2488645",
+   "level": "JV",
+   "listed_in": [
+    "5A"
+   ],
+   "location": "McClintock High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -112049,6 +112464,35 @@
   },
   {
    "away": {
+    "mascot": "Vipers",
+    "name": "Verrado",
+    "program": "3614",
+    "squad": "jv",
+    "team": "219047"
+   },
+   "date": "2027-01-26",
+   "gender": "girls",
+   "home": {
+    "mascot": "Bobcats",
+    "name": "Central",
+    "program": "3635",
+    "squad": "jv",
+    "team": "218614"
+   },
+   "id": "2488605",
+   "level": "JV",
+   "listed_in": [
+    "5A"
+   ],
+   "location": "Central High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Knights",
     "name": "Westview",
     "program": "3367",
@@ -121679,6 +122123,35 @@
    ],
    "time": "18:00",
    "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Knights",
+    "name": "Lake Havasu",
+    "program": "440",
+    "squad": "jv",
+    "team": "217114"
+   },
+   "date": "2027-01-28",
+   "gender": "girls",
+   "home": {
+    "mascot": "Bobcats",
+    "name": "Central",
+    "program": "3635",
+    "squad": "jv",
+    "team": "218614"
+   },
+   "id": "2482680",
+   "level": "JV",
+   "listed_in": [
+    "5A"
+   ],
+   "location": "Central High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -134388,6 +134861,35 @@
   },
   {
    "away": {
+    "mascot": "Bobcats",
+    "name": "Central",
+    "program": "3635",
+    "squad": "jv",
+    "team": "218614"
+   },
+   "date": "2027-02-02",
+   "gender": "girls",
+   "home": {
+    "mascot": "Stampede",
+    "name": "Betty H. Fairfax",
+    "program": "2998",
+    "squad": "jv",
+    "team": "228468"
+   },
+   "id": "2488653",
+   "level": "JV",
+   "listed_in": [
+    "5A"
+   ],
+   "location": "Betty H. Fairfax High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Vipers",
     "name": "Verrado",
     "program": "3613",
@@ -145678,5 +146180,5 @@
    ]
   }
  ],
- "updated": "2026-12-14T03:50:10+00:00"
+ "updated": "2026-12-14T21:03:47+00:00"
 }

@@ -3320,6 +3320,21 @@
    "conf": "2-0",
    "conf_pct": 1.0,
    "gender": "girls",
+   "name": "Canyon View",
+   "overall": "2-0",
+   "overall_pct": 1.0,
+   "program": "11404",
+   "region": "6A Desert Valley",
+   "region_rec": "0-0",
+   "region_rec_pct": 0.0,
+   "tb": "Tie",
+   "team": "230650"
+  },
+  {
+   "class": "6A",
+   "conf": "2-0",
+   "conf_pct": 1.0,
+   "gender": "girls",
    "name": "Liberty",
    "overall": "2-0",
    "overall_pct": 1.0,
@@ -3344,21 +3359,6 @@
    "region_rec_pct": 0.0,
    "tb": "Tie",
    "team": "219213"
-  },
-  {
-   "class": "6A",
-   "conf": "1-0",
-   "conf_pct": 1.0,
-   "gender": "girls",
-   "name": "Canyon View",
-   "overall": "1-0",
-   "overall_pct": 1.0,
-   "program": "11404",
-   "region": "6A Desert Valley",
-   "region_rec": "0-0",
-   "region_rec_pct": 0.0,
-   "tb": "1-0",
-   "team": "230650"
   },
   {
    "class": "6A",
@@ -3842,17 +3842,17 @@
   },
   {
    "class": "6A",
-   "conf": "0-1",
+   "conf": "0-2",
    "conf_pct": 0.0,
    "gender": "girls",
    "name": "Valley Vista",
-   "overall": "0-1",
+   "overall": "0-2",
    "overall_pct": 0.0,
    "program": "1509",
    "region": "6A West Valley",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "0-1",
+   "tb": "0-2",
    "team": "224648"
   },
   {
@@ -3882,23 +3882,8 @@
    "region": "5A Central Valley",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "0-1-1",
-   "team": "224744"
-  },
-  {
-   "class": "5A",
-   "conf": "0-0",
-   "conf_pct": 0.0,
-   "gender": "girls",
-   "name": "Sierra Linda",
-   "overall": "0-0",
-   "overall_pct": 0.0,
-   "program": "3422",
-   "region": "5A Central Valley",
-   "region_rec": "0-0",
-   "region_rec_pct": 0.0,
    "tb": "0-0",
-   "team": "215978"
+   "team": "224744"
   },
   {
    "class": "5A",
@@ -3929,6 +3914,21 @@
    "region_rec_pct": 0.0,
    "tb": "Tie",
    "team": "230374"
+  },
+  {
+   "class": "5A",
+   "conf": "0-1",
+   "conf_pct": 0.0,
+   "gender": "girls",
+   "name": "Sierra Linda",
+   "overall": "0-1",
+   "overall_pct": 0.0,
+   "program": "3422",
+   "region": "5A Central Valley",
+   "region_rec": "0-0",
+   "region_rec_pct": 0.0,
+   "tb": "Tie",
+   "team": "215978"
   },
   {
    "class": "5A",
@@ -4052,6 +4052,21 @@
   },
   {
    "class": "5A",
+   "conf": "1-0",
+   "conf_pct": 1.0,
+   "gender": "girls",
+   "name": "Chaparral",
+   "overall": "2-0",
+   "overall_pct": 1.0,
+   "program": "1049",
+   "region": "5A East Sky",
+   "region_rec": "0-0",
+   "region_rec_pct": 0.0,
+   "tb": "1-0",
+   "team": "223952"
+  },
+  {
+   "class": "5A",
    "conf": "1-0-1",
    "conf_pct": 0.75,
    "gender": "girls",
@@ -4077,23 +4092,8 @@
    "region": "5A East Sky",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "Tie",
+   "tb": "1-0",
    "team": "220127"
-  },
-  {
-   "class": "5A",
-   "conf": "0-0",
-   "conf_pct": 0.0,
-   "gender": "girls",
-   "name": "Chaparral",
-   "overall": "1-0",
-   "overall_pct": 1.0,
-   "program": "1049",
-   "region": "5A East Sky",
-   "region_rec": "0-0",
-   "region_rec_pct": 0.0,
-   "tb": "Tie",
-   "team": "223952"
   },
   {
    "class": "5A",
@@ -4542,22 +4542,22 @@
    "region": "4A Black Canyon",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "2-0",
+   "tb": "1-0",
    "team": "227346"
   },
   {
    "class": "4A",
-   "conf": "1-0",
-   "conf_pct": 1.0,
+   "conf": "1-0-1",
+   "conf_pct": 0.75,
    "gender": "girls",
    "name": "Glendale",
-   "overall": "1-1",
+   "overall": "1-1-1",
    "overall_pct": 0.5,
    "program": "2246",
    "region": "4A Black Canyon",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "1-0",
+   "tb": "1-0-1",
    "team": "219807"
   },
   {
@@ -4587,23 +4587,8 @@
    "region": "4A Black Canyon",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "Tie",
+   "tb": "0-2",
    "team": "217020"
-  },
-  {
-   "class": "4A",
-   "conf": "0-2",
-   "conf_pct": 0.0,
-   "gender": "girls",
-   "name": "Tempe",
-   "overall": "0-2",
-   "overall_pct": 0.0,
-   "program": "2499",
-   "region": "4A Black Canyon",
-   "region_rec": "0-0",
-   "region_rec_pct": 0.0,
-   "tb": "Tie",
-   "team": "215502"
   },
   {
    "class": "4A",
@@ -4617,8 +4602,23 @@
    "region": "4A Black Canyon",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "0-3",
+   "tb": "Tie",
    "team": "212304"
+  },
+  {
+   "class": "4A",
+   "conf": "0-3",
+   "conf_pct": 0.0,
+   "gender": "girls",
+   "name": "Tempe",
+   "overall": "0-3",
+   "overall_pct": 0.0,
+   "program": "2499",
+   "region": "4A Black Canyon",
+   "region_rec": "0-0",
+   "region_rec_pct": 0.0,
+   "tb": "Tie",
+   "team": "215502"
   },
   {
    "class": "4A",
@@ -4662,8 +4662,23 @@
    "region": "4A Desert Sky",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "2-1",
+   "tb": "Tie",
    "team": "228718"
+  },
+  {
+   "class": "4A",
+   "conf": "2-1",
+   "conf_pct": 0.667,
+   "gender": "girls",
+   "name": "Mesquite",
+   "overall": "2-1",
+   "overall_pct": 0.667,
+   "program": "429",
+   "region": "4A Desert Sky",
+   "region_rec": "0-0",
+   "region_rec_pct": 0.0,
+   "tb": "Tie",
+   "team": "216640"
   },
   {
    "class": "4A",
@@ -4682,36 +4697,6 @@
   },
   {
    "class": "4A",
-   "conf": "1-1",
-   "conf_pct": 0.5,
-   "gender": "girls",
-   "name": "Mesquite",
-   "overall": "1-1",
-   "overall_pct": 0.5,
-   "program": "429",
-   "region": "4A Desert Sky",
-   "region_rec": "0-0",
-   "region_rec_pct": 0.0,
-   "tb": "1-1",
-   "team": "216640"
-  },
-  {
-   "class": "4A",
-   "conf": "0-1",
-   "conf_pct": 0.0,
-   "gender": "girls",
-   "name": "Saguaro",
-   "overall": "0-1",
-   "overall_pct": 0.0,
-   "program": "1713",
-   "region": "4A Desert Sky",
-   "region_rec": "0-0",
-   "region_rec_pct": 0.0,
-   "tb": "0-1",
-   "team": "211484"
-  },
-  {
-   "class": "4A",
    "conf": "0-2",
    "conf_pct": 0.0,
    "gender": "girls",
@@ -4722,8 +4707,23 @@
    "region": "4A Desert Sky",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "0-2",
+   "tb": "Tie",
    "team": "229888"
+  },
+  {
+   "class": "4A",
+   "conf": "0-2",
+   "conf_pct": 0.0,
+   "gender": "girls",
+   "name": "Saguaro",
+   "overall": "0-2",
+   "overall_pct": 0.0,
+   "program": "1713",
+   "region": "4A Desert Sky",
+   "region_rec": "0-0",
+   "region_rec_pct": 0.0,
+   "tb": "Tie",
+   "team": "211484"
   },
   {
    "class": "4A",
@@ -4742,17 +4742,17 @@
   },
   {
    "class": "4A",
-   "conf": "1-0",
+   "conf": "2-0",
    "conf_pct": 1.0,
    "gender": "girls",
    "name": "Eastmark",
-   "overall": "1-1",
-   "overall_pct": 0.5,
+   "overall": "2-1",
+   "overall_pct": 0.667,
    "program": "12249",
    "region": "4A East Sky",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "1-0",
+   "tb": "2-0",
    "team": "230756"
   },
   {
@@ -5177,6 +5177,21 @@
   },
   {
    "class": "4A",
+   "conf": "0-2-1",
+   "conf_pct": 0.167,
+   "gender": "girls",
+   "name": "Peoria",
+   "overall": "0-2-1",
+   "overall_pct": 0.167,
+   "program": "450",
+   "region": "4A West Valley",
+   "region_rec": "0-0",
+   "region_rec_pct": 0.0,
+   "tb": "0-2-1",
+   "team": "219369"
+  },
+  {
+   "class": "4A",
    "conf": "0-0",
    "conf_pct": 0.0,
    "gender": "girls",
@@ -5217,23 +5232,8 @@
    "region": "4A West Valley",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "0-1",
-   "team": "221458"
-  },
-  {
-   "class": "4A",
-   "conf": "0-2",
-   "conf_pct": 0.0,
-   "gender": "girls",
-   "name": "Peoria",
-   "overall": "0-2",
-   "overall_pct": 0.0,
-   "program": "450",
-   "region": "4A West Valley",
-   "region_rec": "0-0",
-   "region_rec_pct": 0.0,
    "tb": "0-2",
-   "team": "219369"
+   "team": "221458"
   },
   {
    "class": "3A",
@@ -6256,5 +6256,5 @@
    "team": "224898"
   }
  ],
- "updated": "2026-12-14T03:50:10+00:00"
+ "updated": "2026-12-14T21:03:47+00:00"
 }
