@@ -1385,6 +1385,21 @@
    "conf": "1-1-1",
    "conf_pct": 0.5,
    "gender": "boys",
+   "name": "Coronado",
+   "overall": "1-2-1",
+   "overall_pct": 0.375,
+   "program": "3317",
+   "region": "4A Black Canyon",
+   "region_rec": "0-0",
+   "region_rec_pct": 0.0,
+   "tb": "Tie",
+   "team": "212300"
+  },
+  {
+   "class": "4A",
+   "conf": "1-1-1",
+   "conf_pct": 0.5,
+   "gender": "boys",
    "name": "Glendale",
    "overall": "1-2-1",
    "overall_pct": 0.375,
@@ -1392,23 +1407,8 @@
    "region": "4A Black Canyon",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "1-1-1",
+   "tb": "Tie",
    "team": "219803"
-  },
-  {
-   "class": "4A",
-   "conf": "0-1-1",
-   "conf_pct": 0.25,
-   "gender": "boys",
-   "name": "Coronado",
-   "overall": "0-2-1",
-   "overall_pct": 0.167,
-   "program": "3317",
-   "region": "4A Black Canyon",
-   "region_rec": "0-0",
-   "region_rec_pct": 0.0,
-   "tb": "0-1-1",
-   "team": "212300"
   },
   {
    "class": "4A",
@@ -1550,21 +1550,6 @@
    "conf": "1-0",
    "conf_pct": 1.0,
    "gender": "boys",
-   "name": "Combs",
-   "overall": "1-0",
-   "overall_pct": 1.0,
-   "program": "3193",
-   "region": "4A East Sky",
-   "region_rec": "0-0",
-   "region_rec_pct": 0.0,
-   "tb": "1-0",
-   "team": "228246"
-  },
-  {
-   "class": "4A",
-   "conf": "1-0",
-   "conf_pct": 1.0,
-   "gender": "boys",
    "name": "ALA - Gilbert North",
    "overall": "1-0-1",
    "overall_pct": 0.75,
@@ -1610,6 +1595,21 @@
    "conf": "1-1",
    "conf_pct": 0.5,
    "gender": "boys",
+   "name": "Combs",
+   "overall": "1-1",
+   "overall_pct": 0.5,
+   "program": "3193",
+   "region": "4A East Sky",
+   "region_rec": "0-0",
+   "region_rec_pct": 0.0,
+   "tb": "Tie",
+   "team": "228246"
+  },
+  {
+   "class": "4A",
+   "conf": "1-1",
+   "conf_pct": 0.5,
+   "gender": "boys",
    "name": "Poston Butte",
    "overall": "1-1",
    "overall_pct": 0.5,
@@ -1617,7 +1617,7 @@
    "region": "4A East Sky",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "1-1",
+   "tb": "Tie",
    "team": "220273"
   },
   {
@@ -2237,6 +2237,21 @@
   },
   {
    "class": "3A",
+   "conf": "0-1-1",
+   "conf_pct": 0.25,
+   "gender": "boys",
+   "name": "Madison Highland",
+   "overall": "0-1-1",
+   "overall_pct": 0.25,
+   "program": "14948",
+   "region": "3A Metro",
+   "region_rec": "0-0",
+   "region_rec_pct": 0.0,
+   "tb": "0-1-1",
+   "team": "224987"
+  },
+  {
+   "class": "3A",
    "conf": "0-0",
    "conf_pct": 0.0,
    "gender": "boys",
@@ -2255,21 +2270,6 @@
    "conf": "0-1",
    "conf_pct": 0.0,
    "gender": "boys",
-   "name": "Madison Highland",
-   "overall": "0-1",
-   "overall_pct": 0.0,
-   "program": "14948",
-   "region": "3A Metro",
-   "region_rec": "0-0",
-   "region_rec_pct": 0.0,
-   "tb": "Tie",
-   "team": "224987"
-  },
-  {
-   "class": "3A",
-   "conf": "0-1",
-   "conf_pct": 0.0,
-   "gender": "boys",
    "name": "Yuma",
    "overall": "0-1",
    "overall_pct": 0.0,
@@ -2277,7 +2277,7 @@
    "region": "3A Metro",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "Tie",
+   "tb": "0-1",
    "team": "213894"
   },
   {
@@ -2462,6 +2462,21 @@
   },
   {
    "class": "3A",
+   "conf": "0-0-1",
+   "conf_pct": 0.5,
+   "gender": "boys",
+   "name": "Highland Prep West",
+   "overall": "0-0-1",
+   "overall_pct": 0.5,
+   "program": "14934",
+   "region": "3A West",
+   "region_rec": "0-0",
+   "region_rec_pct": 0.0,
+   "tb": "0-0-1",
+   "team": "220451"
+  },
+  {
+   "class": "3A",
    "conf": "0-0",
    "conf_pct": 0.0,
    "gender": "boys",
@@ -2487,23 +2502,8 @@
    "region": "3A West",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "0-1",
-   "team": "220411"
-  },
-  {
-   "class": "3A",
-   "conf": "0-0",
-   "conf_pct": 0.0,
-   "gender": "boys",
-   "name": "Highland Prep West",
-   "overall": "0-0",
-   "overall_pct": 0.0,
-   "program": "14934",
-   "region": "3A West",
-   "region_rec": "0-0",
-   "region_rec_pct": 0.0,
    "tb": "0-0",
-   "team": "220451"
+   "team": "220411"
   },
   {
    "class": "3A",
@@ -2900,21 +2900,6 @@
    "conf": "2-0",
    "conf_pct": 1.0,
    "gender": "boys",
-   "name": "Sedona Red Rock",
-   "overall": "2-0",
-   "overall_pct": 1.0,
-   "program": "417",
-   "region": "2A Valley",
-   "region_rec": "2-0",
-   "region_rec_pct": 1.0,
-   "tb": "Tie",
-   "team": "229284"
-  },
-  {
-   "class": "2A",
-   "conf": "2-0",
-   "conf_pct": 1.0,
-   "gender": "boys",
    "name": "Tempe Prep",
    "overall": "2-0",
    "overall_pct": 1.0,
@@ -2922,7 +2907,7 @@
    "region": "2A Valley",
    "region_rec": "1-0",
    "region_rec_pct": 1.0,
-   "tb": "Tie",
+   "tb": "2-0",
    "team": "217742"
   },
   {
@@ -2939,6 +2924,21 @@
    "region_rec_pct": 1.0,
    "tb": "1-0",
    "team": "218839"
+  },
+  {
+   "class": "2A",
+   "conf": "2-1",
+   "conf_pct": 0.667,
+   "gender": "boys",
+   "name": "Sedona Red Rock",
+   "overall": "2-1",
+   "overall_pct": 0.667,
+   "program": "417",
+   "region": "2A Valley",
+   "region_rec": "2-0",
+   "region_rec_pct": 1.0,
+   "tb": "2-1",
+   "team": "229284"
   },
   {
    "class": "2A",
@@ -3062,17 +3062,17 @@
   },
   {
    "class": "2A",
-   "conf": "2-0-1",
-   "conf_pct": 0.833,
+   "conf": "3-0-1",
+   "conf_pct": 0.875,
    "gender": "boys",
    "name": "Glendale Prep",
-   "overall": "2-0-1",
-   "overall_pct": 0.833,
+   "overall": "3-0-1",
+   "overall_pct": 0.875,
    "program": "4289",
    "region": "2A West",
    "region_rec": "1-0-1",
    "region_rec_pct": 0.75,
-   "tb": "2-0-1",
+   "tb": "3-0-1",
    "team": "230038"
   },
   {
@@ -6095,21 +6095,6 @@
    "conf": "0-2",
    "conf_pct": 0.0,
    "gender": "girls",
-   "name": "Sedona Red Rock",
-   "overall": "0-2",
-   "overall_pct": 0.0,
-   "program": "460",
-   "region": "2A Valley",
-   "region_rec": "0-2",
-   "region_rec_pct": 0.0,
-   "tb": "0-2",
-   "team": "229286"
-  },
-  {
-   "class": "2A",
-   "conf": "0-2",
-   "conf_pct": 0.0,
-   "gender": "girls",
    "name": "Bourgade Catholic",
    "overall": "0-3",
    "overall_pct": 0.0,
@@ -6117,8 +6102,23 @@
    "region": "2A Valley",
    "region_rec": "0-2",
    "region_rec_pct": 0.0,
-   "tb": "0-3",
+   "tb": "0-2",
    "team": "219435"
+  },
+  {
+   "class": "2A",
+   "conf": "0-3",
+   "conf_pct": 0.0,
+   "gender": "girls",
+   "name": "Sedona Red Rock",
+   "overall": "0-3",
+   "overall_pct": 0.0,
+   "program": "460",
+   "region": "2A Valley",
+   "region_rec": "0-2",
+   "region_rec_pct": 0.0,
+   "tb": "0-3",
+   "team": "229286"
   },
   {
    "class": "2A",
@@ -6137,17 +6137,17 @@
   },
   {
    "class": "2A",
-   "conf": "2-0",
+   "conf": "3-0",
    "conf_pct": 1.0,
    "gender": "girls",
    "name": "Glendale Prep",
-   "overall": "2-0",
+   "overall": "3-0",
    "overall_pct": 1.0,
    "program": "4290",
    "region": "2A West",
    "region_rec": "2-0",
    "region_rec_pct": 1.0,
-   "tb": "Tie",
+   "tb": "3-0",
    "team": "230040"
   },
   {
@@ -6162,7 +6162,7 @@
    "region": "2A West",
    "region_rec": "2-0",
    "region_rec_pct": 1.0,
-   "tb": "Tie",
+   "tb": "2-0",
    "team": "211846"
   },
   {
@@ -6256,5 +6256,5 @@
    "team": "224898"
   }
  ],
- "updated": "2026-12-13T08:41:25+00:00"
+ "updated": "2026-12-14T03:50:10+00:00"
 }

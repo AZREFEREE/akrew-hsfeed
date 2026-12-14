@@ -8560,6 +8560,37 @@
     "mascot": "Raiders",
     "name": "Cibola",
     "program": "383",
+    "squad": "varsity",
+    "team": "217242"
+   },
+   "date": "2026-12-07",
+   "gender": "boys",
+   "home": {
+    "mascot": "Roughriders",
+    "name": "Youngker",
+    "program": "1770",
+    "squad": "varsity",
+    "team": "218909"
+   },
+   "id": "2459978",
+   "level": "Varsity",
+   "listed_in": [
+    "6A"
+   ],
+   "location": "Youngker High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "19:00",
+   "time_raw": "7:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Raiders",
+    "name": "Cibola",
+    "program": "383",
     "squad": "jv",
     "team": "217244"
    },
@@ -26959,6 +26990,35 @@
   },
   {
    "away": {
+    "mascot": "Scorpions",
+    "name": "Desert Edge",
+    "program": "2226",
+    "squad": "jv",
+    "team": "211584"
+   },
+   "date": "2026-12-11",
+   "gender": "girls",
+   "home": {
+    "mascot": "Aztecs",
+    "name": "Copper Canyon",
+    "program": "3386",
+    "squad": "jv",
+    "team": "214952"
+   },
+   "id": "2491710",
+   "level": "JV",
+   "listed_in": [
+    "5A"
+   ],
+   "location": "Copper Canyon High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Dons",
     "name": "Coronado",
     "program": "3317",
@@ -26981,7 +27041,7 @@
    ],
    "location": "Combs High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "3-2",
    "tags": [
     "Freedom"
    ],
@@ -28026,7 +28086,7 @@
    ],
    "location": "Madison Highland Prep",
    "page_level": "Varsity",
-   "result": null,
+   "result": "2-2",
    "tags": [
     "Freedom"
    ],
@@ -28119,7 +28179,7 @@
    ],
    "location": "Sedona Red Rock",
    "page_level": "Varsity",
-   "result": null,
+   "result": "2-1",
    "tags": [
     "Freedom"
    ],
@@ -28150,7 +28210,7 @@
    ],
    "location": "Sedona Red Rock",
    "page_level": "Varsity",
-   "result": null,
+   "result": "14-0",
    "tags": [
     "Freedom"
    ],
@@ -32031,6 +32091,36 @@
   },
   {
    "away": {
+    "mascot": "Dragons",
+    "name": "West Point",
+    "program": "12221",
+    "squad": "frso",
+    "team": "217336"
+   },
+   "date": "2026-12-15",
+   "gender": "boys",
+   "home": {
+    "mascot": "Aztecs",
+    "name": "Copper Canyon",
+    "program": "3385",
+    "squad": "frso",
+    "team": "214948"
+   },
+   "id": "2459802",
+   "level": "Freshman/Sophomore",
+   "listed_in": [
+    "5A",
+    "6A"
+   ],
+   "location": "Copper Canyon High School",
+   "page_level": "Freshman/Sophomore",
+   "result": null,
+   "tags": [],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Aztecs",
     "name": "Copper Canyon",
     "program": "3386",
@@ -35580,6 +35670,36 @@
   },
   {
    "away": {
+    "mascot": "Criminals",
+    "name": "Yuma",
+    "program": "3017",
+    "squad": "jv",
+    "team": "213896"
+   },
+   "date": "2026-12-15",
+   "gender": "boys",
+   "home": {
+    "mascot": "Broncs",
+    "name": "Parker",
+    "program": "416",
+    "squad": "jv",
+    "team": "224896"
+   },
+   "id": "2526917",
+   "level": "JV",
+   "listed_in": [
+    "2A",
+    "3A"
+   ],
+   "location": "Parker High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Broncs",
     "name": "Parker",
     "program": "7767",
@@ -36565,6 +36685,36 @@
    ],
    "time": "18:00",
    "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Chargers",
+    "name": "Cholla",
+    "program": "403",
+    "squad": "jv",
+    "team": "221024"
+   },
+   "date": "2026-12-15",
+   "gender": "boys",
+   "home": {
+    "mascot": "Trojans",
+    "name": "Catalina",
+    "program": "410",
+    "squad": "jv",
+    "team": "228044"
+   },
+   "id": "2590301",
+   "level": "JV",
+   "listed_in": [
+    "2A",
+    "5A"
+   ],
+   "location": "Catalina Magnet High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -83370,6 +83520,35 @@
    ],
    "location": "Valley Vista High School",
    "page_level": "Freshman/Sophomore",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Badgers",
+    "name": "Prescott",
+    "program": "1646",
+    "squad": "jv",
+    "team": "215902"
+   },
+   "date": "2027-01-18",
+   "gender": "girls",
+   "home": {
+    "mascot": "Eagles",
+    "name": "ALA - Gilbert North",
+    "program": "11436",
+    "squad": "jv",
+    "team": "235131"
+   },
+   "id": "2593496",
+   "level": "JV",
+   "listed_in": [
+    "4A"
+   ],
+   "location": "American Leadership Academy - Gilbert",
+   "page_level": "JV",
    "result": null,
    "tags": [],
    "time": "16:00",
@@ -145499,5 +145678,5 @@
    ]
   }
  ],
- "updated": "2026-12-13T08:41:25+00:00"
+ "updated": "2026-12-14T03:50:10+00:00"
 }

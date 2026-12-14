@@ -1,4 +1,61 @@
 {
- "changes": [],
- "run_at": "2026-12-13T08:41:25+00:00"
+ "changes": [
+  {
+   "game": {
+    "away": "West Point",
+    "date": "2026-12-15",
+    "gender": "boys",
+    "home": "Copper Canyon",
+    "level": "Freshman/Sophomore",
+    "location": "Copper Canyon High School",
+    "tags": [],
+    "time": "18:00"
+   },
+   "id": "2459802",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Cholla",
+    "date": "2026-12-15",
+    "gender": "boys",
+    "home": "Catalina",
+    "level": "JV",
+    "location": "Catalina Magnet High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2590301",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Yuma",
+    "date": "2026-12-15",
+    "gender": "boys",
+    "home": "Parker",
+    "level": "JV",
+    "location": "Parker High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2526917",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Prescott",
+    "date": "2027-01-18",
+    "gender": "girls",
+    "home": "ALA - Gilbert North",
+    "level": "JV",
+    "location": "American Leadership Academy - Gilbert",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2593496",
+   "kind": "added"
+  }
+ ],
+ "run_at": "2026-12-14T03:50:10+00:00"
 }

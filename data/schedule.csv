@@ -462,6 +462,7 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2524018,Dec 7,7:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Bourgade Catholic,Northwest Christian,Northwest Christian High,2A/3A,2026-12-07
 2488700,Dec 7,7:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Alhambra,Paradise Valley,Paradise Valley High School,5A,2026-12-07
 2477518,Dec 7,7:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Independence,Washington,Washington High School,4A/5A,2026-12-07
+2459978,Dec 7,7:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Cibola,Youngker,Youngker High School,6A,2026-12-07
 2480898,Dec 8,2:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Saguaro,Coconino,Coconino High School,4A,2026-12-08
 2528551,Dec 8,2:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Yuma Catholic,Florence,Florence High School,3A,2026-12-08
 2581137,Dec 8,3:00pm,Girls Winter Soccer,Freshman/Sophomore,,Regular Season,Regular,Hamilton,Desert Vista,Desert Vista High School,6A,2026-12-08
@@ -845,6 +846,7 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2468941,Dec 11,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Sierra Linda,Chaparral,Chaparral High School,5A,2026-12-11
 2515009,Dec 11,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Walden Grove,Cienega,Cienega High School,4A/5A,2026-12-11
 2493569,Dec 11,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Coronado,Combs,Combs High School,4A,2026-12-11
+2491710,Dec 11,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Desert Edge,Copper Canyon,Copper Canyon High School,5A,2026-12-11
 2493570,Dec 11,4:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Combs,Coronado,Coronado High School,4A,2026-12-11
 2477203,Dec 11,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Washington,Cortez,Cortez High School,4A,2026-12-11
 2482540,Dec 11,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,ALA - West Foothills,Crismon,Crismon High School,4A,2026-12-11
@@ -1063,6 +1065,7 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2490572,Dec 15,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Verrado,Buckeye Union,Buckeye Union High School,5A,2026-12-15
 2494549,Dec 15,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Walden Grove,Buena,Buena High School,4A/5A,2026-12-15
 2477211,Dec 15,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Washington,Cactus Shadows,Cactus Shadows High School,4A,2026-12-15
+2590301,Dec 15,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Cholla,Catalina,Catalina Magnet High School,2A/5A,2026-12-15
 2463711,Dec 15,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Mountain View (Mesa),Centennial,Centennial High School,5A/6A,2026-12-15
 2480742,Dec 15,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Alhambra,Central,Central High School,5A,2026-12-15
 2515110,Dec 15,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Mica Mountain,Cienega,Cienega High School,4A/5A,2026-12-15
@@ -1097,6 +1100,7 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2480775,Dec 15,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Metro Tech,North,North High School,5A,2026-12-15
 2485358,Dec 15,4:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Coronado,North Canyon,North Canyon High School,4A,2026-12-15
 2485371,Dec 15,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Dysart,Paradise Honors,Paradise Honors High School,4A,2026-12-15
+2526917,Dec 15,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Yuma,Parker,Parker High School,2A/3A,2026-12-15
 2484494,Dec 15,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Cortez,Peoria,Peoria High School,4A,2026-12-15
 2464391,Dec 15,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Red Mountain,Queen Creek,Queen Creek High School,6A,2026-12-15
 2464389,Dec 15,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Queen Creek,Red Mountain,Red Mountain High School,6A,2026-12-15
@@ -1146,6 +1150,7 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2515109,Dec 15,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Mica Mountain,Cienega,Cienega High School,4A/5A,2026-12-15
 2532796,Dec 15,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Madison Highland,Coolidge,Coolidge High School,3A,2026-12-15
 2459799,Dec 15,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,West Point,Copper Canyon,Copper Canyon High School,5A/6A,2026-12-15
+2459802,Dec 15,6:00pm,Boys Winter Soccer,Freshman/Sophomore,,Regular Season,Regular,West Point,Copper Canyon,Copper Canyon High School,5A/6A,2026-12-15
 2485356,Dec 15,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,North Canyon,Coronado,Coronado High School,4A,2026-12-15
 2493820,Dec 15,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Coconino,Crismon,Crismon High School,4A,2026-12-15
 2558766,Dec 15,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Florence,Desert Christian,Desert Christian High School,2A/3A,2026-12-15
@@ -2731,6 +2736,7 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2463846,Jan 16,12:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Perry,Desert Mountain,Desert Mountain High School,5A/6A,2027-01-16
 2498032,Jan 18,3:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,ALA - Gilbert North,Prescott,Prescott High School,4A,2027-01-18
 2466010,Jan 18,3:00pm,Boys Winter Soccer,Freshman/Sophomore,,Regular Season,Regular,Carl Hayden,Trevor G. Browne,Trevor G. Browne High School,6A,2027-01-18
+2593496,Jan 18,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Prescott,ALA - Gilbert North,American Leadership Academy - Gilbert,4A,2027-01-18
 2532983,Jan 18,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,ALA - Mesa North,ALA - Radiance,American Leadership Academy - Radiance,2A/3A,2027-01-18
 2488677,Jan 18,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Maricopa,Betty H. Fairfax,Betty H. Fairfax High School,5A,2027-01-18
 2474424,Jan 18,4:00pm,Boys Winter Soccer,Freshman/Sophomore,,Regular Season,Regular,Alhambra,Camelback,Camelback High School,5A,2027-01-18
