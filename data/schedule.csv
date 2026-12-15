@@ -194,7 +194,6 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2497798,Dec 3,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Cactus,Lee Williams,Lee Williams High School,4A,2026-12-03
 2490491,Dec 3,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Tempe,Mingus Union,Mingus Union High School,4A,2026-12-03
 2449007,Dec 3,4:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,North Phoenix Preparatory,Mohave Accelerated,Mohave Accelerated Learning Center,2A,2026-12-03
-2449023,Dec 3,4:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Mountainside,Parker,Parker High School,2A,2026-12-03
 2542341,Dec 3,4:00pm,Boys Winter Soccer,Freshman/Sophomore,,Regular Season,Regular,Mountain View (Mesa),Perry,Perry High School,6A,2026-12-03
 2575005,Dec 3,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Apache Junction,Poston Butte,Poston Butte High School,3A/4A,2026-12-03
 2463899,Dec 3,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Kofa,San Luis,San Luis High School,4A/6A,2026-12-03
@@ -216,7 +215,6 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2490490,Dec 3,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Tempe,Mingus Union,Mingus Union High School,4A,2026-12-03
 2449006,Dec 3,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,North Phoenix Preparatory,Mohave Accelerated,Mohave Accelerated Learning Center,2A,2026-12-03
 2542342,Dec 3,6:00pm,Girls Winter Soccer,Freshman/Sophomore,,Regular Season,Regular,Perry,Mountain View (Mesa),Mountain View (Mesa) High School,6A,2026-12-03
-2449022,Dec 3,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Mountainside,Parker,Parker High School,2A,2026-12-03
 2480738,Dec 3,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,St. Mary's,Poston Butte,Poston Butte High School,4A,2026-12-03
 2463898,Dec 3,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Kofa,San Luis,San Luis High School,4A/6A,2026-12-03
 2447584,Dec 3,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Globe,Scottsdale Prep,Scottsdale Preparatory Academy,2A,2026-12-03
@@ -1096,7 +1094,6 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2533945,Dec 15,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,ALA - Radiance,Gilbert Christian,Gilbert Christian High School,3A,2026-12-15
 2485383,Dec 15,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Shadow Mountain,Glendale,Glendale High School,4A,2026-12-15
 2483751,Dec 15,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Desert Sunrise,Goodyear,Goodyear High School,4A,2026-12-15
-2573816,Dec 15,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Heritage Acad Laveen,Heritage Acad Maricopa,Copper Sky Recreation Complex,2A/3A,2026-12-15
 2474310,Dec 15,4:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Vista Grande,Maricopa,Maricopa High School,5A,2026-12-15
 2463702,Dec 15,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Camelback,Mesa,Mesa High School,5A/6A,2026-12-15
 2480772,Dec 15,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,North,Metro Tech,Metro Tech High School,5A,2026-12-15
@@ -1138,7 +1135,6 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2463787,Dec 15,5:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Highland,Campo Verde,Campo Verde High School,5A/6A,2026-12-15
 2480741,Dec 15,5:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Alhambra,Central,Central High School,5A,2026-12-15
 2464494,Dec 15,5:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Trevor G. Browne,Cibola,Cibola High School,6A,2026-12-15
-2575431,Dec 15,5:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Mohave Accelerated,Mohave,Anderson Auto Group Fieldhouse,2A/3A,2026-12-15
 2568996,Dec 15,5:00pm,Girls Winter Soccer,Freshman/Sophomore,,Regular Season,Regular,Mountain View (Mesa),Mountain Ridge,Mountain Ridge High School,6A,2026-12-15
 2464491,Dec 15,5:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Cibola,Trevor G. Browne,Trevor G. Browne High School,6A,2026-12-15
 2536352,Dec 15,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Apache Junction,ALA - Anthem South,American Leadership Academy - Anthem South,2A/3A,2026-12-15
@@ -1184,6 +1180,7 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2480773,Dec 15,6:00pm,Boys Winter Soccer,Freshman/Sophomore,,Regular Season,Regular,North,Metro Tech,Metro Tech High School,5A,2026-12-15
 2515107,Dec 15,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Cienega,Mica Mountain,Mica Mountain High School,4A/5A,2026-12-15
 2476788,Dec 15,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Barry Goldwater,Mingus Union,Mingus Union High School,4A,2026-12-15
+2575431,Dec 15,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Mohave Accelerated,Mohave,Anderson Auto Group Fieldhouse,2A/3A,2026-12-15
 2506098,Dec 15,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Sahuarita,Mountain View (Marana),Mountain View (Marana) High School,4A/5A,2026-12-15
 2464504,Dec 15,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Tucson,Nogales,Nogales High School,5A/6A,2026-12-15
 2480774,Dec 15,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Metro Tech,North,North High School,5A,2026-12-15
@@ -1193,7 +1190,6 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2464390,Dec 15,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Red Mountain,Queen Creek,Queen Creek High School,6A,2026-12-15
 2464388,Dec 15,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Queen Creek,Red Mountain,Red Mountain High School,6A,2026-12-15
 2514950,Dec 15,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Flowing Wells,Rio Rico,Rio Rico High School,4A/5A,2026-12-15
-2575039,Dec 15,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Kingman Academy,River Valley,Anderson Auto Group Fieldhouse,2A/3A,2026-12-15
 2569168,Dec 15,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,ALA - Sierra Vista,Safford,Safford High School,2A/3A,2026-12-15
 2506100,Dec 15,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Mountain View (Marana),Sahuarita,Sahuarita High School,4A/5A,2026-12-15
 2514958,Dec 15,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Rincon/University,Sahuaro,Sahuaro High School,4A/5A,2026-12-15
@@ -1216,6 +1212,7 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2463789,Dec 15,7:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Highland,Campo Verde,Campo Verde High School,5A/6A,2026-12-15
 2464493,Dec 15,7:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Trevor G. Browne,Cibola,Cibola High School,6A,2026-12-15
 2464490,Dec 15,7:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Cibola,Trevor G. Browne,Trevor G. Browne High School,6A,2026-12-15
+2575039,Dec 15,8:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Kingman Academy,River Valley,Anderson Auto Group Fieldhouse,2A/3A,2026-12-15
 2476808,Dec 16,1:30pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Deer Valley,Barry Goldwater,Barry Goldwater High School,4A,2026-12-16
 2464512,Dec 16,3:00pm,Boys Winter Soccer,Freshman/Sophomore,,Regular Season,Regular,Apollo,Highland,Highland High School,6A,2026-12-16
 2476809,Dec 16,3:30pm,Boys Winter Soccer,JV,,Regular Season,Regular,Deer Valley,Barry Goldwater,Barry Goldwater High School,4A,2026-12-16
@@ -1786,6 +1783,7 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2506297,Jan 8,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Cholla,Casa Grande,Casa Grande Union High School,5A,2027-01-08
 2505658,Jan 8,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Mica Mountain,Catalina Foothills,Catalina Foothills High School,4A/5A,2027-01-08
 2457945,Jan 8,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Ironwood,Centennial,Centennial High School,5A,2027-01-08
+2492289,Jan 8,4:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Westview,Central,Central High School,5A,2027-01-08
 2492290,Jan 8,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Westview,Central,Central High School,5A,2027-01-08
 2459586,Jan 8,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Tolleson Union,Chandler,Chandler High School,6A,2027-01-08
 2468349,Jan 8,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Horizon,Chaparral,Chaparral High School,5A,2027-01-08
@@ -1910,7 +1908,6 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2462795,Jan 8,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Santa Rita,Catalina,Catalina Magnet High School,2A,2027-01-08
 2505657,Jan 8,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Mica Mountain,Catalina Foothills,Catalina Foothills High School,4A/5A,2027-01-08
 2457944,Jan 8,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Ironwood,Centennial,Centennial High School,5A,2027-01-08
-2492289,Jan 8,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Westview,Central,Central High School,5A,2027-01-08
 2459585,Jan 8,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Tolleson Union,Chandler,Chandler High School,6A,2027-01-08
 2468348,Jan 8,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Horizon,Chaparral,Chaparral High School,5A,2027-01-08
 2506298,Jan 8,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Casa Grande,Cholla,Cholla High Magnet School,5A,2027-01-08
@@ -2039,6 +2036,7 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2458188,Jan 11,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Raymond S. Kellis,Camelback,Camelback High School,5A,2027-01-11
 2468800,Jan 11,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Buena,Campo Verde,Campo Verde High School,5A,2027-01-11
 2457953,Jan 11,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Paradise Valley,Centennial,Centennial High School,5A,2027-01-11
+2477619,Jan 11,4:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Metro Tech,Central,Central High School,5A,2027-01-11
 2477620,Jan 11,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Metro Tech,Central,Central High School,5A,2027-01-11
 2447477,Jan 11,4:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Arete Prep,Chandler Prep,Chandler Preparatory Academy,2A,2027-01-11
 2468225,Jan 11,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Cienega,Chaparral,Chaparral High School,5A,2027-01-11
@@ -2125,7 +2123,6 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2468796,Jan 11,6:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Buena,Campo Verde,Campo Verde High School,5A,2027-01-11
 2460712,Jan 11,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,The Gregory School,Catalina,Catalina Magnet High School,2A,2027-01-11
 2457952,Jan 11,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Paradise Valley,Centennial,Centennial High School,5A,2027-01-11
-2477619,Jan 11,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Metro Tech,Central,Central High School,5A,2027-01-11
 2447476,Jan 11,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Arete Prep,Chandler Prep,Chandler Preparatory Academy,2A,2027-01-11
 2468224,Jan 11,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Cienega,Chaparral,Chaparral High School,5A,2027-01-11
 2467986,Jan 11,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Nogales,Cholla,Cholla High Magnet School,5A,2027-01-11
@@ -3604,6 +3601,7 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2476899,Jan 26,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Shadow Mountain,North Canyon,North Canyon High School,4A,2027-01-26
 2468439,Jan 26,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Horizon,Notre Dame Prep,Notre Dame Preparatory,5A,2027-01-26
 2491726,Jan 26,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Desert Edge,Paradise Valley,Paradise Valley High School,5A,2027-01-26
+2449023,Jan 26,4:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Mountainside,Parker,Parker High School,2A,2027-01-26
 2484625,Jan 26,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Agua Fria,Peoria,Peoria High School,4A,2027-01-26
 2465535,Jan 26,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Canyon View,Pinnacle,Pinnacle High School,6A,2027-01-26
 2497594,Jan 26,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,ALA - Gilbert North,Poston Butte,Poston Butte High School,4A,2027-01-26
@@ -3729,6 +3727,7 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2476898,Jan 26,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Shadow Mountain,North Canyon,North Canyon High School,4A,2027-01-26
 2468438,Jan 26,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Horizon,Notre Dame Prep,Notre Dame Preparatory,5A,2027-01-26
 2491725,Jan 26,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Desert Edge,Paradise Valley,Paradise Valley High School,5A,2027-01-26
+2449022,Jan 26,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Mountainside,Parker,Parker High School,2A,2027-01-26
 2484623,Jan 26,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Agua Fria,Peoria,Peoria High School,4A,2027-01-26
 2465534,Jan 26,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Canyon View,Pinnacle,Pinnacle High School,6A,2027-01-26
 2497593,Jan 26,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,ALA - Gilbert North,Poston Butte,Poston Butte High School,4A,2027-01-26
@@ -4720,6 +4719,7 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2483449,Feb 4,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Independence,Ironwood,Ironwood High School,5A,2027-02-04
 2474593,Feb 4,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,McClintock,Lake Havasu,Lake Havasu High School,5A,2027-02-04
 2474595,Feb 4,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Lake Havasu,McClintock,McClintock High School,5A,2027-02-04
+2593719,Feb 4,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Marcos de Niza,Mesquite,Mesquite High School,4A,2027-02-04
 2461277,Feb 4,4:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Santa Rita,Morenci,Morenci Jr./Sr. High School,2A,2027-02-04
 2578550,Feb 4,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Alhambra,Mountain Pointe,Mountain Pointe High School,5A,2027-02-04
 2483702,Feb 4,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Copper Canyon,North,North High School,5A,2027-02-04
@@ -4775,6 +4775,7 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2483448,Feb 4,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Independence,Ironwood,Ironwood High School,5A,2027-02-04
 2474592,Feb 4,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,McClintock,Lake Havasu,Lake Havasu High School,5A,2027-02-04
 2474594,Feb 4,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Lake Havasu,McClintock,McClintock High School,5A,2027-02-04
+2593718,Feb 4,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Marcos de Niza,Mesquite,Mesquite High School,4A,2027-02-04
 2474608,Feb 4,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Alhambra,Mountain Pointe,Mountain Pointe High School,5A,2027-02-04
 2483701,Feb 4,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Copper Canyon,North,North High School,5A,2027-02-04
 2522834,Feb 4,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Mohave,Odyssey Institute,The Odyssey for Advanced and International Studies,3A,2027-02-04

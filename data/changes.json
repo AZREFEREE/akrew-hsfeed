@@ -3,92 +3,166 @@
   {
    "fields": {
     "time": [
-     "16:00",
-     "15:00"
-    ]
-   },
-   "game": {
-    "away": "Highland",
-    "date": "2027-01-20",
-    "gender": "boys",
-    "home": "Sunnyside",
-    "level": "Freshman/Sophomore",
-    "location": "Sunnyside High School",
-    "tags": [],
-    "time": "15:00"
-   },
-   "id": "2465386",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "time": [
-     "17:30",
-     "17:00"
-    ]
-   },
-   "game": {
-    "away": "Highland",
-    "date": "2027-01-20",
-    "gender": "boys",
-    "home": "Sunnyside",
-    "level": "JV",
-    "location": "Sunnyside High School",
-    "tags": [],
-    "time": "17:00"
-   },
-   "id": "2465385",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "time": [
      "17:00",
-     "16:00"
+     "18:00"
     ]
    },
    "game": {
-    "away": "Rincon/University",
-    "date": "2027-01-04",
-    "gender": "boys",
-    "home": "Cholla",
-    "level": "JV",
-    "location": "Cholla High Magnet School",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2505739",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "location": [
-     "Anderson Auto Group Fieldhouse",
-     "Rotary Park City of Bullhead City"
-    ]
-   },
-   "game": {
-    "away": "Highland Prep",
-    "date": "2027-01-13",
+    "away": "Mohave Accelerated",
+    "date": "2026-12-15",
     "gender": "boys",
     "home": "Mohave",
     "level": "Varsity",
-    "location": "Rotary Park City of Bullhead City",
+    "location": "Anderson Auto Group Fieldhouse",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2575431",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "18:00",
+     "20:00"
+    ]
+   },
+   "game": {
+    "away": "Kingman Academy",
+    "date": "2026-12-15",
+    "gender": "boys",
+    "home": "River Valley",
+    "level": "Varsity",
+    "location": "Anderson Auto Group Fieldhouse",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "20:00"
+   },
+   "id": "2575039",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "date": [
+     "2026-12-03",
+     "2027-01-26"
+    ]
+   },
+   "game": {
+    "away": "Mountainside",
+    "date": "2027-01-26",
+    "gender": "boys",
+    "home": "Parker",
+    "level": "Varsity",
+    "location": "Parker High School",
     "tags": [
      "Region"
     ],
     "time": "18:00"
    },
-   "id": "2522464",
+   "id": "2449022",
    "kind": "changed"
   },
   {
    "fields": {
-    "location": [
-     "Heritage Academy - Maricopa",
-     "Copper Sky Recreation Complex"
+    "time": [
+     "18:00",
+     "16:00"
     ]
    },
+   "game": {
+    "away": "Westview",
+    "date": "2027-01-08",
+    "gender": "girls",
+    "home": "Central",
+    "level": "Varsity",
+    "location": "Central High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2492289",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "18:00",
+     "16:00"
+    ]
+   },
+   "game": {
+    "away": "Metro Tech",
+    "date": "2027-01-11",
+    "gender": "girls",
+    "home": "Central",
+    "level": "Varsity",
+    "location": "Central High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "16:00"
+   },
+   "id": "2477619",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "Marcos de Niza",
+    "date": "2027-02-04",
+    "gender": "girls",
+    "home": "Mesquite",
+    "level": "Varsity",
+    "location": "Mesquite High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2593718",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Marcos de Niza",
+    "date": "2027-02-04",
+    "gender": "girls",
+    "home": "Mesquite",
+    "level": "JV",
+    "location": "Mesquite High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2593719",
+   "kind": "added"
+  },
+  {
+   "fields": {
+    "date": [
+     "2026-12-03",
+     "2027-01-26"
+    ]
+   },
+   "game": {
+    "away": "Mountainside",
+    "date": "2027-01-26",
+    "gender": "girls",
+    "home": "Parker",
+    "level": "Varsity",
+    "location": "Parker High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2449023",
+   "kind": "changed"
+  },
+  {
    "game": {
     "away": "Heritage Acad Laveen",
     "date": "2026-12-15",
@@ -100,250 +174,8 @@
     "time": "16:00"
    },
    "id": "2573816",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "location": [
-     "Tempe Sports Complex",
-     "Anthem Preparatory Academy"
-    ]
-   },
-   "game": {
-    "away": "Anthem Prep",
-    "date": "2027-01-04",
-    "gender": "boys",
-    "home": "Tempe Prep",
-    "level": "Varsity",
-    "location": "Anthem Preparatory Academy",
-    "tags": [
-     "Region"
-    ],
-    "time": "17:00"
-   },
-   "id": "2440288",
-   "kind": "changed"
-  },
-  {
-   "game": {
-    "away": "Scottsdale Christian",
-    "date": "2027-01-19",
-    "gender": "boys",
-    "home": "ALA - Mesa North",
-    "level": "JV",
-    "location": "American Leadership Academy - Mesa North",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2593546",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Maryvale",
-    "date": "2027-01-19",
-    "gender": "girls",
-    "home": "Copper Canyon",
-    "level": "Freshman/Sophomore",
-    "location": "Copper Canyon High School",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2593577",
-   "kind": "added"
-  },
-  {
-   "fields": {
-    "time": [
-     "18:00",
-     "16:00"
-    ]
-   },
-   "game": {
-    "away": "Cholla",
-    "date": "2027-01-04",
-    "gender": "girls",
-    "home": "Rincon/University",
-    "level": "Varsity",
-    "location": "Rincon High School",
-    "tags": [
-     "Region"
-    ],
-    "time": "16:00"
-   },
-   "id": "2505740",
-   "kind": "changed"
-  },
-  {
-   "game": {
-    "away": "Central",
-    "date": "2026-12-15",
-    "gender": "girls",
-    "home": "Alhambra",
-    "level": "JV",
-    "location": "Alhambra High School",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2480744",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Central",
-    "date": "2027-01-06",
-    "gender": "girls",
-    "home": "Maricopa",
-    "level": "JV",
-    "location": "Maricopa High School",
-    "tags": [],
-    "time": "18:00"
-   },
-   "id": "2488629",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Westview",
-    "date": "2027-01-08",
-    "gender": "girls",
-    "home": "Central",
-    "level": "JV",
-    "location": "Central High School",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2492290",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Metro Tech",
-    "date": "2027-01-11",
-    "gender": "girls",
-    "home": "Central",
-    "level": "JV",
-    "location": "Central High School",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2477620",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Central",
-    "date": "2027-01-14",
-    "gender": "girls",
-    "home": "Desert Edge",
-    "level": "JV",
-    "location": "Desert Edge High School",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2488637",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Central",
-    "date": "2027-01-21",
-    "gender": "girls",
-    "home": "McClintock",
-    "level": "JV",
-    "location": "McClintock High School",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2488645",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Verrado",
-    "date": "2027-01-26",
-    "gender": "girls",
-    "home": "Central",
-    "level": "JV",
-    "location": "Central High School",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2488605",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Lake Havasu",
-    "date": "2027-01-28",
-    "gender": "girls",
-    "home": "Central",
-    "level": "JV",
-    "location": "Central High School",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2482680",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Central",
-    "date": "2027-02-02",
-    "gender": "girls",
-    "home": "Betty H. Fairfax",
-    "level": "JV",
-    "location": "Betty H. Fairfax High School",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2488653",
-   "kind": "added"
-  },
-  {
-   "fields": {
-    "time": [
-     "18:00",
-     "16:00"
-    ]
-   },
-   "game": {
-    "away": "Parker",
-    "date": "2026-12-15",
-    "gender": "girls",
-    "home": "Yuma",
-    "level": "Varsity",
-    "location": "Yuma High School",
-    "tags": [
-     "Freedom"
-    ],
-    "time": "16:00"
-   },
-   "id": "2526918",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "location": [
-     "Tempe Sports Complex",
-     "Anthem Preparatory Academy"
-    ]
-   },
-   "game": {
-    "away": "Anthem Prep",
-    "date": "2027-01-04",
-    "gender": "girls",
-    "home": "Tempe Prep",
-    "level": "Varsity",
-    "location": "Anthem Preparatory Academy",
-    "tags": [
-     "Region"
-    ],
-    "time": "19:00"
-   },
-   "id": "2440289",
-   "kind": "changed"
+   "kind": "removed"
   }
  ],
- "run_at": "2026-12-14T21:03:47+00:00"
+ "run_at": "2026-12-15T19:37:54+00:00"
 }

@@ -5661,68 +5661,6 @@
   },
   {
    "away": {
-    "mascot": "Wolves",
-    "name": "Mountainside",
-    "program": "13098",
-    "squad": "varsity",
-    "team": "220582"
-   },
-   "date": "2026-12-03",
-   "gender": "boys",
-   "home": {
-    "mascot": "Broncs",
-    "name": "Parker",
-    "program": "416",
-    "squad": "varsity",
-    "team": "224894"
-   },
-   "id": "2449022",
-   "level": "Varsity",
-   "listed_in": [
-    "2A"
-   ],
-   "location": "Parker High School",
-   "page_level": "Varsity",
-   "result": null,
-   "tags": [
-    "Region"
-   ],
-   "time": "18:00",
-   "time_raw": "6:00 pm"
-  },
-  {
-   "away": {
-    "mascot": "Wolves",
-    "name": "Mountainside",
-    "program": "13099",
-    "squad": "varsity",
-    "team": "220584"
-   },
-   "date": "2026-12-03",
-   "gender": "girls",
-   "home": {
-    "mascot": "Broncs",
-    "name": "Parker",
-    "program": "7767",
-    "squad": "varsity",
-    "team": "224898"
-   },
-   "id": "2449023",
-   "level": "Varsity",
-   "listed_in": [
-    "2A"
-   ],
-   "location": "Parker High School",
-   "page_level": "Varsity",
-   "result": null,
-   "tags": [
-    "Region"
-   ],
-   "time": "16:00",
-   "time_raw": "4:00 pm"
-  },
-  {
-   "away": {
     "mascot": "Kings",
     "name": "Kofa",
     "program": "3221",
@@ -11357,7 +11295,7 @@
    ],
    "location": "Greenway High School",
    "page_level": "JV",
-   "result": null,
+   "result": "10-0",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -17868,7 +17806,7 @@
    ],
    "location": "Sunnyside High School",
    "page_level": "JV",
-   "result": null,
+   "result": "1-8",
    "tags": [],
    "time": "17:00",
    "time_raw": "5:00 pm"
@@ -17897,7 +17835,7 @@
    ],
    "location": "Sunnyside High School",
    "page_level": "Freshman/Sophomore",
-   "result": null,
+   "result": "0-3",
    "tags": [],
    "time": "15:00",
    "time_raw": "3:00 pm"
@@ -22051,7 +21989,7 @@
    ],
    "location": "Casteel High School",
    "page_level": "JV",
-   "result": null,
+   "result": "0-8",
    "tags": [],
    "time": "14:00",
    "time_raw": "2:00 pm"
@@ -25022,7 +24960,7 @@
    ],
    "location": "Marcos de Niza High School",
    "page_level": "Freshman/Sophomore",
-   "result": null,
+   "result": "0-5",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -25783,7 +25721,7 @@
    ],
    "location": "Casteel High School",
    "page_level": "JV",
-   "result": null,
+   "result": "0-12",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -25903,7 +25841,7 @@
    ],
    "location": "Sierra Linda High School",
    "page_level": "JV",
-   "result": null,
+   "result": "18-0",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -26052,7 +25990,7 @@
    ],
    "location": "Greenway High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "4-0",
    "tags": [
     "Freedom"
    ],
@@ -26323,7 +26261,7 @@
    ],
    "location": "Washington High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "2-0",
    "tags": [
     "Freedom"
    ],
@@ -28813,7 +28751,7 @@
    ],
    "location": "Pecos Park",
    "page_level": "Varsity",
-   "result": null,
+   "result": "1-2",
    "tags": [
     "Region"
    ],
@@ -28875,7 +28813,7 @@
    ],
    "location": "Veritas Preparatory Academy",
    "page_level": "Varsity",
-   "result": null,
+   "result": "4-1",
    "tags": [
     "Region"
    ],
@@ -28906,7 +28844,7 @@
    ],
    "location": "American Leadership Academy - Mesa North",
    "page_level": "Varsity",
-   "result": null,
+   "result": "4-2",
    "tags": [
     "Region"
    ],
@@ -28937,7 +28875,7 @@
    ],
    "location": "Scottsdale Preparatory Academy",
    "page_level": "Varsity",
-   "result": null,
+   "result": "1-7",
    "tags": [
     "Region"
    ],
@@ -28999,7 +28937,7 @@
    ],
    "location": "Liberty High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-3",
    "tags": [
     "Freedom"
    ],
@@ -29060,7 +28998,7 @@
    ],
    "location": "Desert Edge High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "4-4",
    "tags": [
     "Freedom"
    ],
@@ -29122,7 +29060,7 @@
    ],
    "location": "Westwood High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "3-5",
    "tags": [
     "Freedom"
    ],
@@ -29154,7 +29092,7 @@
    ],
    "location": "Westwood High School",
    "page_level": "JV",
-   "result": null,
+   "result": "1-1",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -29184,7 +29122,7 @@
    ],
    "location": "Highland High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "2-1",
    "tags": [
     "Freedom"
    ],
@@ -29216,7 +29154,7 @@
    ],
    "location": "Highland High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "2-8",
    "tags": [
     "Freedom"
    ],
@@ -29247,7 +29185,7 @@
    ],
    "location": "Graham Family Sports Campus",
    "page_level": "Varsity",
-   "result": null,
+   "result": "2-2",
    "tags": [
     "Freedom"
    ],
@@ -29278,7 +29216,7 @@
    ],
    "location": "Graham Family Sports Campus",
    "page_level": "JV",
-   "result": null,
+   "result": "0-2",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -29308,7 +29246,7 @@
    ],
    "location": "Horizon High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "1-3",
    "tags": [
     "Freedom"
    ],
@@ -29340,7 +29278,7 @@
    ],
    "location": "Horizon High School",
    "page_level": "JV",
-   "result": null,
+   "result": "2-1",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -29370,7 +29308,7 @@
    ],
    "location": "Notre Dame Preparatory",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-0",
    "tags": [
     "Freedom"
    ],
@@ -29402,7 +29340,7 @@
    ],
    "location": "Notre Dame Preparatory",
    "page_level": "JV",
-   "result": null,
+   "result": "2-3",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -29432,7 +29370,7 @@
    ],
    "location": "Apollo High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "4-3",
    "tags": [
     "Freedom"
    ],
@@ -29523,7 +29461,7 @@
    ],
    "location": "Trevor G. Browne High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-2",
    "tags": [
     "Freedom"
    ],
@@ -29554,7 +29492,7 @@
    ],
    "location": "Trevor G. Browne High School",
    "page_level": "JV",
-   "result": null,
+   "result": "2-2",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -29583,7 +29521,7 @@
    ],
    "location": "Trevor G. Browne High School",
    "page_level": "Freshman/Sophomore",
-   "result": null,
+   "result": "0-4",
    "tags": [],
    "time": "14:00",
    "time_raw": "2:00 pm"
@@ -29612,7 +29550,7 @@
    ],
    "location": "Mesa High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "1-2",
    "tags": [
     "Freedom"
    ],
@@ -29643,7 +29581,7 @@
    ],
    "location": "Mesa High School",
    "page_level": "JV",
-   "result": null,
+   "result": "2-0",
    "tags": [],
    "time": "17:00",
    "time_raw": "5:00 pm"
@@ -29672,7 +29610,7 @@
    ],
    "location": "Mesa High School",
    "page_level": "JV",
-   "result": null,
+   "result": "2-0",
    "tags": [],
    "time": "15:00",
    "time_raw": "3:00 pm"
@@ -29701,7 +29639,7 @@
    ],
    "location": "Pinnacle High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-7",
    "tags": [
     "Freedom"
    ],
@@ -29761,7 +29699,7 @@
    ],
    "location": "Sunnyside High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "7-1",
    "tags": [
     "Freedom"
    ],
@@ -29821,7 +29759,7 @@
    ],
    "location": "Maryvale High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "4-1",
    "tags": [
     "Freedom"
    ],
@@ -29910,7 +29848,7 @@
    ],
    "location": "Hamilton High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-4",
    "tags": [
     "Freedom"
    ],
@@ -29941,7 +29879,7 @@
    ],
    "location": "Hamilton High School",
    "page_level": "JV",
-   "result": null,
+   "result": "0-6",
    "tags": [],
    "time": "15:30",
    "time_raw": "3:30 pm"
@@ -29970,7 +29908,7 @@
    ],
    "location": "La Joya Community High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "3-1",
    "tags": [
     "Freedom"
    ],
@@ -30030,7 +29968,7 @@
    ],
    "location": "Casteel High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "2-0",
    "tags": [
     "Freedom"
    ],
@@ -30061,7 +29999,7 @@
    ],
    "location": "Casteel High School",
    "page_level": "JV",
-   "result": null,
+   "result": "4-1",
    "tags": [],
    "time": "17:00",
    "time_raw": "5:00 pm"
@@ -30119,7 +30057,7 @@
    ],
    "location": "Carl Hayden Community High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "3-0",
    "tags": [
     "Freedom"
    ],
@@ -30209,7 +30147,7 @@
    ],
    "location": "Kofa High School",
    "page_level": "Freshman/Sophomore",
-   "result": null,
+   "result": "2-0",
    "tags": [],
    "time": "17:00",
    "time_raw": "5:00 pm"
@@ -30239,7 +30177,7 @@
    ],
    "location": "Kofa High School",
    "page_level": "Freshman/Sophomore",
-   "result": null,
+   "result": "6-0",
    "tags": [],
    "time": "15:00",
    "time_raw": "3:00 pm"
@@ -30268,7 +30206,7 @@
    ],
    "location": "Marcos de Niza High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "1-2",
    "tags": [
     "Freedom"
    ],
@@ -30299,7 +30237,7 @@
    ],
    "location": "Marcos de Niza High School",
    "page_level": "JV",
-   "result": null,
+   "result": "2-1",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -30328,7 +30266,7 @@
    ],
    "location": "Thunderbird High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "1-3",
    "tags": [
     "Freedom"
    ],
@@ -30359,7 +30297,7 @@
    ],
    "location": "Thunderbird High School",
    "page_level": "JV",
-   "result": null,
+   "result": "2-2",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -30388,7 +30326,7 @@
    ],
    "location": "Flagstaff High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-3",
    "tags": [
     "Freedom"
    ],
@@ -30419,7 +30357,7 @@
    ],
    "location": "Flagstaff High School",
    "page_level": "JV",
-   "result": null,
+   "result": "0-5",
    "tags": [],
    "time": "13:00",
    "time_raw": "1:00 pm"
@@ -30448,7 +30386,7 @@
    ],
    "location": "Cortez High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "2-3",
    "tags": [
     "Freedom"
    ],
@@ -30479,7 +30417,7 @@
    ],
    "location": "Mesquite High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "6-0",
    "tags": [
     "Freedom"
    ],
@@ -30539,7 +30477,7 @@
    ],
    "location": "Saguaro High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-4",
    "tags": [
     "Freedom"
    ],
@@ -30599,7 +30537,7 @@
    ],
    "location": "American Leadership Academy - QC",
    "page_level": "Varsity",
-   "result": null,
+   "result": "1-1",
    "tags": [
     "Freedom"
    ],
@@ -30630,7 +30568,7 @@
    ],
    "location": "American Leadership Academy - QC",
    "page_level": "JV",
-   "result": null,
+   "result": "1-2",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -30659,7 +30597,7 @@
    ],
    "location": "Cactus Shadows High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "5-2",
    "tags": [
     "Freedom"
    ],
@@ -30690,7 +30628,7 @@
    ],
    "location": "Cactus Shadows High School",
    "page_level": "JV",
-   "result": null,
+   "result": "2-3",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -30719,7 +30657,7 @@
    ],
    "location": "Prescott High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-1",
    "tags": [
     "Freedom"
    ],
@@ -30750,7 +30688,7 @@
    ],
    "location": "Prescott High School",
    "page_level": "JV",
-   "result": null,
+   "result": "0-1",
    "tags": [],
    "time": "15:00",
    "time_raw": "3:00 pm"
@@ -30808,7 +30746,7 @@
    ],
    "location": "Somerton High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "3-2",
    "tags": [
     "Freedom"
    ],
@@ -30839,7 +30777,7 @@
    ],
    "location": "Somerton High School",
    "page_level": "JV",
-   "result": null,
+   "result": "0-6",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -30868,7 +30806,7 @@
    ],
    "location": "Poston Butte High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "2-1",
    "tags": [
     "Freedom"
    ],
@@ -30899,7 +30837,7 @@
    ],
    "location": "Poston Butte High School",
    "page_level": "JV",
-   "result": null,
+   "result": "2-1",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -30928,7 +30866,7 @@
    ],
    "location": "Mingus Union High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "1-2",
    "tags": [
     "Freedom"
    ],
@@ -30988,7 +30926,7 @@
    ],
    "location": "Moon Valley High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "10-0",
    "tags": [
     "Freedom"
    ],
@@ -31048,7 +30986,7 @@
    ],
    "location": "Coconino High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-5",
    "tags": [
     "Freedom"
    ],
@@ -31079,7 +31017,7 @@
    ],
    "location": "Coconino High School",
    "page_level": "JV",
-   "result": null,
+   "result": "0-3",
    "tags": [],
    "time": "14:00",
    "time_raw": "2:00 pm"
@@ -31109,7 +31047,7 @@
    ],
    "location": "Rincon High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-4",
    "tags": [
     "Freedom"
    ],
@@ -31140,7 +31078,7 @@
    ],
    "location": "Maryvale Prep Academy",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-4",
    "tags": [
     "Freedom"
    ],
@@ -31171,7 +31109,7 @@
    ],
    "location": "Maryvale Prep Academy",
    "page_level": "Varsity",
-   "result": null,
+   "result": "7-3",
    "tags": [
     "Freedom"
    ],
@@ -31203,7 +31141,7 @@
    ],
    "location": "Tonopah Valley High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "1-6",
    "tags": [
     "Freedom"
    ],
@@ -31267,7 +31205,7 @@
    ],
    "location": "The Odyssey for Advanced and International Studies",
    "page_level": "Varsity",
-   "result": null,
+   "result": "6-1",
    "tags": [
     "Freedom"
    ],
@@ -31329,7 +31267,7 @@
    ],
    "location": "Heritage Academy Laveen",
    "page_level": "Varsity",
-   "result": null,
+   "result": "2-2",
    "tags": [
     "Freedom"
    ],
@@ -31360,7 +31298,7 @@
    ],
    "location": "Central (CA) (El Centro CA)",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-6",
    "tags": [
     "Freedom"
    ],
@@ -31391,7 +31329,7 @@
    ],
    "location": "Central (CA) (El Centro CA)",
    "page_level": "JV",
-   "result": null,
+   "result": "1-7",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -31420,7 +31358,7 @@
    ],
    "location": "Lincoln Preparatory Academy",
    "page_level": "Varsity",
-   "result": null,
+   "result": "4-5",
    "tags": [
     "Freedom"
    ],
@@ -31452,7 +31390,7 @@
    ],
    "location": "Ironwood Ridge High School",
    "page_level": "Freshman/Sophomore",
-   "result": null,
+   "result": "11-0",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -31482,7 +31420,7 @@
    ],
    "location": "Yuma High School",
    "page_level": "JV",
-   "result": null,
+   "result": "2-0",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -31512,7 +31450,7 @@
    ],
    "location": "Catalina Magnet High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "10-0",
    "tags": [
     "Freedom"
    ],
@@ -31543,7 +31481,7 @@
    ],
    "location": "Dysart High School",
    "page_level": "Freshman/Sophomore",
-   "result": null,
+   "result": "3-0",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -31573,7 +31511,7 @@
    ],
    "location": "Sunrise Mountain High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "3-2",
    "tags": [
     "Freedom"
    ],
@@ -31605,7 +31543,7 @@
    ],
    "location": "Sunrise Mountain High School",
    "page_level": "JV",
-   "result": null,
+   "result": "9-1",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -31634,7 +31572,7 @@
    ],
    "location": "Highland High School",
    "page_level": "JV",
-   "result": null,
+   "result": "1-1",
    "tags": [],
    "time": "15:00",
    "time_raw": "3:00 pm"
@@ -31663,7 +31601,7 @@
    ],
    "location": "Arete Preparatory Academy",
    "page_level": "JV",
-   "result": null,
+   "result": "1-2",
    "tags": [],
    "time": "18:00",
    "time_raw": "6:00 pm"
@@ -31722,7 +31660,7 @@
    ],
    "location": "Salpointe Catholic High School",
    "page_level": "Freshman/Sophomore",
-   "result": null,
+   "result": "1-1",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -31752,7 +31690,7 @@
    ],
    "location": "Westwood High School",
    "page_level": "Freshman/Sophomore",
-   "result": null,
+   "result": "3-1",
    "tags": [],
    "time": "14:00",
    "time_raw": "2:00 pm"
@@ -31811,7 +31749,7 @@
    ],
    "location": "Arizona College Prep",
    "page_level": "JV",
-   "result": null,
+   "result": "1-3",
    "tags": [],
    "time": "17:00",
    "time_raw": "5:00 pm"
@@ -31840,7 +31778,7 @@
    ],
    "location": "Metro Tech High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "7-2",
    "tags": [
     "Freedom"
    ],
@@ -31900,7 +31838,7 @@
    ],
    "location": "Centennial High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-1",
    "tags": [
     "Freedom"
    ],
@@ -31931,7 +31869,7 @@
    ],
    "location": "Centennial High School",
    "page_level": "JV",
-   "result": null,
+   "result": "2-0",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -31961,7 +31899,7 @@
    ],
    "location": "Crismon High School",
    "page_level": "JV",
-   "result": null,
+   "result": "3-2",
    "tags": [],
    "time": "16:30",
    "time_raw": "4:30 pm"
@@ -31990,7 +31928,7 @@
    ],
    "location": "San Tan Foothills High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "8-0",
    "tags": [
     "Freedom"
    ],
@@ -32021,7 +31959,7 @@
    ],
    "location": "Canyon Del Oro High School",
    "page_level": "Freshman/Sophomore",
-   "result": null,
+   "result": "5-0",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -32050,7 +31988,7 @@
    ],
    "location": "Scottsdale Preparatory Academy",
    "page_level": "JV",
-   "result": null,
+   "result": "1-1",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -32080,7 +32018,7 @@
    ],
    "location": "American Leadership Academy - Vistancia",
    "page_level": "Varsity",
-   "result": null,
+   "result": "7-0",
    "tags": [
     "Freedom"
    ],
@@ -36711,36 +36649,6 @@
   },
   {
    "away": {
-    "mascot": "Heroes",
-    "name": "Heritage Acad Laveen",
-    "program": "11503",
-    "squad": "jv",
-    "team": "214164"
-   },
-   "date": "2026-12-15",
-   "gender": "boys",
-   "home": {
-    "mascot": "Heroes",
-    "name": "Heritage Acad Maricopa",
-    "program": "15161",
-    "squad": "jv",
-    "team": "232507"
-   },
-   "id": "2573816",
-   "level": "JV",
-   "listed_in": [
-    "2A",
-    "3A"
-   ],
-   "location": "Copper Sky Recreation Complex",
-   "page_level": "JV",
-   "result": null,
-   "tags": [],
-   "time": "16:00",
-   "time_raw": "4:00 pm"
-  },
-  {
-   "away": {
     "mascot": "Patriots",
     "name": "ALA - QC",
     "program": "7066",
@@ -36798,8 +36706,8 @@
    "tags": [
     "Freedom"
    ],
-   "time": "18:00",
-   "time_raw": "6:00 pm"
+   "time": "20:00",
+   "time_raw": "8:00 pm"
   },
   {
    "away": {
@@ -36862,8 +36770,8 @@
    "tags": [
     "Freedom"
    ],
-   "time": "17:00",
-   "time_raw": "5:00 pm"
+   "time": "18:00",
+   "time_raw": "6:00 pm"
   },
   {
    "away": {
@@ -58944,8 +58852,8 @@
    "tags": [
     "Region"
    ],
-   "time": "18:00",
-   "time_raw": "6:00 pm"
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -63885,8 +63793,8 @@
    "tags": [
     "Freedom"
    ],
-   "time": "18:00",
-   "time_raw": "6:00 pm"
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -106646,6 +106554,68 @@
   },
   {
    "away": {
+    "mascot": "Wolves",
+    "name": "Mountainside",
+    "program": "13098",
+    "squad": "varsity",
+    "team": "220582"
+   },
+   "date": "2027-01-26",
+   "gender": "boys",
+   "home": {
+    "mascot": "Broncs",
+    "name": "Parker",
+    "program": "416",
+    "squad": "varsity",
+    "team": "224894"
+   },
+   "id": "2449022",
+   "level": "Varsity",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Parker High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Region"
+   ],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Wolves",
+    "name": "Mountainside",
+    "program": "13099",
+    "squad": "varsity",
+    "team": "220584"
+   },
+   "date": "2027-01-26",
+   "gender": "girls",
+   "home": {
+    "mascot": "Broncs",
+    "name": "Parker",
+    "program": "7767",
+    "squad": "varsity",
+    "team": "224898"
+   },
+   "id": "2449023",
+   "level": "Varsity",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Parker High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Region"
+   ],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Wildcats",
     "name": "Willow Canyon",
     "program": "1527",
@@ -145396,6 +145366,66 @@
    ],
    "time": "18:00",
    "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Padres",
+    "name": "Marcos de Niza",
+    "program": "1733",
+    "squad": "varsity",
+    "team": "227346"
+   },
+   "date": "2027-02-04",
+   "gender": "girls",
+   "home": {
+    "mascot": "Wildcats",
+    "name": "Mesquite",
+    "program": "429",
+    "squad": "varsity",
+    "team": "216640"
+   },
+   "id": "2593718",
+   "level": "Varsity",
+   "listed_in": [
+    "4A"
+   ],
+   "location": "Mesquite High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Padres",
+    "name": "Marcos de Niza",
+    "program": "1733",
+    "squad": "jv",
+    "team": "227348"
+   },
+   "date": "2027-02-04",
+   "gender": "girls",
+   "home": {
+    "mascot": "Wildcats",
+    "name": "Mesquite",
+    "program": "429",
+    "squad": "jv",
+    "team": "236894"
+   },
+   "id": "2593719",
+   "level": "JV",
+   "listed_in": [
+    "4A"
+   ],
+   "location": "Mesquite High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   }
  ],
  "season": "2026-2027",
@@ -146180,5 +146210,5 @@
    ]
   }
  ],
- "updated": "2026-12-14T21:03:47+00:00"
+ "updated": "2026-12-15T19:37:54+00:00"
 }
