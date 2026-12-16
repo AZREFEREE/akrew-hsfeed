@@ -1,89 +1,303 @@
 {
  "changes": [
   {
-   "fields": {
-    "time": [
-     "17:00",
-     "16:00"
-    ]
-   },
    "game": {
-    "away": "Rincon/University",
-    "date": "2027-01-28",
+    "away": "Somerton",
+    "date": "2027-01-08",
     "gender": "boys",
-    "home": "Catalina Foothills",
-    "level": "JV",
-    "location": "Catalina Foothills High School",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2505650",
-   "kind": "changed"
-  },
-  {
-   "game": {
-    "away": "St. John Paul II",
-    "date": "2026-12-16",
-    "gender": "boys",
-    "home": "Benjamin Franklin",
+    "home": "Cibola",
     "level": "Varsity",
-    "location": "Benjamin Franklin High School",
+    "location": "Cibola High School",
     "tags": [
      "Freedom"
     ],
-    "time": "17:30"
+    "time": "18:00"
    },
-   "id": "2593923",
+   "id": "2593994",
    "kind": "added"
   },
   {
    "game": {
-    "away": "St. John Paul II",
-    "date": "2026-12-16",
+    "away": "Somerton",
+    "date": "2027-01-08",
     "gender": "boys",
-    "home": "Benjamin Franklin",
+    "home": "Cibola",
     "level": "JV",
-    "location": "Benjamin Franklin High School",
+    "location": "Cibola High School",
     "tags": [],
-    "time": "15:30"
+    "time": "16:00"
    },
-   "id": "2593924",
+   "id": "2593995",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Arizona Lutheran",
+    "date": "2027-01-13",
+    "gender": "boys",
+    "home": "Rancho Solano Prep",
+    "level": "Varsity",
+    "location": "Rancho Solano Preparatory School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "17:00"
+   },
+   "id": "2593989",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Rancho Solano Prep",
+    "date": "2027-01-21",
+    "gender": "boys",
+    "home": "ALA - Mesa North",
+    "level": "JV",
+    "location": "American Leadership Academy - Mesa North",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2593992",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "ALA - Mesa North",
+    "date": "2027-01-22",
+    "gender": "boys",
+    "home": "San Tan Charter",
+    "level": "JV",
+    "location": "San Tan Charter High School",
+    "tags": [],
+    "time": "14:00"
+   },
+   "id": "2593977",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Cibola",
+    "date": "2027-01-08",
+    "gender": "girls",
+    "home": "Somerton",
+    "level": "Varsity",
+    "location": "Somerton High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2593996",
    "kind": "added"
   },
   {
    "fields": {
-    "time": [
-     "17:00",
-     "16:00"
+    "away": [
+     "Mountain View (Mesa)",
+     "Dobson"
+    ],
+    "date": [
+     "2027-01-28",
+     "2027-01-22"
+    ],
+    "home": [
+     "Dobson",
+     "Mountain View (Mesa)"
+    ],
+    "location": [
+     "Dobson High School",
+     "Mountain View (Mesa) High School"
     ]
    },
    "game": {
-    "away": "Catalina Foothills",
-    "date": "2027-01-28",
+    "away": "Dobson",
+    "date": "2027-01-22",
     "gender": "girls",
-    "home": "Rincon/University",
-    "level": "JV",
-    "location": "Rincon High School",
-    "tags": [],
-    "time": "16:00"
+    "home": "Mountain View (Mesa)",
+    "level": "Varsity",
+    "location": "Mountain View (Mesa) High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "18:00"
    },
-   "id": "2505652",
+   "id": "2465683",
    "kind": "changed"
   },
   {
    "game": {
-    "away": "ALA - QC",
-    "date": "2027-02-01",
+    "away": "Cibola",
+    "date": "2027-01-08",
     "gender": "girls",
-    "home": "ALA - Gilbert North",
+    "home": "Somerton",
     "level": "JV",
-    "location": "American Leadership Academy - Gilbert",
+    "location": "Somerton High School",
     "tags": [],
     "time": "16:00"
    },
-   "id": "2593884",
+   "id": "2593997",
    "kind": "added"
+  },
+  {
+   "fields": {
+    "away": [
+     "Mountain View (Mesa)",
+     "Dobson"
+    ],
+    "date": [
+     "2027-01-28",
+     "2027-01-22"
+    ],
+    "home": [
+     "Dobson",
+     "Mountain View (Mesa)"
+    ],
+    "location": [
+     "Dobson High School",
+     "Mountain View (Mesa) High School"
+    ]
+   },
+   "game": {
+    "away": "Dobson",
+    "date": "2027-01-22",
+    "gender": "girls",
+    "home": "Mountain View (Mesa)",
+    "level": "JV",
+    "location": "Mountain View (Mesa) High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2465684",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "18:00",
+     "16:00"
+    ]
+   },
+   "game": {
+    "away": "Verrado",
+    "date": "2027-01-26",
+    "gender": "girls",
+    "home": "Central",
+    "level": "Varsity",
+    "location": "Central High School",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2488604",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "18:00",
+     "17:00"
+    ]
+   },
+   "game": {
+    "away": "Thatcher",
+    "date": "2026-12-17",
+    "gender": "girls",
+    "home": "Douglas",
+    "level": "Varsity",
+    "location": "Douglas High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "17:00"
+   },
+   "id": "2514817",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "date": [
+     "2026-12-01",
+     "2027-01-13"
+    ]
+   },
+   "game": {
+    "away": "Yuma Catholic",
+    "date": "2027-01-13",
+    "gender": "girls",
+    "home": "Calexico (CA) (Calexico CA)",
+    "level": "Varsity",
+    "location": "Calexico (CA) (Calexico CA)",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2528558",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "date": [
+     "2026-12-01",
+     "2027-01-13"
+    ]
+   },
+   "game": {
+    "away": "Yuma Catholic",
+    "date": "2027-01-13",
+    "gender": "girls",
+    "home": "Calexico (CA) (Calexico CA)",
+    "level": "JV",
+    "location": "Calexico (CA) (Calexico CA)",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2528559",
+   "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "Alhambra",
+    "date": "2026-12-16",
+    "gender": "girls",
+    "home": "Tolleson Union",
+    "level": "JV",
+    "location": "Tolleson High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2459540",
+   "kind": "removed"
+  },
+  {
+   "game": {
+    "away": "Thatcher",
+    "date": "2026-12-17",
+    "gender": "girls",
+    "home": "Douglas",
+    "level": "JV",
+    "location": "Douglas High School",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2514818",
+   "kind": "removed"
+  },
+  {
+   "game": {
+    "away": "ALA - Mesa North",
+    "date": "2026-12-17",
+    "gender": "boys",
+    "home": "San Tan Charter",
+    "level": "JV",
+    "location": "San Tan Charter High School",
+    "tags": [],
+    "time": "14:00"
+   },
+   "id": "2563806",
+   "kind": "removed"
   }
  ],
- "run_at": "2026-12-16T09:13:09+00:00"
+ "run_at": "2026-12-16T21:11:15+00:00"
 }
