@@ -4,178 +4,86 @@
    "fields": {
     "time": [
      "17:00",
-     "18:00"
-    ]
-   },
-   "game": {
-    "away": "Mohave Accelerated",
-    "date": "2026-12-15",
-    "gender": "boys",
-    "home": "Mohave",
-    "level": "Varsity",
-    "location": "Anderson Auto Group Fieldhouse",
-    "tags": [
-     "Freedom"
-    ],
-    "time": "18:00"
-   },
-   "id": "2575431",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "time": [
-     "18:00",
-     "20:00"
-    ]
-   },
-   "game": {
-    "away": "Kingman Academy",
-    "date": "2026-12-15",
-    "gender": "boys",
-    "home": "River Valley",
-    "level": "Varsity",
-    "location": "Anderson Auto Group Fieldhouse",
-    "tags": [
-     "Freedom"
-    ],
-    "time": "20:00"
-   },
-   "id": "2575039",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "date": [
-     "2026-12-03",
-     "2027-01-26"
-    ]
-   },
-   "game": {
-    "away": "Mountainside",
-    "date": "2027-01-26",
-    "gender": "boys",
-    "home": "Parker",
-    "level": "Varsity",
-    "location": "Parker High School",
-    "tags": [
-     "Region"
-    ],
-    "time": "18:00"
-   },
-   "id": "2449022",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "time": [
-     "18:00",
      "16:00"
     ]
    },
    "game": {
-    "away": "Westview",
-    "date": "2027-01-08",
-    "gender": "girls",
-    "home": "Central",
-    "level": "Varsity",
-    "location": "Central High School",
-    "tags": [
-     "Region"
-    ],
+    "away": "Rincon/University",
+    "date": "2027-01-28",
+    "gender": "boys",
+    "home": "Catalina Foothills",
+    "level": "JV",
+    "location": "Catalina Foothills High School",
+    "tags": [],
     "time": "16:00"
    },
-   "id": "2492289",
+   "id": "2505650",
    "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "St. John Paul II",
+    "date": "2026-12-16",
+    "gender": "boys",
+    "home": "Benjamin Franklin",
+    "level": "Varsity",
+    "location": "Benjamin Franklin High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "17:30"
+   },
+   "id": "2593923",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "St. John Paul II",
+    "date": "2026-12-16",
+    "gender": "boys",
+    "home": "Benjamin Franklin",
+    "level": "JV",
+    "location": "Benjamin Franklin High School",
+    "tags": [],
+    "time": "15:30"
+   },
+   "id": "2593924",
+   "kind": "added"
   },
   {
    "fields": {
     "time": [
-     "18:00",
+     "17:00",
      "16:00"
     ]
    },
    "game": {
-    "away": "Metro Tech",
-    "date": "2027-01-11",
+    "away": "Catalina Foothills",
+    "date": "2027-01-28",
     "gender": "girls",
-    "home": "Central",
-    "level": "Varsity",
-    "location": "Central High School",
-    "tags": [
-     "Freedom"
-    ],
+    "home": "Rincon/University",
+    "level": "JV",
+    "location": "Rincon High School",
+    "tags": [],
     "time": "16:00"
    },
-   "id": "2477619",
+   "id": "2505652",
    "kind": "changed"
   },
   {
    "game": {
-    "away": "Marcos de Niza",
-    "date": "2027-02-04",
+    "away": "ALA - QC",
+    "date": "2027-02-01",
     "gender": "girls",
-    "home": "Mesquite",
-    "level": "Varsity",
-    "location": "Mesquite High School",
-    "tags": [
-     "Freedom"
-    ],
-    "time": "18:00"
-   },
-   "id": "2593718",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Marcos de Niza",
-    "date": "2027-02-04",
-    "gender": "girls",
-    "home": "Mesquite",
+    "home": "ALA - Gilbert North",
     "level": "JV",
-    "location": "Mesquite High School",
+    "location": "American Leadership Academy - Gilbert",
     "tags": [],
     "time": "16:00"
    },
-   "id": "2593719",
+   "id": "2593884",
    "kind": "added"
-  },
-  {
-   "fields": {
-    "date": [
-     "2026-12-03",
-     "2027-01-26"
-    ]
-   },
-   "game": {
-    "away": "Mountainside",
-    "date": "2027-01-26",
-    "gender": "girls",
-    "home": "Parker",
-    "level": "Varsity",
-    "location": "Parker High School",
-    "tags": [
-     "Region"
-    ],
-    "time": "16:00"
-   },
-   "id": "2449023",
-   "kind": "changed"
-  },
-  {
-   "game": {
-    "away": "Heritage Acad Laveen",
-    "date": "2026-12-15",
-    "gender": "boys",
-    "home": "Heritage Acad Maricopa",
-    "level": "JV",
-    "location": "Copper Sky Recreation Complex",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2573816",
-   "kind": "removed"
   }
  ],
- "run_at": "2026-12-15T19:37:54+00:00"
+ "run_at": "2026-12-16T09:13:09+00:00"
 }
