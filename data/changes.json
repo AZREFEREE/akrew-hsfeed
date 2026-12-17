@@ -10,18 +10,46 @@
    "game": {
     "away": "Highland Prep",
     "date": "2027-01-29",
-    "gender": "girls",
+    "gender": "boys",
     "home": "San Tan Foothills",
     "level": "Varsity",
     "location": "San Tan Foothills High School",
     "tags": [
      "Freedom"
     ],
-    "time": "18:00"
+    "time": "16:00"
    },
-   "id": "2540619",
+   "id": "2540618",
    "kind": "changed"
+  },
+  {
+   "game": {
+    "away": "Trivium Prep",
+    "date": "2027-01-07",
+    "gender": "boys",
+    "home": "Scottsdale Prep",
+    "level": "JV",
+    "location": "Scottsdale Preparatory Academy",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2594313",
+   "kind": "added"
+  },
+  {
+   "game": {
+    "away": "Chandler Prep",
+    "date": "2027-01-13",
+    "gender": "boys",
+    "home": "Scottsdale Prep",
+    "level": "JV",
+    "location": "Scottsdale Preparatory Academy",
+    "tags": [],
+    "time": "16:00"
+   },
+   "id": "2594273",
+   "kind": "added"
   }
  ],
- "run_at": "2026-12-17T15:09:53+00:00"
+ "run_at": "2026-12-17T20:36:55+00:00"
 }

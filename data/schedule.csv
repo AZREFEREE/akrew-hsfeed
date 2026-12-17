@@ -232,7 +232,6 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2464069,Dec 4,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Marana,Pueblo,Pueblo High School,5A/6A,2026-12-04
 2530320,Dec 4,4:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,ALA - Mesa North,Safford,Safford High School,2A/3A,2026-12-04
 2466202,Dec 4,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,AZ College Prep,San Luis,San Luis High School,6A,2026-12-04
-2540618,Dec 4,4:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Highland Prep,San Tan Foothills,San Tan Foothills High School,3A,2026-12-04
 2464075,Dec 4,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Gila Ridge,Somerton,Somerton High School,4A/6A,2026-12-04
 2585832,Dec 4,4:00pm,Boys Winter Soccer,Freshman/Sophomore,,Regular Season,Regular,Independence,Sunnyslope,Sunnyslope High School,5A/6A,2026-12-04
 2514993,Dec 4,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Sahuaro,Thatcher,EAC Mickelson Field,3A/4A,2026-12-04
@@ -1693,6 +1692,7 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2535305,Jan 7,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Pusch Ridge,Odyssey Institute,The Odyssey for Advanced and International Studies,3A,2027-01-07
 2592282,Jan 7,4:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,North Phoenix Preparatory,Rancho Solano Prep,Rancho Solano Preparatory School,2A,2027-01-07
 2534742,Jan 7,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,ALA - Radiance,San Tan Foothills,San Tan Foothills High School,3A,2027-01-07
+2594313,Jan 7,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Trivium Prep,Scottsdale Prep,Scottsdale Preparatory Academy,2A,2027-01-07
 2447453,Jan 7,4:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Rancho Solano Prep,Scottsdale Prep,Scottsdale Preparatory Academy,2A,2027-01-07
 2537918,Jan 7,4:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,San Tan Foothills,Seton Catholic Prep,Seton Catholic High School,3A,2027-01-07
 2578440,Jan 7,4:00pm,Girls Winter Soccer,Freshman/Sophomore,,Regular Season,Regular,Independence,Sunnyslope,Sunnyslope High School,5A/6A,2027-01-07
@@ -2327,6 +2327,7 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2453174,Jan 13,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Parker,San Pasqual,San Pasqual High School,2A,2027-01-13
 2522309,Jan 13,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,ALA - Ironwood,San Tan Foothills,San Tan Foothills High School,3A,2027-01-13
 2447501,Jan 13,4:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Fountain Hills,Scottsdale Christian,Scottsdale Christian Academy,2A,2027-01-13
+2594273,Jan 13,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Chandler Prep,Scottsdale Prep,Scottsdale Preparatory Academy,2A,2027-01-13
 2447505,Jan 13,4:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Chandler Prep,Scottsdale Prep,Scottsdale Preparatory Academy,2A,2027-01-13
 2462751,Jan 13,4:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,ALA - Anthem South,St. Augustine,St. Augustine Catholic High School,2A,2027-01-13
 2521206,Jan 13,4:00pm,Boys Winter Soccer,Freshman/Sophomore,,Regular Season,Regular,Flowing Wells,Sunnyside,Sunnyside High School,5A/6A,2027-01-13
@@ -4139,6 +4140,7 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2573517,Jan 29,4:00pm,Boys Winter Soccer,Freshman/Sophomore,,Regular Season,Regular,Willow Canyon,Paradise Valley,Paradise Valley High School,5A,2027-01-29
 2593488,Jan 29,4:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Pueblo,Sabino,Sabino High School,3A/5A,2027-01-29
 2514516,Jan 29,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Mica Mountain,Sahuarita,Sahuarita High School,4A,2027-01-29
+2540618,Jan 29,4:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Highland Prep,San Tan Foothills,San Tan Foothills High School,3A,2027-01-29
 2465805,Jan 29,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Canyon View,Sandra Day O'Connor,Sandra Day O'Connor High School,6A,2027-01-29
 2529117,Jan 29,4:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Phoenix Country Day,Scottsdale Christian,Scottsdale Christian Academy,2A,2027-01-29
 2563809,Jan 29,4:00pm,Boys Winter Soccer,Freshman/Sophomore,,Regular Season,Regular,Dysart,Shadow Ridge,Shadow Ridge High School,4A/6A,2027-01-29
