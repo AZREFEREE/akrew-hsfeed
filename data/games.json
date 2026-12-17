@@ -7489,37 +7489,6 @@
   },
   {
    "away": {
-    "mascot": "Honey Badgers",
-    "name": "Highland Prep",
-    "program": "12802",
-    "squad": "varsity",
-    "team": "224946"
-   },
-   "date": "2026-12-04",
-   "gender": "girls",
-   "home": {
-    "mascot": "Sabercats",
-    "name": "San Tan Foothills",
-    "program": "2321",
-    "squad": "varsity",
-    "team": "226798"
-   },
-   "id": "2540619",
-   "level": "Varsity",
-   "listed_in": [
-    "3A"
-   ],
-   "location": "San Tan Foothills High School",
-   "page_level": "Varsity",
-   "result": null,
-   "tags": [
-    "Freedom"
-   ],
-   "time": "18:00",
-   "time_raw": "6:00 pm"
-  },
-  {
-   "away": {
     "mascot": "Sabercats",
     "name": "Sabino",
     "program": "2645",
@@ -23603,7 +23572,7 @@
    ],
    "location": "Boulder Creek High School",
    "page_level": "JV",
-   "result": null,
+   "result": "4-4",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -36770,7 +36739,7 @@
    ],
    "location": "Harbison Field",
    "page_level": "Varsity",
-   "result": null,
+   "result": "2-1",
    "tags": [
     "Region"
    ],
@@ -37383,7 +37352,7 @@
    ],
    "location": "Gila Ridge High School",
    "page_level": "JV",
-   "result": null,
+   "result": "0-15",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -37532,7 +37501,7 @@
    ],
    "location": "Basha High School",
    "page_level": "JV",
-   "result": null,
+   "result": "1-0",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -37592,7 +37561,7 @@
    ],
    "location": "Millennium High School",
    "page_level": "JV",
-   "result": null,
+   "result": "8-0",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -38047,7 +38016,7 @@
    ],
    "location": "Marcos de Niza High School",
    "page_level": "JV",
-   "result": null,
+   "result": "3-3",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -125865,6 +125834,37 @@
   },
   {
    "away": {
+    "mascot": "Honey Badgers",
+    "name": "Highland Prep",
+    "program": "12802",
+    "squad": "varsity",
+    "team": "224946"
+   },
+   "date": "2027-01-29",
+   "gender": "girls",
+   "home": {
+    "mascot": "Sabercats",
+    "name": "San Tan Foothills",
+    "program": "2321",
+    "squad": "varsity",
+    "team": "226798"
+   },
+   "id": "2540619",
+   "level": "Varsity",
+   "listed_in": [
+    "3A"
+   ],
+   "location": "San Tan Foothills High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Falcons",
     "name": "Veritas Prep",
     "program": "2749",
@@ -146393,5 +146393,5 @@
    ]
   }
  ],
- "updated": "2026-12-17T06:01:46+00:00"
+ "updated": "2026-12-17T15:09:53+00:00"
 }

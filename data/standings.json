@@ -5747,6 +5747,21 @@
   },
   {
    "class": "2A",
+   "conf": "1-0",
+   "conf_pct": 1.0,
+   "gender": "girls",
+   "name": "Fountain Hills",
+   "overall": "1-1",
+   "overall_pct": 0.5,
+   "program": "1693",
+   "region": "2A East",
+   "region_rec": "1-0",
+   "region_rec_pct": 1.0,
+   "tb": "1-0",
+   "team": "224128"
+  },
+  {
+   "class": "2A",
    "conf": "1-1",
    "conf_pct": 0.5,
    "gender": "girls",
@@ -5807,36 +5822,6 @@
   },
   {
    "class": "2A",
-   "conf": "0-0",
-   "conf_pct": 0.0,
-   "gender": "girls",
-   "name": "Fountain Hills",
-   "overall": "0-1",
-   "overall_pct": 0.0,
-   "program": "1693",
-   "region": "2A East",
-   "region_rec": "0-0",
-   "region_rec_pct": 0.0,
-   "tb": "0-1",
-   "team": "224128"
-  },
-  {
-   "class": "2A",
-   "conf": "0-0",
-   "conf_pct": 0.0,
-   "gender": "girls",
-   "name": "Globe",
-   "overall": "0-2",
-   "overall_pct": 0.0,
-   "program": "1597",
-   "region": "2A East",
-   "region_rec": "0-0",
-   "region_rec_pct": 0.0,
-   "tb": "0-0",
-   "team": "221286"
-  },
-  {
-   "class": "2A",
    "conf": "0-1",
    "conf_pct": 0.0,
    "gender": "girls",
@@ -5879,6 +5864,21 @@
    "region_rec_pct": 0.0,
    "tb": "0-2",
    "team": "225786"
+  },
+  {
+   "class": "2A",
+   "conf": "0-1",
+   "conf_pct": 0.0,
+   "gender": "girls",
+   "name": "Globe",
+   "overall": "0-3",
+   "overall_pct": 0.0,
+   "program": "1597",
+   "region": "2A East",
+   "region_rec": "0-1",
+   "region_rec_pct": 0.0,
+   "tb": "0-3",
+   "team": "221286"
   },
   {
    "class": "2A",
@@ -6256,5 +6256,5 @@
    "team": "224898"
   }
  ],
- "updated": "2026-12-17T06:01:46+00:00"
+ "updated": "2026-12-17T15:09:53+00:00"
 }
