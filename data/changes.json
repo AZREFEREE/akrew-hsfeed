@@ -2,96 +2,40 @@
  "changes": [
   {
    "fields": {
-    "date": [
-     "2027-01-18",
-     "2027-01-19"
+    "location": [
+     "Anderson Auto Group Fieldhouse",
+     "Rotary Park City of Bullhead City"
     ]
    },
    "game": {
-    "away": "Maricopa",
+    "away": "Tonopah Valley",
     "date": "2027-01-19",
     "gender": "boys",
-    "home": "Betty H. Fairfax",
+    "home": "Mohave",
     "level": "Varsity",
-    "location": "Betty H. Fairfax High School",
+    "location": "Rotary Park City of Bullhead City",
     "tags": [
-     "Freedom"
+     "Region"
     ],
     "time": "18:00"
    },
-   "id": "2488676",
+   "id": "2522574",
    "kind": "changed"
   },
   {
-   "fields": {
-    "away": [
-     "Maricopa",
-     "Betty H. Fairfax"
-    ],
-    "date": [
-     "2027-01-18",
-     "2027-01-19"
-    ],
-    "home": [
-     "Betty H. Fairfax",
-     "Maricopa"
-    ],
-    "location": [
-     "Betty H. Fairfax High School",
-     "Maricopa High School"
-    ],
-    "time": [
-     "16:00",
-     "18:00"
-    ]
-   },
    "game": {
-    "away": "Betty H. Fairfax",
-    "date": "2027-01-19",
+    "away": "Chandler Prep",
+    "date": "2026-12-18",
     "gender": "boys",
-    "home": "Maricopa",
+    "home": "Arete Prep",
     "level": "JV",
-    "location": "Maricopa High School",
+    "location": "Arete Preparatory Academy",
     "tags": [],
     "time": "18:00"
    },
-   "id": "2488677",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "away": [
-     "Betty H. Fairfax",
-     "Maricopa"
-    ],
-    "home": [
-     "Maricopa",
-     "Betty H. Fairfax"
-    ],
-    "location": [
-     "Maricopa High School",
-     "Betty H. Fairfax High School"
-    ],
-    "time": [
-     "18:00",
-     "16:00"
-    ]
-   },
-   "game": {
-    "away": "Maricopa",
-    "date": "2027-01-19",
-    "gender": "girls",
-    "home": "Betty H. Fairfax",
-    "level": "Varsity",
-    "location": "Betty H. Fairfax High School",
-    "tags": [
-     "Freedom"
-    ],
-    "time": "16:00"
-   },
-   "id": "2488678",
-   "kind": "changed"
+   "id": "2592111",
+   "kind": "removed"
   }
  ],
- "run_at": "2026-12-18T05:32:49+00:00"
+ "run_at": "2026-12-18T15:05:16+00:00"
 }

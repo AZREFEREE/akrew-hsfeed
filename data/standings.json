@@ -1352,21 +1352,6 @@
   },
   {
    "class": "4A",
-   "conf": "2-0",
-   "conf_pct": 1.0,
-   "gender": "boys",
-   "name": "Dysart",
-   "overall": "2-0",
-   "overall_pct": 1.0,
-   "program": "406",
-   "region": "4A Black Canyon",
-   "region_rec": "0-0",
-   "region_rec_pct": 0.0,
-   "tb": "2-0",
-   "team": "226402"
-  },
-  {
-   "class": "4A",
    "conf": "1-0",
    "conf_pct": 1.0,
    "gender": "boys",
@@ -1382,6 +1367,36 @@
   },
   {
    "class": "4A",
+   "conf": "2-1",
+   "conf_pct": 0.667,
+   "gender": "boys",
+   "name": "Dysart",
+   "overall": "2-1",
+   "overall_pct": 0.667,
+   "program": "406",
+   "region": "4A Black Canyon",
+   "region_rec": "0-0",
+   "region_rec_pct": 0.0,
+   "tb": "2-1",
+   "team": "226402"
+  },
+  {
+   "class": "4A",
+   "conf": "2-1-1",
+   "conf_pct": 0.625,
+   "gender": "boys",
+   "name": "Cortez",
+   "overall": "2-1-1",
+   "overall_pct": 0.625,
+   "program": "1582",
+   "region": "4A Black Canyon",
+   "region_rec": "0-0",
+   "region_rec_pct": 0.0,
+   "tb": "2-1-1",
+   "team": "217016"
+  },
+  {
+   "class": "4A",
    "conf": "2-1-1",
    "conf_pct": 0.625,
    "gender": "boys",
@@ -1394,21 +1409,6 @@
    "region_rec_pct": 0.0,
    "tb": "2-1-1",
    "team": "219803"
-  },
-  {
-   "class": "4A",
-   "conf": "1-1-1",
-   "conf_pct": 0.5,
-   "gender": "boys",
-   "name": "Cortez",
-   "overall": "1-1-1",
-   "overall_pct": 0.5,
-   "program": "1582",
-   "region": "4A Black Canyon",
-   "region_rec": "0-0",
-   "region_rec_pct": 0.0,
-   "tb": "1-1-1",
-   "team": "217016"
   },
   {
    "class": "4A",
@@ -1532,17 +1532,17 @@
   },
   {
    "class": "4A",
-   "conf": "0-3",
+   "conf": "0-4",
    "conf_pct": 0.0,
    "gender": "boys",
    "name": "Cactus",
-   "overall": "0-3",
+   "overall": "0-4",
    "overall_pct": 0.0,
    "program": "1563",
    "region": "4A Desert Sky",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "0-3",
+   "tb": "0-4",
    "team": "229884"
   },
   {
@@ -1952,17 +1952,17 @@
   },
   {
    "class": "4A",
-   "conf": "1-0-2",
-   "conf_pct": 0.667,
+   "conf": "2-0-2",
+   "conf_pct": 0.75,
    "gender": "boys",
    "name": "Peoria",
-   "overall": "1-0-2",
-   "overall_pct": 0.667,
+   "overall": "2-0-2",
+   "overall_pct": 0.75,
    "program": "405",
    "region": "4A West Valley",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "1-0-2",
+   "tb": "2-0-2",
    "team": "219365"
   },
   {
@@ -2082,8 +2082,23 @@
    "region": "3A East",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "2-1",
+   "tb": "Tie",
    "team": "212358"
+  },
+  {
+   "class": "3A",
+   "conf": "2-1",
+   "conf_pct": 0.667,
+   "gender": "boys",
+   "name": "San Tan Foothills",
+   "overall": "2-1",
+   "overall_pct": 0.667,
+   "program": "2320",
+   "region": "3A East",
+   "region_rec": "0-0",
+   "region_rec_pct": 0.0,
+   "tb": "Tie",
+   "team": "226794"
   },
   {
    "class": "3A",
@@ -2099,21 +2114,6 @@
    "region_rec_pct": 0.0,
    "tb": "2-2",
    "team": "222064"
-  },
-  {
-   "class": "3A",
-   "conf": "1-1",
-   "conf_pct": 0.5,
-   "gender": "boys",
-   "name": "San Tan Foothills",
-   "overall": "1-1",
-   "overall_pct": 0.5,
-   "program": "2320",
-   "region": "3A East",
-   "region_rec": "0-0",
-   "region_rec_pct": 0.0,
-   "tb": "1-1",
-   "team": "226794"
   },
   {
    "class": "3A",
@@ -2297,17 +2297,17 @@
   },
   {
    "class": "3A",
-   "conf": "1-1",
-   "conf_pct": 0.5,
+   "conf": "1-2",
+   "conf_pct": 0.333,
    "gender": "boys",
    "name": "Safford",
-   "overall": "2-2",
-   "overall_pct": 0.5,
+   "overall": "2-3",
+   "overall_pct": 0.4,
    "program": "1286",
    "region": "3A South",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "1-1",
+   "tb": "1-2",
    "team": "227702"
   },
   {
@@ -5057,12 +5057,12 @@
   },
   {
    "class": "4A",
-   "conf": "1-1",
-   "conf_pct": 0.5,
+   "conf": "2-1",
+   "conf_pct": 0.667,
    "gender": "girls",
    "name": "Washington",
-   "overall": "2-1",
-   "overall_pct": 0.667,
+   "overall": "3-1",
+   "overall_pct": 0.75,
    "program": "1752",
    "region": "4A Skyline",
    "region_rec": "0-0",
@@ -5222,17 +5222,17 @@
   },
   {
    "class": "4A",
-   "conf": "0-0",
+   "conf": "0-1",
    "conf_pct": 0.0,
    "gender": "girls",
    "name": "Kofa",
-   "overall": "0-1",
+   "overall": "0-2",
    "overall_pct": 0.0,
    "program": "3222",
    "region": "4A West Valley",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "0-0",
+   "tb": "0-1",
    "team": "229468"
   },
   {
@@ -6256,5 +6256,5 @@
    "team": "224898"
   }
  ],
- "updated": "2026-12-18T05:32:49+00:00"
+ "updated": "2026-12-18T15:05:16+00:00"
 }
