@@ -38653,7 +38653,7 @@
    ],
    "location": "Carl Hayden Community High School",
    "page_level": "JV",
-   "result": null,
+   "result": "1-1",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -39162,7 +39162,7 @@
    ],
    "location": "Washington High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-8",
    "tags": [
     "Freedom"
    ],
@@ -50945,14 +50945,14 @@
    "listed_in": [
     "2A"
    ],
-   "location": "Scottsdale Preparatory Academy",
+   "location": "Veritas Preparatory Soccer Field",
    "page_level": "Varsity",
    "result": null,
    "tags": [
     "Region"
    ],
-   "time": "16:00",
-   "time_raw": "4:00 pm"
+   "time": "18:30",
+   "time_raw": "6:30 pm"
   },
   {
    "away": {
@@ -77479,6 +77479,36 @@
    "tags": [],
    "time": "15:00",
    "time_raw": "3:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Rams",
+    "name": "Washington",
+    "program": "1752",
+    "squad": "frso",
+    "team": "235039"
+   },
+   "date": "2027-01-14",
+   "gender": "girls",
+   "home": {
+    "mascot": "Dragons",
+    "name": "West Point",
+    "program": "12222",
+    "squad": "frso",
+    "team": "217342"
+   },
+   "id": "2594868",
+   "level": "Freshman/Sophomore",
+   "listed_in": [
+    "4A",
+    "6A"
+   ],
+   "location": "West Point High School",
+   "page_level": "Freshman/Sophomore",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
   },
   {
    "away": {
@@ -106760,6 +106790,37 @@
    "page_level": "Freshman/Sophomore",
    "result": null,
    "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Wildcats",
+    "name": "Morenci",
+    "program": "9553",
+    "squad": "varsity",
+    "team": "226488"
+   },
+   "date": "2027-01-25",
+   "gender": "boys",
+   "home": {
+    "mascot": "Tigers",
+    "name": "Globe",
+    "program": "1596",
+    "squad": "varsity",
+    "team": "221282"
+   },
+   "id": "2594826",
+   "level": "Varsity",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Harbison Field",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
    "time": "16:00",
    "time_raw": "4:00 pm"
   },
@@ -146496,5 +146557,5 @@
    ]
   }
  ],
- "updated": "2026-12-18T15:05:16+00:00"
+ "updated": "2026-12-18T20:35:35+00:00"
 }
