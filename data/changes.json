@@ -3,53 +3,95 @@
   {
    "fields": {
     "date": [
-     "2026-12-04",
-     "2027-01-29"
+     "2027-01-18",
+     "2027-01-19"
     ]
    },
    "game": {
-    "away": "Highland Prep",
-    "date": "2027-01-29",
+    "away": "Maricopa",
+    "date": "2027-01-19",
     "gender": "boys",
-    "home": "San Tan Foothills",
+    "home": "Betty H. Fairfax",
     "level": "Varsity",
-    "location": "San Tan Foothills High School",
+    "location": "Betty H. Fairfax High School",
+    "tags": [
+     "Freedom"
+    ],
+    "time": "18:00"
+   },
+   "id": "2488676",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "away": [
+     "Maricopa",
+     "Betty H. Fairfax"
+    ],
+    "date": [
+     "2027-01-18",
+     "2027-01-19"
+    ],
+    "home": [
+     "Betty H. Fairfax",
+     "Maricopa"
+    ],
+    "location": [
+     "Betty H. Fairfax High School",
+     "Maricopa High School"
+    ],
+    "time": [
+     "16:00",
+     "18:00"
+    ]
+   },
+   "game": {
+    "away": "Betty H. Fairfax",
+    "date": "2027-01-19",
+    "gender": "boys",
+    "home": "Maricopa",
+    "level": "JV",
+    "location": "Maricopa High School",
+    "tags": [],
+    "time": "18:00"
+   },
+   "id": "2488677",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "away": [
+     "Betty H. Fairfax",
+     "Maricopa"
+    ],
+    "home": [
+     "Maricopa",
+     "Betty H. Fairfax"
+    ],
+    "location": [
+     "Maricopa High School",
+     "Betty H. Fairfax High School"
+    ],
+    "time": [
+     "18:00",
+     "16:00"
+    ]
+   },
+   "game": {
+    "away": "Maricopa",
+    "date": "2027-01-19",
+    "gender": "girls",
+    "home": "Betty H. Fairfax",
+    "level": "Varsity",
+    "location": "Betty H. Fairfax High School",
     "tags": [
      "Freedom"
     ],
     "time": "16:00"
    },
-   "id": "2540618",
+   "id": "2488678",
    "kind": "changed"
-  },
-  {
-   "game": {
-    "away": "Trivium Prep",
-    "date": "2027-01-07",
-    "gender": "boys",
-    "home": "Scottsdale Prep",
-    "level": "JV",
-    "location": "Scottsdale Preparatory Academy",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2594313",
-   "kind": "added"
-  },
-  {
-   "game": {
-    "away": "Chandler Prep",
-    "date": "2027-01-13",
-    "gender": "boys",
-    "home": "Scottsdale Prep",
-    "level": "JV",
-    "location": "Scottsdale Preparatory Academy",
-    "tags": [],
-    "time": "16:00"
-   },
-   "id": "2594273",
-   "kind": "added"
   }
  ],
- "run_at": "2026-12-17T20:36:55+00:00"
+ "run_at": "2026-12-18T05:32:49+00:00"
 }
