@@ -38165,7 +38165,7 @@
    ],
    "location": "Benjamin Franklin High School",
    "page_level": "JV",
-   "result": null,
+   "result": "0-1",
    "tags": [],
    "time": "15:30",
    "time_raw": "3:30 pm"
@@ -38194,7 +38194,7 @@
    ],
    "location": "Anthem Preparatory Academy",
    "page_level": "Varsity",
-   "result": null,
+   "result": "6-2",
    "tags": [
     "Region"
    ],
@@ -40511,7 +40511,7 @@
    ],
    "location": "Cibola High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "1-4",
    "tags": [
     "Freedom"
    ],
@@ -40543,7 +40543,7 @@
    ],
    "location": "Cibola High School",
    "page_level": "JV",
-   "result": null,
+   "result": "0-4",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -40572,7 +40572,7 @@
    ],
    "location": "Desert Vista High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "1-5",
    "tags": [
     "Freedom"
    ],
@@ -40603,7 +40603,7 @@
    ],
    "location": "Desert Vista High School",
    "page_level": "JV",
-   "result": null,
+   "result": "1-1",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -40633,7 +40633,7 @@
    ],
    "location": "Gila Ridge High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-8",
    "tags": [
     "Freedom"
    ],
@@ -40665,7 +40665,7 @@
    ],
    "location": "Gila Ridge High School",
    "page_level": "JV",
-   "result": null,
+   "result": "0-7",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -40754,7 +40754,7 @@
    ],
    "location": "Verrado High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-17",
    "tags": [
     "Freedom"
    ],
@@ -40785,7 +40785,7 @@
    ],
    "location": "Verrado High School",
    "page_level": "JV",
-   "result": null,
+   "result": "0-6",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -40814,7 +40814,7 @@
    ],
    "location": "Estrella Foothills High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "5-3",
    "tags": [
     "Freedom"
    ],
@@ -40874,7 +40874,7 @@
    ],
    "location": "Mingus Union High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "4-0",
    "tags": [
     "Freedom"
    ],
@@ -40905,7 +40905,7 @@
    ],
    "location": "Mingus Union High School",
    "page_level": "JV",
-   "result": null,
+   "result": "1-0",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -40934,7 +40934,7 @@
    ],
    "location": "American Leadership Academy - Gilbert",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-8",
    "tags": [
     "Freedom"
    ],
@@ -41025,7 +41025,7 @@
    ],
    "location": "Catalina Foothills High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-2",
    "tags": [
     "Region"
    ],
@@ -41056,7 +41056,7 @@
    ],
    "location": "Catalina Foothills High School",
    "page_level": "JV",
-   "result": null,
+   "result": "2-2",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -41117,7 +41117,7 @@
    ],
    "location": "Benjamin Franklin High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-1",
    "tags": [
     "Freedom"
    ],
@@ -41148,7 +41148,7 @@
    ],
    "location": "Benjamin Franklin High School",
    "page_level": "JV",
-   "result": null,
+   "result": "1-5",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -41177,7 +41177,7 @@
    ],
    "location": "Gilbert Christian High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "0-3",
    "tags": [
     "Freedom"
    ],
@@ -41237,7 +41237,7 @@
    ],
    "location": "Kino Sports North Soccer Stadium Complex",
    "page_level": "Varsity",
-   "result": null,
+   "result": "4-10",
    "tags": [
     "Freedom"
    ],
@@ -41268,7 +41268,7 @@
    ],
    "location": "Kingman High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "2-5",
    "tags": [
     "Freedom"
    ],
@@ -41299,7 +41299,7 @@
    ],
    "location": "Maryvale Prep Academy",
    "page_level": "Varsity",
-   "result": null,
+   "result": "6-0",
    "tags": [
     "Freedom"
    ],
@@ -41330,7 +41330,7 @@
    ],
    "location": "North Phoenix Preparatory",
    "page_level": "Varsity",
-   "result": null,
+   "result": "4-1",
    "tags": [
     "Freedom"
    ],
@@ -146402,6 +146402,7 @@
     "Freedom",
     "Freedom",
     "Freedom",
+    "Freedom",
     "Freedom"
    ]
   },
@@ -146414,6 +146415,12 @@
    "name": "TUSD Ismael Arce Memorial Cup",
    "tags": [
     "Invitational",
+    "Freedom",
+    "Freedom",
+    "Freedom",
+    "Freedom",
+    "Freedom",
+    "Freedom",
     "Freedom",
     "Freedom",
     "Freedom",
@@ -146557,5 +146564,5 @@
    ]
   }
  ],
- "updated": "2026-12-18T20:35:35+00:00"
+ "updated": "2026-12-19T05:24:07+00:00"
 }
