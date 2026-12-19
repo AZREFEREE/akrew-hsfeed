@@ -36991,6 +36991,36 @@
   },
   {
    "away": {
+    "mascot": "Lions",
+    "name": "Alhambra",
+    "program": "1490",
+    "squad": "jv",
+    "team": "223046"
+   },
+   "date": "2026-12-16",
+   "gender": "girls",
+   "home": {
+    "mascot": "Wolverines",
+    "name": "Tolleson Union",
+    "program": "3348",
+    "squad": "jv",
+    "team": "213196"
+   },
+   "id": "2459540",
+   "level": "JV",
+   "listed_in": [
+    "5A",
+    "6A"
+   ],
+   "location": "Tolleson High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Scorpions",
     "name": "Desert Edge",
     "program": "2225",
@@ -39966,6 +39996,36 @@
   },
   {
    "away": {
+    "mascot": "Eagles",
+    "name": "Thatcher",
+    "program": "4323",
+    "squad": "jv",
+    "team": "218782"
+   },
+   "date": "2026-12-17",
+   "gender": "girls",
+   "home": {
+    "mascot": "Bulldogs",
+    "name": "Douglas",
+    "program": "989",
+    "squad": "jv",
+    "team": "214418"
+   },
+   "id": "2514818",
+   "level": "JV",
+   "listed_in": [
+    "3A",
+    "4A"
+   ],
+   "location": "Douglas High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "16:00",
+   "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Bulldogs",
     "name": "Safford",
     "program": "1286",
@@ -41054,7 +41114,7 @@
    ],
    "location": "Mountain View (Marana) High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "4-0",
    "tags": [
     "Region"
    ],
@@ -146654,5 +146714,5 @@
    ]
   }
  ],
- "updated": "2026-12-19T19:52:23+00:00"
+ "updated": "2026-12-19T23:08:42+00:00"
 }

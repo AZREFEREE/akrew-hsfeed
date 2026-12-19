@@ -1130,6 +1130,21 @@
    "conf": "2-0",
    "conf_pct": 1.0,
    "gender": "boys",
+   "name": "Catalina Foothills",
+   "overall": "3-0",
+   "overall_pct": 1.0,
+   "program": "1008",
+   "region": "5A Sonoran",
+   "region_rec": "1-0",
+   "region_rec_pct": 1.0,
+   "tb": "Tie",
+   "team": "220824"
+  },
+  {
+   "class": "5A",
+   "conf": "2-0",
+   "conf_pct": 1.0,
+   "gender": "boys",
    "name": "Salpointe Catholic",
    "overall": "3-0",
    "overall_pct": 1.0,
@@ -1137,7 +1152,7 @@
    "region": "5A Sonoran",
    "region_rec": "1-0",
    "region_rec_pct": 1.0,
-   "tb": "2-0",
+   "tb": "Tie",
    "team": "212069"
   },
   {
@@ -1157,33 +1172,18 @@
   },
   {
    "class": "5A",
-   "conf": "1-0-1",
-   "conf_pct": 0.75,
+   "conf": "1-1-1",
+   "conf_pct": 0.5,
    "gender": "boys",
    "name": "Mountain View (Marana)",
-   "overall": "2-0-2",
-   "overall_pct": 0.75,
+   "overall": "2-1-2",
+   "overall_pct": 0.6,
    "program": "394",
    "region": "5A Sonoran",
-   "region_rec": "1-0",
-   "region_rec_pct": 1.0,
-   "tb": "1-0-1",
+   "region_rec": "1-1",
+   "region_rec_pct": 0.5,
+   "tb": "",
    "team": "215694"
-  },
-  {
-   "class": "5A",
-   "conf": "1-0",
-   "conf_pct": 1.0,
-   "gender": "boys",
-   "name": "Catalina Foothills",
-   "overall": "2-0",
-   "overall_pct": 1.0,
-   "program": "1008",
-   "region": "5A Sonoran",
-   "region_rec": "0-0",
-   "region_rec_pct": 0.0,
-   "tb": "1-0",
-   "team": "220824"
   },
   {
    "class": "5A",
@@ -6256,5 +6256,5 @@
    "team": "224898"
   }
  ],
- "updated": "2026-12-19T19:52:23+00:00"
+ "updated": "2026-12-19T23:08:42+00:00"
 }
