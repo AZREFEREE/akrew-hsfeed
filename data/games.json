@@ -37860,7 +37860,7 @@
    ],
    "location": "Mesquite High School",
    "page_level": "Varsity",
-   "result": null,
+   "result": "2-0",
    "tags": [
     "Freedom"
    ],
@@ -40486,6 +40486,35 @@
    ],
    "time": "16:00",
    "time_raw": "4:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Mavericks",
+    "name": "ALA - Mesa North",
+    "program": "14349",
+    "squad": "jv",
+    "team": "225780"
+   },
+   "date": "2026-12-17",
+   "gender": "boys",
+   "home": {
+    "mascot": "Roadrunners",
+    "name": "San Tan Charter",
+    "program": "12592",
+    "squad": "jv",
+    "team": "234783"
+   },
+   "id": "2563806",
+   "level": "JV",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "San Tan Charter High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "14:00",
+   "time_raw": "2:00 pm"
   },
   {
    "away": {
@@ -146492,6 +146521,7 @@
     "Freedom",
     "Freedom",
     "Freedom",
+    "Freedom",
     "Freedom"
    ]
   },
@@ -146624,5 +146654,5 @@
    ]
   }
  ],
- "updated": "2026-12-19T14:16:43+00:00"
+ "updated": "2026-12-19T19:52:23+00:00"
 }

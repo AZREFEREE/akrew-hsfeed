@@ -1517,17 +1517,17 @@
   },
   {
    "class": "4A",
-   "conf": "0-2",
+   "conf": "0-3",
    "conf_pct": 0.0,
    "gender": "boys",
    "name": "Mesquite",
-   "overall": "0-2",
+   "overall": "0-3",
    "overall_pct": 0.0,
    "program": "384",
    "region": "4A Desert Sky",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "0-2",
+   "tb": "0-3",
    "team": "216636"
   },
   {
@@ -1565,6 +1565,21 @@
    "conf": "2-1",
    "conf_pct": 0.667,
    "gender": "boys",
+   "name": "Combs",
+   "overall": "2-1",
+   "overall_pct": 0.667,
+   "program": "3193",
+   "region": "4A East Sky",
+   "region_rec": "0-0",
+   "region_rec_pct": 0.0,
+   "tb": "Tie",
+   "team": "228246"
+  },
+  {
+   "class": "4A",
+   "conf": "2-1",
+   "conf_pct": 0.667,
+   "gender": "boys",
    "name": "Poston Butte",
    "overall": "2-1",
    "overall_pct": 0.667,
@@ -1572,7 +1587,7 @@
    "region": "4A East Sky",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "2-1",
+   "tb": "Tie",
    "team": "220273"
   },
   {
@@ -1604,21 +1619,6 @@
    "region_rec_pct": 0.0,
    "tb": "Tie",
    "team": "229014"
-  },
-  {
-   "class": "4A",
-   "conf": "1-1",
-   "conf_pct": 0.5,
-   "gender": "boys",
-   "name": "Combs",
-   "overall": "1-1",
-   "overall_pct": 0.5,
-   "program": "3193",
-   "region": "4A East Sky",
-   "region_rec": "0-0",
-   "region_rec_pct": 0.0,
-   "tb": "1-1",
-   "team": "228246"
   },
   {
    "class": "4A",
@@ -6256,5 +6256,5 @@
    "team": "224898"
   }
  ],
- "updated": "2026-12-19T14:16:43+00:00"
+ "updated": "2026-12-19T19:52:23+00:00"
 }
