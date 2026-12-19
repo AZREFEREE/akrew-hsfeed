@@ -28428,6 +28428,66 @@
   },
   {
    "away": {
+    "mascot": "Chargers",
+    "name": "Benjamin Franklin",
+    "program": "4354",
+    "squad": "varsity",
+    "team": "213692"
+   },
+   "date": "2026-12-11",
+   "gender": "boys",
+   "home": {
+    "mascot": "Lions",
+    "name": "St. John Paul II",
+    "program": "12295",
+    "squad": "varsity",
+    "team": "212230"
+   },
+   "id": "2589799",
+   "level": "Varsity",
+   "listed_in": [
+    "3A"
+   ],
+   "location": "St. John Paul II Catholic High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "15:30",
+   "time_raw": "3:30 pm"
+  },
+  {
+   "away": {
+    "mascot": "Chargers",
+    "name": "Benjamin Franklin",
+    "program": "4354",
+    "squad": "jv",
+    "team": "213694"
+   },
+   "date": "2026-12-11",
+   "gender": "boys",
+   "home": {
+    "mascot": "Lions",
+    "name": "St. John Paul II",
+    "program": "12295",
+    "squad": "jv",
+    "team": "212232"
+   },
+   "id": "2589800",
+   "level": "JV",
+   "listed_in": [
+    "3A"
+   ],
+   "location": "St. John Paul II Catholic High School",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "13:30",
+   "time_raw": "1:30 pm"
+  },
+  {
+   "away": {
     "mascot": "Nighthawks",
     "name": "Ironwood Ridge",
     "program": "396",
@@ -41362,7 +41422,7 @@
    ],
    "location": "Higley High School",
    "page_level": "Freshman/Sophomore",
-   "result": null,
+   "result": "0-1",
    "tags": [],
    "time": "16:00",
    "time_raw": "4:00 pm"
@@ -146564,5 +146624,5 @@
    ]
   }
  ],
- "updated": "2026-12-19T05:24:07+00:00"
+ "updated": "2026-12-19T14:16:43+00:00"
 }
