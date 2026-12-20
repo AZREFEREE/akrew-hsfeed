@@ -2690,27 +2690,6 @@
   },
   {
    "away": {
-    "name": "Yuma Catholic",
-    "program": "1407"
-   },
-   "away_score": null,
-   "date": "2026-12-01",
-   "gender": "girls",
-   "home": {
-    "name": "Calexico (CA) (Calexico CA)",
-    "program": "4851"
-   },
-   "home_score": null,
-   "id": "2528558",
-   "level": "Varsity",
-   "location": "Calexico (CA) (Calexico CA)",
-   "tags": [
-    "Freedom"
-   ],
-   "time": "18:00"
-  },
-  {
-   "away": {
     "name": "Cicero Prep",
     "program": "11422"
    },
@@ -4307,90 +4286,6 @@
   },
   {
    "away": {
-    "name": "Santa Cruz Valley",
-    "program": "3784"
-   },
-   "away_score": null,
-   "date": "2026-12-02",
-   "gender": "boys",
-   "home": {
-    "name": "Chandler Prep",
-    "program": "3650"
-   },
-   "home_score": null,
-   "id": "2523270",
-   "level": "Varsity",
-   "location": "Seton Catholic High School",
-   "tags": [
-    "Freedom"
-   ],
-   "time": "18:00"
-  },
-  {
-   "away": {
-    "name": "Santa Cruz Valley",
-    "program": "3785"
-   },
-   "away_score": null,
-   "date": "2026-12-02",
-   "gender": "girls",
-   "home": {
-    "name": "Chandler Prep",
-    "program": "3651"
-   },
-   "home_score": null,
-   "id": "2523271",
-   "level": "Varsity",
-   "location": "Seton Catholic High School",
-   "tags": [
-    "Freedom"
-   ],
-   "time": "16:00"
-  },
-  {
-   "away": {
-    "name": "Tempe Prep",
-    "program": "1465"
-   },
-   "away_score": null,
-   "date": "2026-12-02",
-   "gender": "boys",
-   "home": {
-    "name": "Rancho Solano Prep",
-    "program": "13393"
-   },
-   "home_score": null,
-   "id": "2528554",
-   "level": "Varsity",
-   "location": "Rancho Solano Preparatory School",
-   "tags": [
-    "Freedom"
-   ],
-   "time": "19:00"
-  },
-  {
-   "away": {
-    "name": "Tempe Prep",
-    "program": "1466"
-   },
-   "away_score": null,
-   "date": "2026-12-02",
-   "gender": "girls",
-   "home": {
-    "name": "Rancho Solano Prep",
-    "program": "10287"
-   },
-   "home_score": null,
-   "id": "2528555",
-   "level": "Varsity",
-   "location": "Rancho Solano Preparatory School",
-   "tags": [
-    "Freedom"
-   ],
-   "time": "17:00"
-  },
-  {
-   "away": {
     "name": "Calexico (CA) (Calexico CA)",
     "program": "5543"
    },
@@ -4919,14 +4814,14 @@
     "name": "Willow Canyon",
     "program": "1528"
    },
-   "away_score": 3,
+   "away_score": null,
    "date": "2026-12-02",
    "gender": "girls",
    "home": {
     "name": "Estrella Foothills",
     "program": "3082"
    },
-   "home_score": 1,
+   "home_score": null,
    "id": "2573630",
    "level": "Varsity",
    "location": "Raymond S. Kellis High School",
@@ -5623,48 +5518,6 @@
    "id": "2449007",
    "level": "Varsity",
    "location": "Mohave Accelerated Learning Center",
-   "tags": [
-    "Region"
-   ],
-   "time": "16:00"
-  },
-  {
-   "away": {
-    "name": "Mountainside",
-    "program": "13098"
-   },
-   "away_score": null,
-   "date": "2026-12-03",
-   "gender": "boys",
-   "home": {
-    "name": "Parker",
-    "program": "416"
-   },
-   "home_score": null,
-   "id": "2449022",
-   "level": "Varsity",
-   "location": "Parker High School",
-   "tags": [
-    "Region"
-   ],
-   "time": "18:00"
-  },
-  {
-   "away": {
-    "name": "Mountainside",
-    "program": "13099"
-   },
-   "away_score": null,
-   "date": "2026-12-03",
-   "gender": "girls",
-   "home": {
-    "name": "Parker",
-    "program": "7767"
-   },
-   "home_score": null,
-   "id": "2449023",
-   "level": "Varsity",
-   "location": "Parker High School",
    "tags": [
     "Region"
    ],
@@ -8024,48 +7877,6 @@
   },
   {
    "away": {
-    "name": "Highland Prep",
-    "program": "12801"
-   },
-   "away_score": null,
-   "date": "2026-12-04",
-   "gender": "boys",
-   "home": {
-    "name": "San Tan Foothills",
-    "program": "2320"
-   },
-   "home_score": null,
-   "id": "2540618",
-   "level": "Varsity",
-   "location": "San Tan Foothills High School",
-   "tags": [
-    "Freedom"
-   ],
-   "time": "16:00"
-  },
-  {
-   "away": {
-    "name": "Highland Prep",
-    "program": "12802"
-   },
-   "away_score": null,
-   "date": "2026-12-04",
-   "gender": "girls",
-   "home": {
-    "name": "San Tan Foothills",
-    "program": "2321"
-   },
-   "home_score": null,
-   "id": "2540619",
-   "level": "Varsity",
-   "location": "San Tan Foothills High School",
-   "tags": [
-    "Freedom"
-   ],
-   "time": "18:00"
-  },
-  {
-   "away": {
     "name": "Desert Edge",
     "program": "2225"
    },
@@ -9854,14 +9665,14 @@
     "name": "Anthem Prep",
     "program": "7377"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-04",
    "gender": "boys",
    "home": {
     "name": "Phoenix Christian",
     "program": "1627"
    },
-   "home_score": null,
+   "home_score": 4,
    "id": "2587636",
    "level": "Varsity",
    "location": "Santos Soccer Complex",
@@ -10799,14 +10610,14 @@
     "name": "San Tan Charter",
     "program": "12592"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-05",
    "gender": "boys",
    "home": {
     "name": "Phoenix Christian",
     "program": "1627"
    },
-   "home_score": null,
+   "home_score": 4,
    "id": "2575215",
    "level": "Varsity",
    "location": "Santos Soccer Complex",
@@ -16301,14 +16112,14 @@
     "name": "Canyon View",
     "program": "11404"
    },
-   "away_score": null,
+   "away_score": 7,
    "date": "2026-12-10",
    "gender": "girls",
    "home": {
     "name": "Valley Vista",
     "program": "1509"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2459728",
    "level": "Varsity",
    "location": "Valley Vista High School",
@@ -17351,14 +17162,14 @@
     "name": "Chaparral",
     "program": "1049"
    },
-   "away_score": null,
+   "away_score": 10,
    "date": "2026-12-11",
    "gender": "girls",
    "home": {
     "name": "Sierra Linda",
     "program": "3422"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2468942",
    "level": "Varsity",
    "location": "Sierra Linda High School",
@@ -17414,14 +17225,14 @@
     "name": "Deer Valley",
     "program": "3676"
    },
-   "away_score": null,
+   "away_score": 4,
    "date": "2026-12-11",
    "gender": "girls",
    "home": {
     "name": "Greenway",
     "program": "2266"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2476712",
    "level": "Varsity",
    "location": "Greenway High School",
@@ -17519,14 +17330,14 @@
     "name": "Cortez",
     "program": "1582"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-11",
    "gender": "boys",
    "home": {
     "name": "Washington",
     "program": "1751"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2477200",
    "level": "Varsity",
    "location": "Washington High School",
@@ -17582,14 +17393,14 @@
     "name": "Mesquite",
     "program": "429"
    },
-   "away_score": null,
+   "away_score": 3,
    "date": "2026-12-11",
    "gender": "girls",
    "home": {
     "name": "Tempe",
     "program": "2499"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2480941",
    "level": "Varsity",
    "location": "Tempe High School",
@@ -17624,14 +17435,14 @@
     "name": "Saguaro",
     "program": "1713"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-11",
    "gender": "girls",
    "home": {
     "name": "Eastmark",
     "program": "12249"
    },
-   "home_score": null,
+   "home_score": 6,
    "id": "2480947",
    "level": "Varsity",
    "location": "Eastmark High School",
@@ -17708,14 +17519,14 @@
     "name": "Peoria",
     "program": "450"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-11",
    "gender": "girls",
    "home": {
     "name": "Glendale",
     "program": "2246"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2484477",
    "level": "Varsity",
    "location": "Glendale High School",
@@ -17834,14 +17645,14 @@
     "name": "Coronado",
     "program": "3317"
    },
-   "away_score": null,
+   "away_score": 3,
    "date": "2026-12-11",
    "gender": "boys",
    "home": {
     "name": "Combs",
     "program": "3193"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2493568",
    "level": "Varsity",
    "location": "Combs High School",
@@ -17939,14 +17750,14 @@
     "name": "Ironwood Ridge",
     "program": "396"
    },
-   "away_score": 5,
+   "away_score": 6,
    "date": "2026-12-11",
    "gender": "boys",
    "home": {
     "name": "Vista Grande",
     "program": "1248"
    },
-   "home_score": 0,
+   "home_score": 2,
    "id": "2494642",
    "level": "Varsity",
    "location": "Vista Grande High School",
@@ -18713,27 +18524,6 @@
   },
   {
    "away": {
-    "name": "Benjamin Franklin",
-    "program": "4354"
-   },
-   "away_score": null,
-   "date": "2026-12-11",
-   "gender": "boys",
-   "home": {
-    "name": "St. John Paul II",
-    "program": "12295"
-   },
-   "home_score": null,
-   "id": "2589799",
-   "level": "Varsity",
-   "location": "St. John Paul II Catholic High School",
-   "tags": [
-    "Freedom"
-   ],
-   "time": "15:30"
-  },
-  {
-   "away": {
     "name": "Perry",
     "program": "2164"
    },
@@ -18821,14 +18611,14 @@
     "name": "Southwest (CA) (El Centro CA)",
     "program": "4924"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-12",
    "gender": "girls",
    "home": {
     "name": "Somerton",
     "program": "13780"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2574659",
    "level": "Varsity",
    "location": "Cibola High School",
@@ -19031,14 +18821,14 @@
     "name": "Phoenix Christian",
     "program": "1627"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Horizon Honors",
     "program": "1113"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2440292",
    "level": "Varsity",
    "location": "Pecos Park",
@@ -19052,14 +18842,14 @@
     "name": "Horizon Honors",
     "program": "1114"
    },
-   "away_score": null,
+   "away_score": 7,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "Phoenix Christian",
     "program": "4380"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2440293",
    "level": "Varsity",
    "location": "Phoenix Christian Jr./Sr. High School",
@@ -19073,14 +18863,14 @@
     "name": "Arizona Lutheran",
     "program": "1146"
    },
-   "away_score": null,
+   "away_score": 4,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Veritas Prep",
     "program": "2749"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2440298",
    "level": "Varsity",
    "location": "Veritas Preparatory Academy",
@@ -19094,14 +18884,14 @@
     "name": "Cicero Prep",
     "program": "11422"
    },
-   "away_score": null,
+   "away_score": 4,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "ALA - Mesa North",
     "program": "14350"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2447375",
    "level": "Varsity",
    "location": "American Leadership Academy - Mesa North",
@@ -19115,14 +18905,14 @@
     "name": "San Tan Charter",
     "program": "12592"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Scottsdale Prep",
     "program": "3726"
    },
-   "home_score": null,
+   "home_score": 7,
    "id": "2447528",
    "level": "Varsity",
    "location": "Scottsdale Preparatory Academy",
@@ -19136,14 +18926,14 @@
     "name": "Tolleson Union",
     "program": "3348"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "Liberty",
     "program": "3746"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2459548",
    "level": "Varsity",
    "location": "Liberty High School",
@@ -19157,14 +18947,14 @@
     "name": "Valley Vista",
     "program": "1509"
    },
-   "away_score": null,
+   "away_score": 4,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "Desert Edge",
     "program": "2226"
    },
-   "home_score": null,
+   "home_score": 4,
    "id": "2459674",
    "level": "Varsity",
    "location": "Desert Edge High School",
@@ -19178,14 +18968,14 @@
     "name": "Paradise Valley",
     "program": "1229"
    },
-   "away_score": null,
+   "away_score": 3,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Westwood",
     "program": "2123"
    },
-   "home_score": null,
+   "home_score": 5,
    "id": "2463726",
    "level": "Varsity",
    "location": "Westwood High School",
@@ -19199,14 +18989,14 @@
     "name": "Campo Verde",
     "program": "2456"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Highland",
     "program": "1307"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2463786",
    "level": "Varsity",
    "location": "Highland High School",
@@ -19220,14 +19010,14 @@
     "name": "Campo Verde",
     "program": "2457"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "Highland",
     "program": "1308"
    },
-   "home_score": null,
+   "home_score": 8,
    "id": "2463788",
    "level": "Varsity",
    "location": "Highland High School",
@@ -19241,14 +19031,14 @@
     "name": "Queen Creek",
     "program": "4046"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Brophy Prep",
     "program": "3839"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2463802",
    "level": "Varsity",
    "location": "Graham Family Sports Campus",
@@ -19262,14 +19052,14 @@
     "name": "AZ College Prep",
     "program": "8036"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "Horizon",
     "program": "436"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2463822",
    "level": "Varsity",
    "location": "Horizon High School",
@@ -19283,14 +19073,14 @@
     "name": "Basha",
     "program": "2797"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "Notre Dame Prep",
     "program": "2980"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2463830",
    "level": "Varsity",
    "location": "Notre Dame Preparatory",
@@ -19304,14 +19094,14 @@
     "name": "Independence",
     "program": "2899"
    },
-   "away_score": null,
+   "away_score": 4,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Apollo",
     "program": "1350"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2463854",
    "level": "Varsity",
    "location": "Apollo High School",
@@ -19325,14 +19115,14 @@
     "name": "Chandler",
     "program": "377"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Trevor G. Browne",
     "program": "379"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2463920",
    "level": "Varsity",
    "location": "Trevor G. Browne High School",
@@ -19346,14 +19136,14 @@
     "name": "Pinnacle",
     "program": "3560"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Mesa",
     "program": "2079"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2463952",
    "level": "Varsity",
    "location": "Mesa High School",
@@ -19367,14 +19157,14 @@
     "name": "Mesa",
     "program": "2080"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "Pinnacle",
     "program": "3561"
    },
-   "home_score": null,
+   "home_score": 7,
    "id": "2463955",
    "level": "Varsity",
    "location": "Pinnacle High School",
@@ -19388,14 +19178,14 @@
     "name": "Perry",
     "program": "2165"
    },
-   "away_score": null,
+   "away_score": 7,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "Sunnyside",
     "program": "432"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2464025",
    "level": "Varsity",
    "location": "Sunnyside High School",
@@ -19409,14 +19199,14 @@
     "name": "Desert Vista",
     "program": "2035"
    },
-   "away_score": null,
+   "away_score": 4,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Maryvale",
     "program": "382"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2464248",
    "level": "Varsity",
    "location": "Maryvale High School",
@@ -19430,14 +19220,14 @@
     "name": "Williams Field",
     "program": "3138"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "Hamilton",
     "program": "2058"
    },
-   "home_score": null,
+   "home_score": 4,
    "id": "2464344",
    "level": "Varsity",
    "location": "Hamilton High School",
@@ -19451,14 +19241,14 @@
     "name": "Dobson",
     "program": "2393"
    },
-   "away_score": null,
+   "away_score": 3,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "La Joya Community",
     "program": "3404"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2464382",
    "level": "Varsity",
    "location": "La Joya Community High School",
@@ -19472,14 +19262,14 @@
     "name": "San Luis",
     "program": "381"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Casteel",
     "program": "7732"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2464460",
    "level": "Varsity",
    "location": "Casteel High School",
@@ -19493,14 +19283,14 @@
     "name": "Gila Ridge",
     "program": "3539"
    },
-   "away_score": null,
+   "away_score": 3,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Carl Hayden",
     "program": "388"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2464480",
    "level": "Varsity",
    "location": "Carl Hayden Community High School",
@@ -19514,14 +19304,14 @@
     "name": "Greenway",
     "program": "2265"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Marcos de Niza",
     "program": "1732"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2476668",
    "level": "Varsity",
    "location": "Marcos de Niza High School",
@@ -19535,14 +19325,14 @@
     "name": "Flagstaff",
     "program": "407"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Thunderbird",
     "program": "3513"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2477136",
    "level": "Varsity",
    "location": "Thunderbird High School",
@@ -19556,14 +19346,14 @@
     "name": "Thunderbird",
     "program": "3514"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "Flagstaff",
     "program": "452"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2477138",
    "level": "Varsity",
    "location": "Flagstaff High School",
@@ -19577,14 +19367,14 @@
     "name": "Cactus",
     "program": "1564"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "Cortez",
     "program": "1583"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2480608",
    "level": "Varsity",
    "location": "Cortez High School",
@@ -19598,14 +19388,14 @@
     "name": "ALA - Gilbert North",
     "program": "11435"
    },
-   "away_score": null,
+   "away_score": 6,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Mesquite",
     "program": "384"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2480661",
    "level": "Varsity",
    "location": "Mesquite High School",
@@ -19619,14 +19409,14 @@
     "name": "ALA - QC",
     "program": "6879"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Saguaro",
     "program": "1712"
    },
-   "home_score": null,
+   "home_score": 4,
    "id": "2480673",
    "level": "Varsity",
    "location": "Saguaro High School",
@@ -19640,14 +19430,14 @@
     "name": "Saguaro",
     "program": "1713"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "ALA - QC",
     "program": "7066"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2480677",
    "level": "Varsity",
    "location": "American Leadership Academy - QC",
@@ -19661,14 +19451,14 @@
     "name": "Prescott",
     "program": "1645"
    },
-   "away_score": null,
+   "away_score": 5,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Cactus Shadows",
     "program": "3270"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2480963",
    "level": "Varsity",
    "location": "Cactus Shadows High School",
@@ -19682,14 +19472,14 @@
     "name": "Cactus Shadows",
     "program": "3271"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "Prescott",
     "program": "1646"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2480965",
    "level": "Varsity",
    "location": "Prescott High School",
@@ -19703,14 +19493,14 @@
     "name": "Poston Butte",
     "program": "1209"
    },
-   "away_score": null,
+   "away_score": 3,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Somerton",
     "program": "13779"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2484718",
    "level": "Varsity",
    "location": "Somerton High School",
@@ -19724,14 +19514,14 @@
     "name": "Somerton",
     "program": "13780"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "Poston Butte",
     "program": "1210"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2484720",
    "level": "Varsity",
    "location": "Poston Butte High School",
@@ -19745,14 +19535,14 @@
     "name": "Moon Valley",
     "program": "2767"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Mingus Union",
     "program": "411"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2493712",
    "level": "Varsity",
    "location": "Mingus Union High School",
@@ -19766,14 +19556,14 @@
     "name": "Mingus Union",
     "program": "456"
    },
-   "away_score": null,
+   "away_score": 10,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "Moon Valley",
     "program": "2768"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2493714",
    "level": "Varsity",
    "location": "Moon Valley High School",
@@ -19787,14 +19577,14 @@
     "name": "Estrella Foothills",
     "program": "3081"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Coconino",
     "program": "408"
    },
-   "home_score": null,
+   "home_score": 5,
    "id": "2493812",
    "level": "Varsity",
    "location": "Coconino High School",
@@ -19808,14 +19598,14 @@
     "name": "Sahuaro",
     "program": "445"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "Rincon/University",
     "program": "437"
    },
-   "home_score": null,
+   "home_score": 4,
    "id": "2514960",
    "level": "Varsity",
    "location": "Rincon High School",
@@ -19829,14 +19619,14 @@
     "name": "Chandler Prep",
     "program": "3650"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Maryvale Prep",
     "program": "13757"
    },
-   "home_score": null,
+   "home_score": 4,
    "id": "2519486",
    "level": "Varsity",
    "location": "Maryvale Prep Academy",
@@ -19850,14 +19640,14 @@
     "name": "Chandler Prep",
     "program": "3651"
    },
-   "away_score": null,
+   "away_score": 7,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "Maryvale Prep",
     "program": "13758"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2519487",
    "level": "Varsity",
    "location": "Maryvale Prep Academy",
@@ -19871,14 +19661,14 @@
     "name": "Wickenburg",
     "program": "415"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Tonopah Valley",
     "program": "7246"
    },
-   "home_score": null,
+   "home_score": 6,
    "id": "2520798",
    "level": "Varsity",
    "location": "Tonopah Valley High School",
@@ -19892,14 +19682,14 @@
     "name": "Trivium Prep",
     "program": "7678"
    },
-   "away_score": null,
+   "away_score": 6,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "Odyssey Institute",
     "program": "6938"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2523960",
    "level": "Varsity",
    "location": "The Odyssey for Advanced and International Studies",
@@ -19913,14 +19703,14 @@
     "name": "Heritage Acad Maricopa",
     "program": "15162"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "Heritage Acad Laveen",
     "program": "11992"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2531683",
    "level": "Varsity",
    "location": "Heritage Academy Laveen",
@@ -19934,14 +19724,14 @@
     "name": "Yuma Catholic",
     "program": "1406"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Central (El Centro, CA)",
     "program": "5110"
    },
-   "home_score": null,
+   "home_score": 6,
    "id": "2532264",
    "level": "Varsity",
    "location": "Central (CA) (El Centro CA)",
@@ -19955,14 +19745,14 @@
     "name": "Tombstone",
     "program": "11330"
    },
-   "away_score": null,
+   "away_score": 4,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Lincoln Prep",
     "program": "12278"
    },
-   "home_score": null,
+   "home_score": 5,
    "id": "2536165",
    "level": "Varsity",
    "location": "Lincoln Preparatory Academy",
@@ -19976,14 +19766,14 @@
     "name": "Amphitheater",
     "program": "2206"
    },
-   "away_score": null,
+   "away_score": 10,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "Catalina",
     "program": "455"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2558696",
    "level": "Varsity",
    "location": "Catalina Magnet High School",
@@ -19997,14 +19787,14 @@
     "name": "Northwest Christian",
     "program": "2531"
    },
-   "away_score": null,
+   "away_score": 3,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "Sunrise Mountain",
     "program": "1328"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2567329",
    "level": "Varsity",
    "location": "Sunrise Mountain High School",
@@ -20018,14 +19808,14 @@
     "name": "Sunrise Mountain",
     "program": "1327"
    },
-   "away_score": null,
+   "away_score": 7,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Metro Tech",
     "program": "8230"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2585960",
    "level": "Varsity",
    "location": "Metro Tech High School",
@@ -20039,14 +19829,14 @@
     "name": "North",
     "program": "385"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-14",
    "gender": "boys",
    "home": {
     "name": "Centennial",
     "program": "2434"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2585962",
    "level": "Varsity",
    "location": "Centennial High School",
@@ -20060,14 +19850,14 @@
     "name": "Gilbert Christian",
     "program": "7394"
    },
-   "away_score": null,
+   "away_score": 8,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "San Tan Foothills",
     "program": "2321"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2589774",
    "level": "Varsity",
    "location": "San Tan Foothills High School",
@@ -20081,14 +19871,14 @@
     "name": "Glendale Prep",
     "program": "4290"
    },
-   "away_score": null,
+   "away_score": 7,
    "date": "2026-12-14",
    "gender": "girls",
    "home": {
     "name": "ALA - Vistancia",
     "program": "14711"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2593117",
    "level": "Varsity",
    "location": "American Leadership Academy - Vistancia",
@@ -20102,14 +19892,14 @@
     "name": "Sedona Red Rock",
     "program": "417"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Anthem Prep",
     "program": "7377"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2440304",
    "level": "Varsity",
    "location": "Anthem Preparatory Academy",
@@ -20123,14 +19913,14 @@
     "name": "Sedona Red Rock",
     "program": "460"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Anthem Prep",
     "program": "7378"
    },
-   "home_score": null,
+   "home_score": 6,
    "id": "2440305",
    "level": "Varsity",
    "location": "Anthem Preparatory Academy",
@@ -20144,14 +19934,14 @@
     "name": "Liberty",
     "program": "3745"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Tolleson Union",
     "program": "3347"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2459546",
    "level": "Varsity",
    "location": "Tolleson High School",
@@ -20165,14 +19955,14 @@
     "name": "West Point",
     "program": "12221"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Copper Canyon",
     "program": "3385"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2459799",
    "level": "Varsity",
    "location": "Copper Canyon High School",
@@ -20186,14 +19976,14 @@
     "name": "Copper Canyon",
     "program": "3386"
    },
-   "away_score": null,
+   "away_score": 3,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "West Point",
     "program": "12222"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2459804",
    "level": "Varsity",
    "location": "West Point High School",
@@ -20207,14 +19997,14 @@
     "name": "Buckeye Union",
     "program": "458"
    },
-   "away_score": null,
+   "away_score": 4,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Youngker",
     "program": "1771"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2459953",
    "level": "Varsity",
    "location": "Youngker High School",
@@ -20228,14 +20018,14 @@
     "name": "McClintock",
     "program": "2818"
    },
-   "away_score": null,
+   "away_score": 3,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Dobson",
     "program": "2392"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2463690",
    "level": "Varsity",
    "location": "Dobson High School",
@@ -20249,14 +20039,14 @@
     "name": "Camelback",
     "program": "2549"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Mesa",
     "program": "2080"
    },
-   "home_score": null,
+   "home_score": 10,
    "id": "2463701",
    "level": "Varsity",
    "location": "Mesa High School",
@@ -20270,14 +20060,14 @@
     "name": "Mountain View (Mesa)",
     "program": "1070"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Centennial",
     "program": "2435"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2463710",
    "level": "Varsity",
    "location": "Centennial High School",
@@ -20291,14 +20081,14 @@
     "name": "Desert Ridge",
     "program": "1877"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Gilbert",
     "program": "380"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2463944",
    "level": "Varsity",
    "location": "Gilbert High School",
@@ -20312,14 +20102,14 @@
     "name": "Gilbert",
     "program": "425"
    },
-   "away_score": null,
+   "away_score": 4,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Desert Ridge",
     "program": "1878"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2463946",
    "level": "Varsity",
    "location": "Desert Ridge High School",
@@ -20333,14 +20123,14 @@
     "name": "Sunnyslope",
     "program": "3157"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Westwood",
     "program": "2123"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2463982",
    "level": "Varsity",
    "location": "Westwood High School",
@@ -20354,14 +20144,14 @@
     "name": "Westwood",
     "program": "2124"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Sunnyslope",
     "program": "3158"
    },
-   "home_score": null,
+   "home_score": 8,
    "id": "2463984",
    "level": "Varsity",
    "location": "Sunnyslope High School",
@@ -20375,14 +20165,14 @@
     "name": "Brophy Prep",
     "program": "3839"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "AZ College Prep",
     "program": "8035"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2464032",
    "level": "Varsity",
    "location": "Arizona College Prep",
@@ -20396,14 +20186,14 @@
     "name": "Queen Creek",
     "program": "4046"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Red Mountain",
     "program": "2585"
    },
-   "home_score": null,
+   "home_score": 10,
    "id": "2464388",
    "level": "Varsity",
    "location": "Red Mountain High School",
@@ -20417,14 +20207,14 @@
     "name": "Red Mountain",
     "program": "2586"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Queen Creek",
     "program": "4047"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2464390",
    "level": "Varsity",
    "location": "Queen Creek High School",
@@ -20438,14 +20228,14 @@
     "name": "Sandra Day O'Connor",
     "program": "2688"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Sunnyside",
     "program": "387"
    },
-   "home_score": null,
+   "home_score": 5,
    "id": "2464444",
    "level": "Varsity",
    "location": "Sunnyside High School",
@@ -20459,14 +20249,14 @@
     "name": "Sunnyside",
     "program": "432"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Sandra Day O'Connor",
     "program": "2689"
    },
-   "home_score": null,
+   "home_score": 9,
    "id": "2464446",
    "level": "Varsity",
    "location": "Sandra Day O'Connor High School",
@@ -20480,14 +20270,14 @@
     "name": "Cibola",
     "program": "383"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Trevor G. Browne",
     "program": "379"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2464490",
    "level": "Varsity",
    "location": "Trevor G. Browne High School",
@@ -20501,14 +20291,14 @@
     "name": "Trevor G. Browne",
     "program": "424"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Cibola",
     "program": "428"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2464493",
    "level": "Varsity",
    "location": "Cibola High School",
@@ -20522,14 +20312,14 @@
     "name": "Nogales",
     "program": "404"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Tucson",
     "program": "378"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2464502",
    "level": "Varsity",
    "location": "Tucson High Magnet School",
@@ -20543,14 +20333,14 @@
     "name": "Tucson",
     "program": "423"
    },
-   "away_score": null,
+   "away_score": 7,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Nogales",
     "program": "449"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2464504",
    "level": "Varsity",
    "location": "Nogales High School",
@@ -20564,14 +20354,14 @@
     "name": "Vista Grande",
     "program": "1248"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Maricopa",
     "program": "1662"
    },
-   "home_score": null,
+   "home_score": 6,
    "id": "2474310",
    "level": "Varsity",
    "location": "Maricopa High School",
@@ -20585,14 +20375,14 @@
     "name": "Vista Grande",
     "program": "1249"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Maricopa",
     "program": "1663"
    },
-   "home_score": null,
+   "home_score": 4,
    "id": "2474312",
    "level": "Varsity",
    "location": "Maricopa High School",
@@ -20606,14 +20396,14 @@
     "name": "Mingus Union",
     "program": "411"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Barry Goldwater",
     "program": "2710"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2476786",
    "level": "Varsity",
    "location": "Barry Goldwater High School",
@@ -20627,14 +20417,14 @@
     "name": "Barry Goldwater",
     "program": "2711"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Mingus Union",
     "program": "456"
    },
-   "home_score": null,
+   "home_score": 10,
    "id": "2476788",
    "level": "Varsity",
    "location": "Mingus Union High School",
@@ -20669,14 +20459,14 @@
     "name": "Washington",
     "program": "1752"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Cactus Shadows",
     "program": "3271"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2477210",
    "level": "Varsity",
    "location": "Cactus Shadows High School",
@@ -20690,14 +20480,14 @@
     "name": "Alhambra",
     "program": "1489"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Central",
     "program": "3634"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2480741",
    "level": "Varsity",
    "location": "Central High School",
@@ -20711,14 +20501,14 @@
     "name": "Central",
     "program": "3635"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Alhambra",
     "program": "1490"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2480743",
    "level": "Varsity",
    "location": "Alhambra High School",
@@ -20732,14 +20522,14 @@
     "name": "Metro Tech",
     "program": "8231"
    },
-   "away_score": null,
+   "away_score": 3,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "North",
     "program": "430"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2480774",
    "level": "Varsity",
    "location": "North High School",
@@ -20753,14 +20543,14 @@
     "name": "Eastmark",
     "program": "12248"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Arcadia",
     "program": "3821"
    },
-   "home_score": null,
+   "home_score": 4,
    "id": "2480991",
    "level": "Varsity",
    "location": "Arcadia High School",
@@ -20774,14 +20564,14 @@
     "name": "Arcadia",
     "program": "3822"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Eastmark",
     "program": "12249"
    },
-   "home_score": null,
+   "home_score": 4,
    "id": "2480993",
    "level": "Varsity",
    "location": "Eastmark High School",
@@ -20795,14 +20585,14 @@
     "name": "Desert Sunrise",
     "program": "13364"
    },
-   "away_score": null,
+   "away_score": 4,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Goodyear",
     "program": "14685"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2483750",
    "level": "Varsity",
    "location": "Goodyear High School",
@@ -20816,14 +20606,14 @@
     "name": "Goodyear",
     "program": "14686"
    },
-   "away_score": null,
+   "away_score": 6,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Desert Sunrise",
     "program": "13365"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2483752",
    "level": "Varsity",
    "location": "Desert Sunrise High School",
@@ -20837,14 +20627,14 @@
     "name": "Cortez",
     "program": "1582"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Peoria",
     "program": "405"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2484493",
    "level": "Varsity",
    "location": "Peoria High School",
@@ -20858,14 +20648,14 @@
     "name": "Peoria",
     "program": "450"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Cortez",
     "program": "1583"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2484495",
    "level": "Varsity",
    "location": "Cortez High School",
@@ -20879,14 +20669,14 @@
     "name": "Moon Valley",
     "program": "2768"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Agua Fria",
     "program": "3475"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2485286",
    "level": "Varsity",
    "location": "Agua Fria High School",
@@ -20900,14 +20690,14 @@
     "name": "North Canyon",
     "program": "386"
    },
-   "away_score": null,
+   "away_score": 3,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Coronado",
     "program": "3317"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2485356",
    "level": "Varsity",
    "location": "Coronado High School",
@@ -20921,14 +20711,14 @@
     "name": "Coronado",
     "program": "3318"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "North Canyon",
     "program": "431"
    },
-   "home_score": null,
+   "home_score": 5,
    "id": "2485358",
    "level": "Varsity",
    "location": "North Canyon High School",
@@ -20942,14 +20732,14 @@
     "name": "Paradise Honors",
     "program": "4097"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Dysart",
     "program": "406"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2485368",
    "level": "Varsity",
    "location": "Dysart High School",
@@ -20963,14 +20753,14 @@
     "name": "Dysart",
     "program": "451"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Paradise Honors",
     "program": "4098"
    },
-   "home_score": null,
+   "home_score": 11,
    "id": "2485370",
    "level": "Varsity",
    "location": "Paradise Honors High School",
@@ -20984,14 +20774,14 @@
     "name": "Shadow Mountain",
     "program": "401"
    },
-   "away_score": null,
+   "away_score": 3,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Glendale",
     "program": "2245"
    },
-   "home_score": null,
+   "home_score": 4,
    "id": "2485382",
    "level": "Varsity",
    "location": "Glendale High School",
@@ -21005,14 +20795,14 @@
     "name": "Glendale",
     "program": "2246"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Shadow Mountain",
     "program": "446"
    },
-   "home_score": null,
+   "home_score": 6,
    "id": "2485384",
    "level": "Varsity",
    "location": "Shadow Mountain High School",
@@ -21026,14 +20816,14 @@
     "name": "Verrado",
     "program": "3613"
    },
-   "away_score": null,
+   "away_score": 7,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Buckeye Union",
     "program": "413"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2490571",
    "level": "Varsity",
    "location": "Buckeye Union High School",
@@ -21047,14 +20837,14 @@
     "name": "Westview",
     "program": "3367"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Desert Edge",
     "program": "2225"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2490657",
    "level": "Varsity",
    "location": "Desert Edge High School",
@@ -21068,14 +20858,14 @@
     "name": "Coconino",
     "program": "408"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Crismon",
     "program": "13340"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2493820",
    "level": "Varsity",
    "location": "Crismon High School",
@@ -21089,14 +20879,14 @@
     "name": "Crismon",
     "program": "13341"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Coconino",
     "program": "453"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2493822",
    "level": "Varsity",
    "location": "Coconino High School",
@@ -21110,14 +20900,14 @@
     "name": "Walden Grove",
     "program": "3919"
    },
-   "away_score": null,
+   "away_score": 4,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Buena",
     "program": "389"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2494548",
    "level": "Varsity",
    "location": "Buena High School",
@@ -21131,14 +20921,14 @@
     "name": "Buena",
     "program": "434"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Walden Grove",
     "program": "3920"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2494550",
    "level": "Varsity",
    "location": "Walden Grove High School",
@@ -21152,14 +20942,14 @@
     "name": "Sahuarita",
     "program": "409"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Mountain View (Marana)",
     "program": "394"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2506098",
    "level": "Varsity",
    "location": "Mountain View (Marana) High School",
@@ -21173,14 +20963,14 @@
     "name": "Mountain View (Marana)",
     "program": "439"
    },
-   "away_score": null,
+   "away_score": 7,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Sahuarita",
     "program": "454"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2506100",
    "level": "Varsity",
    "location": "Sahuarita High School",
@@ -21194,14 +20984,14 @@
     "name": "Flowing Wells",
     "program": "399"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Rio Rico",
     "program": "412"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2514950",
    "level": "Varsity",
    "location": "Rio Rico High School",
@@ -21215,14 +21005,14 @@
     "name": "Rio Rico",
     "program": "457"
    },
-   "away_score": null,
+   "away_score": 3,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Flowing Wells",
     "program": "444"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2514952",
    "level": "Varsity",
    "location": "Flowing Wells High School",
@@ -21236,14 +21026,14 @@
     "name": "Rincon/University",
     "program": "392"
    },
-   "away_score": null,
+   "away_score": 6,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Sahuaro",
     "program": "400"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2514958",
    "level": "Varsity",
    "location": "Sahuaro High School",
@@ -21257,14 +21047,14 @@
     "name": "Cienega",
     "program": "2837"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Mica Mountain",
     "program": "12573"
    },
-   "home_score": null,
+   "home_score": 4,
    "id": "2515107",
    "level": "Varsity",
    "location": "Mica Mountain High School",
@@ -21278,14 +21068,14 @@
     "name": "Mica Mountain",
     "program": "12574"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Cienega",
     "program": "2838"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2515109",
    "level": "Varsity",
    "location": "Cienega High School",
@@ -21299,14 +21089,14 @@
     "name": "Pueblo",
     "program": "397"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Douglas",
     "program": "988"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2515175",
    "level": "Varsity",
    "location": "Douglas High School",
@@ -21320,14 +21110,14 @@
     "name": "Yuma",
     "program": "3017"
    },
-   "away_score": null,
+   "away_score": 7,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Parker",
     "program": "416"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2526916",
    "level": "Varsity",
    "location": "Parker High School",
@@ -21341,35 +21131,35 @@
     "name": "Parker",
     "program": "7767"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Yuma",
     "program": "3018"
    },
-   "home_score": null,
+   "home_score": 6,
    "id": "2526918",
    "level": "Varsity",
    "location": "Yuma High School",
    "tags": [
     "Freedom"
    ],
-   "time": "18:00"
+   "time": "16:00"
   },
   {
    "away": {
     "name": "Northwest Christian",
     "program": "2530"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "ALA - Ironwood",
     "program": "11387"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2530585",
    "level": "Varsity",
    "location": "American Leadership Academy – Ironwood",
@@ -21383,14 +21173,14 @@
     "name": "Brawley Union (Brawley, CA)",
     "program": "5808"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Yuma Catholic",
     "program": "1406"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2530790",
    "level": "Varsity",
    "location": "Yuma Catholic",
@@ -21404,14 +21194,14 @@
     "name": "Yuma Catholic",
     "program": "1407"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Brawley Union (Brawley, CA)",
     "program": "4732"
    },
-   "home_score": null,
+   "home_score": 5,
    "id": "2530792",
    "level": "Varsity",
    "location": "Brawley (CA) (Brawley CA)",
@@ -21425,14 +21215,14 @@
     "name": "Heritage Acad Laveen",
     "program": "11503"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Heritage Acad Maricopa",
     "program": "15161"
    },
-   "home_score": null,
+   "home_score": 6,
    "id": "2531682",
    "level": "Varsity",
    "location": "Copper Sky Recreation Complex",
@@ -21446,14 +21236,14 @@
     "name": "Empire",
     "program": "414"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "San Miguel",
     "program": "6323"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2532044",
    "level": "Varsity",
    "location": "Kino Sports Complex South",
@@ -21467,14 +21257,14 @@
     "name": "San Miguel",
     "program": "7365"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Empire",
     "program": "459"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2532045",
    "level": "Varsity",
    "location": "Empire High School",
@@ -21488,14 +21278,14 @@
     "name": "Madison Highland",
     "program": "14948"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Coolidge",
     "program": "3867"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2532796",
    "level": "Varsity",
    "location": "Coolidge High School",
@@ -21509,14 +21299,14 @@
     "name": "Madison Highland",
     "program": "12789"
    },
-   "away_score": null,
+   "away_score": 6,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Coolidge",
     "program": "3868"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2532797",
    "level": "Varsity",
    "location": "Coolidge High School",
@@ -21530,14 +21320,14 @@
     "name": "ALA - Ironwood",
     "program": "11388"
    },
-   "away_score": null,
+   "away_score": 5,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Highland Prep",
     "program": "12802"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2535311",
    "level": "Varsity",
    "location": "Highland Prep",
@@ -21551,14 +21341,14 @@
     "name": "Apache Junction",
     "program": "1856"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "ALA - Anthem South",
     "program": "13348"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2536352",
    "level": "Varsity",
    "location": "American Leadership Academy - Anthem South",
@@ -21572,14 +21362,14 @@
     "name": "ALA - Anthem South",
     "program": "13349"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Apache Junction",
     "program": "1857"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2536353",
    "level": "Varsity",
    "location": "Apache Junction High School",
@@ -21593,14 +21383,14 @@
     "name": "Sierra Linda",
     "program": "3421"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Willow Canyon",
     "program": "1527"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2556844",
    "level": "Varsity",
    "location": "Willow Canyon High School",
@@ -21614,14 +21404,14 @@
     "name": "Willow Canyon",
     "program": "1528"
    },
-   "away_score": null,
+   "away_score": 10,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Sierra Linda",
     "program": "3422"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2556846",
    "level": "Varsity",
    "location": "Sierra Linda High School",
@@ -21635,14 +21425,14 @@
     "name": "Florence",
     "program": "3289"
    },
-   "away_score": null,
+   "away_score": 4,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Desert Christian",
     "program": "10171"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2558766",
    "level": "Varsity",
    "location": "Desert Christian High School",
@@ -21656,14 +21446,14 @@
     "name": "Florence",
     "program": "3290"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Desert Christian",
     "program": "10172"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2558767",
    "level": "Varsity",
    "location": "Desert Christian High School",
@@ -21677,14 +21467,14 @@
     "name": "ALA - Sierra Vista",
     "program": "15145"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Safford",
     "program": "1286"
    },
-   "home_score": null,
+   "home_score": 9,
    "id": "2569168",
    "level": "Varsity",
    "location": "Safford High School",
@@ -21698,14 +21488,14 @@
     "name": "ALA - Sierra Vista",
     "program": "15146"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "Safford",
     "program": "1287"
    },
-   "home_score": null,
+   "home_score": 9,
    "id": "2569169",
    "level": "Varsity",
    "location": "Safford High School",
@@ -21719,35 +21509,35 @@
     "name": "Kingman Academy",
     "program": "9175"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "River Valley",
     "program": "4074"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2575039",
    "level": "Varsity",
    "location": "Anderson Auto Group Fieldhouse",
    "tags": [
     "Freedom"
    ],
-   "time": "18:00"
+   "time": "20:00"
   },
   {
    "away": {
     "name": "Kingman Academy",
     "program": "9176"
    },
-   "away_score": null,
+   "away_score": 7,
    "date": "2026-12-15",
    "gender": "girls",
    "home": {
     "name": "River Valley",
     "program": "7658"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2575040",
    "level": "Varsity",
    "location": "Anderson Auto Group Fieldhouse",
@@ -21761,35 +21551,35 @@
     "name": "Mohave Accelerated",
     "program": "4364"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Mohave",
     "program": "1676"
    },
-   "home_score": null,
+   "home_score": 7,
    "id": "2575431",
    "level": "Varsity",
    "location": "Anderson Auto Group Fieldhouse",
    "tags": [
     "Freedom"
    ],
-   "time": "17:00"
+   "time": "18:00"
   },
   {
    "away": {
     "name": "Cholla",
     "program": "403"
    },
-   "away_score": null,
+   "away_score": 5,
    "date": "2026-12-15",
    "gender": "boys",
    "home": {
     "name": "Catalina",
     "program": "410"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2590300",
    "level": "Varsity",
    "location": "Catalina Magnet High School",
@@ -21803,14 +21593,14 @@
     "name": "Fountain Hills",
     "program": "1692"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-16",
    "gender": "boys",
    "home": {
     "name": "Globe",
     "program": "1596"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2447410",
    "level": "Varsity",
    "location": "Harbison Field",
@@ -21824,14 +21614,14 @@
     "name": "Fountain Hills",
     "program": "1693"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-16",
    "gender": "girls",
    "home": {
     "name": "Globe",
     "program": "1597"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2447411",
    "level": "Varsity",
    "location": "Harbison Field",
@@ -21845,14 +21635,14 @@
     "name": "Chandler",
     "program": "422"
    },
-   "away_score": null,
+   "away_score": 4,
    "date": "2026-12-16",
    "gender": "girls",
    "home": {
     "name": "Cactus Canyon",
     "program": "3037"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2457593",
    "level": "Varsity",
    "location": "Cactus Canyon High School",
@@ -21866,14 +21656,14 @@
     "name": "Carl Hayden",
     "program": "388"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-16",
    "gender": "boys",
    "home": {
     "name": "Raymond S. Kellis",
     "program": "398"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2458163",
    "level": "Varsity",
    "location": "Raymond S. Kellis High School",
@@ -21887,14 +21677,14 @@
     "name": "Alhambra",
     "program": "1490"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-16",
    "gender": "girls",
    "home": {
     "name": "Tolleson Union",
     "program": "3348"
    },
-   "home_score": null,
+   "home_score": 7,
    "id": "2459539",
    "level": "Varsity",
    "location": "Tolleson High School",
@@ -21908,14 +21698,14 @@
     "name": "Desert Edge",
     "program": "2225"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-16",
    "gender": "boys",
    "home": {
     "name": "Valley Vista",
     "program": "1508"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2459672",
    "level": "Varsity",
    "location": "Valley Vista High School",
@@ -21929,14 +21719,14 @@
     "name": "Morenci",
     "program": "9553"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-16",
    "gender": "boys",
    "home": {
     "name": "St. Augustine",
     "program": "5445"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2460666",
    "level": "Varsity",
    "location": "St. Augustine Catholic High School",
@@ -21950,14 +21740,14 @@
     "name": "The Gregory School",
     "program": "7786"
    },
-   "away_score": null,
+   "away_score": 8,
    "date": "2026-12-16",
    "gender": "boys",
    "home": {
     "name": "Santa Rita",
     "program": "2937"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2460720",
    "level": "Varsity",
    "location": "Santa Rita High School",
@@ -21971,14 +21761,14 @@
     "name": "Centennial",
     "program": "2434"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-16",
    "gender": "boys",
    "home": {
     "name": "Mountain View (Mesa)",
     "program": "1069"
    },
-   "home_score": null,
+   "home_score": 6,
    "id": "2463708",
    "level": "Varsity",
    "location": "Mountain View (Mesa) High School",
@@ -21992,14 +21782,14 @@
     "name": "Williams Field",
     "program": "3137"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-16",
    "gender": "boys",
    "home": {
     "name": "Mountain Ridge",
     "program": "3443"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2463752",
    "level": "Varsity",
    "location": "Mountain Ridge High School",
@@ -22013,14 +21803,14 @@
     "name": "Mountain Ridge",
     "program": "3444"
    },
-   "away_score": null,
+   "away_score": 4,
    "date": "2026-12-16",
    "gender": "girls",
    "home": {
     "name": "Williams Field",
     "program": "3138"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2463754",
    "level": "Varsity",
    "location": "Williams Field High School",
@@ -22055,14 +21845,14 @@
     "name": "Carl Hayden",
     "program": "433"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-16",
    "gender": "girls",
    "home": {
     "name": "Gila Ridge",
     "program": "3540"
    },
-   "home_score": null,
+   "home_score": 8,
    "id": "2464483",
    "level": "Varsity",
    "location": "Gila Ridge High School",
@@ -22076,14 +21866,14 @@
     "name": "Apollo",
     "program": "1350"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-16",
    "gender": "boys",
    "home": {
     "name": "Highland",
     "program": "1307"
    },
-   "home_score": null,
+   "home_score": 4,
    "id": "2464510",
    "level": "Varsity",
    "location": "Highland High School",
@@ -22097,14 +21887,14 @@
     "name": "Millennium",
     "program": "390"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-16",
    "gender": "boys",
    "home": {
     "name": "Basha",
     "program": "2796"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2464522",
    "level": "Varsity",
    "location": "Basha High School",
@@ -22118,14 +21908,14 @@
     "name": "Basha",
     "program": "2797"
    },
-   "away_score": null,
+   "away_score": 4,
    "date": "2026-12-16",
    "gender": "girls",
    "home": {
     "name": "Millennium",
     "program": "435"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2464524",
    "level": "Varsity",
    "location": "Millennium High School",
@@ -22139,14 +21929,14 @@
     "name": "Deer Valley",
     "program": "3675"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-16",
    "gender": "boys",
    "home": {
     "name": "Barry Goldwater",
     "program": "2710"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2476808",
    "level": "Varsity",
    "location": "Barry Goldwater High School",
@@ -22160,14 +21950,14 @@
     "name": "Barry Goldwater",
     "program": "2711"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-16",
    "gender": "girls",
    "home": {
     "name": "Deer Valley",
     "program": "3676"
    },
-   "home_score": null,
+   "home_score": 6,
    "id": "2476810",
    "level": "Varsity",
    "location": "Deer Valley High School",
@@ -22181,14 +21971,14 @@
     "name": "ALA - QC",
     "program": "6879"
    },
-   "away_score": null,
+   "away_score": 3,
    "date": "2026-12-16",
    "gender": "boys",
    "home": {
     "name": "Cactus",
     "program": "1563"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2481011",
    "level": "Varsity",
    "location": "Cactus High School",
@@ -22202,14 +21992,14 @@
     "name": "Cactus",
     "program": "1564"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-16",
    "gender": "girls",
    "home": {
     "name": "ALA - QC",
     "program": "7066"
    },
-   "home_score": null,
+   "home_score": 7,
    "id": "2481013",
    "level": "Varsity",
    "location": "American Leadership Academy - QC",
@@ -22223,14 +22013,14 @@
     "name": "Combs",
     "program": "3193"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-16",
    "gender": "boys",
    "home": {
     "name": "Mesquite",
     "program": "384"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2481031",
    "level": "Varsity",
    "location": "Mesquite High School",
@@ -22265,14 +22055,14 @@
     "name": "Maryvale Prep",
     "program": "13757"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-16",
    "gender": "boys",
    "home": {
     "name": "Arete Prep",
     "program": "4002"
    },
-   "home_score": null,
+   "home_score": 6,
    "id": "2521043",
    "level": "Varsity",
    "location": "Arete Preparatory Academy",
@@ -22286,14 +22076,14 @@
     "name": "Maryvale Prep",
     "program": "13758"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-16",
    "gender": "girls",
    "home": {
     "name": "Arete Prep",
     "program": "4003"
    },
-   "home_score": null,
+   "home_score": 8,
    "id": "2521044",
    "level": "Varsity",
    "location": "Arete Preparatory Academy",
@@ -22307,14 +22097,14 @@
     "name": "Heritage Acad Maricopa",
     "program": "15162"
    },
-   "away_score": null,
+   "away_score": 13,
    "date": "2026-12-16",
    "gender": "girls",
    "home": {
     "name": "Catalina",
     "program": "455"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2575369",
    "level": "Varsity",
    "location": "Catalina Magnet High School",
@@ -22328,14 +22118,14 @@
     "name": "Sahuaro",
     "program": "445"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-16",
    "gender": "girls",
    "home": {
     "name": "Desert View",
     "program": "2859"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2578705",
    "level": "Varsity",
    "location": "Desert View High School",
@@ -22346,17 +22136,38 @@
   },
   {
    "away": {
+    "name": "St. John Paul II",
+    "program": "12295"
+   },
+   "away_score": 0,
+   "date": "2026-12-16",
+   "gender": "boys",
+   "home": {
+    "name": "Benjamin Franklin",
+    "program": "4354"
+   },
+   "home_score": 2,
+   "id": "2593923",
+   "level": "Varsity",
+   "location": "Benjamin Franklin High School",
+   "tags": [
+    "Freedom"
+   ],
+   "time": "17:30"
+  },
+  {
+   "away": {
     "name": "Phoenix Country Day",
     "program": "10250"
    },
-   "away_score": null,
+   "away_score": 6,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Anthem Prep",
     "program": "7377"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2440413",
    "level": "Varsity",
    "location": "Anthem Preparatory Academy",
@@ -22370,14 +22181,14 @@
     "name": "ALA - Mesa North",
     "program": "14349"
    },
-   "away_score": null,
+   "away_score": 5,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "San Tan Charter",
     "program": "12592"
    },
-   "home_score": null,
+   "home_score": 4,
    "id": "2447418",
    "level": "Varsity",
    "location": "San Tan Charter High School",
@@ -22391,14 +22202,14 @@
     "name": "ALA - Mesa North",
     "program": "14350"
    },
-   "away_score": null,
+   "away_score": 8,
    "date": "2026-12-17",
    "gender": "girls",
    "home": {
     "name": "San Tan Charter",
     "program": "12593"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2447419",
    "level": "Varsity",
    "location": "San Tan Charter High School",
@@ -22412,14 +22223,14 @@
     "name": "Thunderbird",
     "program": "3513"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Sunrise Mountain",
     "program": "1327"
    },
-   "home_score": null,
+   "home_score": 6,
    "id": "2458232",
    "level": "Varsity",
    "location": "Sunrise Mountain High School",
@@ -22433,14 +22244,14 @@
     "name": "Shadow Ridge",
     "program": "1809"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Verrado",
     "program": "3613"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2458877",
    "level": "Varsity",
    "location": "Verrado High School",
@@ -22454,14 +22265,14 @@
     "name": "Tolleson Union",
     "program": "3347"
    },
-   "away_score": null,
+   "away_score": 3,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Alhambra",
     "program": "1489"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2459536",
    "level": "Varsity",
    "location": "Alhambra High School",
@@ -22475,14 +22286,14 @@
     "name": "Corona del Sol",
     "program": "1791"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Canyon View",
     "program": "11403"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2463770",
    "level": "Varsity",
    "location": "Canyon View High School",
@@ -22496,14 +22307,14 @@
     "name": "Sunnyside",
     "program": "387"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Perry",
     "program": "2164"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2464022",
    "level": "Varsity",
    "location": "Basha High School",
@@ -22517,14 +22328,14 @@
     "name": "Dobson",
     "program": "2392"
    },
-   "away_score": null,
+   "away_score": 3,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Carl Hayden",
     "program": "388"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2464082",
    "level": "Varsity",
    "location": "Carl Hayden Community High School",
@@ -22538,14 +22349,14 @@
     "name": "Hamilton",
     "program": "2058"
    },
-   "away_score": null,
+   "away_score": 7,
    "date": "2026-12-17",
    "gender": "girls",
    "home": {
     "name": "Mesa",
     "program": "2080"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2464129",
    "level": "Varsity",
    "location": "Mesa High School",
@@ -22559,14 +22370,14 @@
     "name": "Red Mountain",
     "program": "2585"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Liberty",
     "program": "3745"
    },
-   "home_score": null,
+   "home_score": 5,
    "id": "2464266",
    "level": "Varsity",
    "location": "Liberty High School",
@@ -22580,14 +22391,14 @@
     "name": "Liberty",
     "program": "3746"
    },
-   "away_score": null,
+   "away_score": 4,
    "date": "2026-12-17",
    "gender": "girls",
    "home": {
     "name": "Red Mountain",
     "program": "2586"
    },
-   "home_score": null,
+   "home_score": 4,
    "id": "2464268",
    "level": "Varsity",
    "location": "Red Mountain High School",
@@ -22601,14 +22412,14 @@
     "name": "Desert View",
     "program": "2858"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Buena",
     "program": "389"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2468108",
    "level": "Varsity",
    "location": "Buena High School",
@@ -22622,14 +22433,14 @@
     "name": "Buena",
     "program": "434"
    },
-   "away_score": null,
+   "away_score": 8,
    "date": "2026-12-17",
    "gender": "girls",
    "home": {
     "name": "Desert View",
     "program": "2859"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2468110",
    "level": "Varsity",
    "location": "Desert View High School",
@@ -22643,14 +22454,14 @@
     "name": "Cortez",
     "program": "1582"
    },
-   "away_score": null,
+   "away_score": 6,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Cactus",
     "program": "1563"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2480606",
    "level": "Varsity",
    "location": "Cactus High School",
@@ -22664,14 +22475,14 @@
     "name": "Goodyear",
     "program": "14685"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Crismon",
     "program": "13340"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2483784",
    "level": "Varsity",
    "location": "Crismon High School",
@@ -22685,14 +22496,14 @@
     "name": "Washington",
     "program": "1751"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Kofa",
     "program": "3221"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2483998",
    "level": "Varsity",
    "location": "Kofa High School",
@@ -22706,14 +22517,14 @@
     "name": "Kofa",
     "program": "3222"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-17",
    "gender": "girls",
    "home": {
     "name": "Washington",
     "program": "1752"
    },
-   "home_score": null,
+   "home_score": 8,
    "id": "2484001",
    "level": "Varsity",
    "location": "Washington High School",
@@ -22727,14 +22538,14 @@
     "name": "Dysart",
     "program": "406"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Peoria",
     "program": "405"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2484433",
    "level": "Varsity",
    "location": "Peoria High School",
@@ -22748,14 +22559,14 @@
     "name": "Bradshaw Mountain",
     "program": "2184"
    },
-   "away_score": null,
+   "away_score": 3,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "ALA - West Foothills",
     "program": "12772"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2500041",
    "level": "Varsity",
    "location": "American Leadership Academy - West Foothills",
@@ -22769,14 +22580,14 @@
     "name": "Somerton",
     "program": "13779"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Yuma",
     "program": "3017"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2500205",
    "level": "Varsity",
    "location": "Yuma High School",
@@ -22790,14 +22601,14 @@
     "name": "Yuma",
     "program": "3018"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-17",
    "gender": "girls",
    "home": {
     "name": "Somerton",
     "program": "13780"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2500207",
    "level": "Varsity",
    "location": "Somerton High School",
@@ -22811,14 +22622,14 @@
     "name": "Casa Grande",
     "program": "3250"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Rincon/University",
     "program": "392"
    },
-   "home_score": null,
+   "home_score": 4,
    "id": "2506182",
    "level": "Varsity",
    "location": "Rincon High School",
@@ -22832,14 +22643,14 @@
     "name": "Rincon/University",
     "program": "437"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-17",
    "gender": "girls",
    "home": {
     "name": "Casa Grande",
     "program": "3251"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2506184",
    "level": "Varsity",
    "location": "Casa Grande Union High School",
@@ -22853,14 +22664,14 @@
     "name": "Canyon Del Oro",
     "program": "402"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Ironwood Ridge",
     "program": "396"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2514793",
    "level": "Varsity",
    "location": "Ironwood Ridge High School",
@@ -22874,14 +22685,14 @@
     "name": "Ironwood Ridge",
     "program": "441"
    },
-   "away_score": null,
+   "away_score": 3,
    "date": "2026-12-17",
    "gender": "girls",
    "home": {
     "name": "Canyon Del Oro",
     "program": "447"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2514795",
    "level": "Varsity",
    "location": "Canyon Del Oro High School",
@@ -22895,14 +22706,14 @@
     "name": "Pusch Ridge",
     "program": "1545"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Rio Rico",
     "program": "412"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2514801",
    "level": "Varsity",
    "location": "Rio Rico High School",
@@ -22916,14 +22727,14 @@
     "name": "Rio Rico",
     "program": "457"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-17",
    "gender": "girls",
    "home": {
     "name": "Pusch Ridge",
     "program": "1546"
    },
-   "home_score": null,
+   "home_score": 4,
    "id": "2514803",
    "level": "Varsity",
    "location": "Pusch Ridge Christian Academy",
@@ -22937,14 +22748,14 @@
     "name": "Douglas",
     "program": "988"
    },
-   "away_score": null,
+   "away_score": 6,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Thatcher",
     "program": "3174"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2514815",
    "level": "Varsity",
    "location": "EAC Mickelson Field",
@@ -22958,35 +22769,35 @@
     "name": "Thatcher",
     "program": "4323"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-17",
    "gender": "girls",
    "home": {
     "name": "Douglas",
     "program": "989"
    },
-   "home_score": null,
+   "home_score": 5,
    "id": "2514817",
    "level": "Varsity",
    "location": "Douglas High School",
    "tags": [
     "Freedom"
    ],
-   "time": "18:00"
+   "time": "17:00"
   },
   {
    "away": {
     "name": "Safford",
     "program": "1286"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "San Tan Foothills",
     "program": "2320"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2528474",
    "level": "Varsity",
    "location": "San Tan Foothills High School",
@@ -23000,14 +22811,14 @@
     "name": "San Tan Foothills",
     "program": "2321"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-17",
    "gender": "girls",
    "home": {
     "name": "Safford",
     "program": "1287"
    },
-   "home_score": null,
+   "home_score": 8,
    "id": "2528476",
    "level": "Varsity",
    "location": "Safford High School",
@@ -23021,14 +22832,14 @@
     "name": "Madison Highland",
     "program": "14948"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Highland Prep",
     "program": "12801"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2530158",
    "level": "Varsity",
    "location": "Highland Prep",
@@ -23042,14 +22853,14 @@
     "name": "Madison Highland",
     "program": "12789"
    },
-   "away_score": null,
+   "away_score": 3,
    "date": "2026-12-17",
    "gender": "girls",
    "home": {
     "name": "Highland Prep",
     "program": "12802"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2530159",
    "level": "Varsity",
    "location": "Highland Prep",
@@ -23063,14 +22874,14 @@
     "name": "Parker",
     "program": "416"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Northwest Christian",
     "program": "2530"
    },
-   "home_score": null,
+   "home_score": 8,
    "id": "2530537",
    "level": "Varsity",
    "location": "Northwest Christian High",
@@ -23084,14 +22895,14 @@
     "name": "Parker",
     "program": "7767"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-17",
    "gender": "girls",
    "home": {
     "name": "Northwest Christian",
     "program": "2531"
    },
-   "home_score": null,
+   "home_score": 12,
    "id": "2530538",
    "level": "Varsity",
    "location": "Northwest Christian High",
@@ -23105,14 +22916,14 @@
     "name": "Central (El Centro, CA)",
     "program": "7988"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-17",
    "gender": "girls",
    "home": {
     "name": "Yuma Catholic",
     "program": "1407"
    },
-   "home_score": null,
+   "home_score": 6,
    "id": "2532266",
    "level": "Varsity",
    "location": "Yuma Catholic",
@@ -23126,14 +22937,14 @@
     "name": "Valley Christian",
     "program": "1099"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "ALA - Vistancia",
     "program": "14710"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2532874",
    "level": "Varsity",
    "location": "American Leadership Academy - Vistancia",
@@ -23147,14 +22958,14 @@
     "name": "Valley Christian",
     "program": "1100"
    },
-   "away_score": null,
+   "away_score": 3,
    "date": "2026-12-17",
    "gender": "girls",
    "home": {
     "name": "ALA - Vistancia",
     "program": "14711"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2532876",
    "level": "Varsity",
    "location": "American Leadership Academy - Vistancia",
@@ -23168,14 +22979,14 @@
     "name": "Gilbert Classical",
     "program": "3712"
    },
-   "away_score": null,
+   "away_score": 7,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Apache Junction",
     "program": "1856"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2542235",
    "level": "Varsity",
    "location": "Apache Junction High School",
@@ -23189,14 +23000,14 @@
     "name": "Gilbert Classical",
     "program": "3713"
    },
-   "away_score": null,
+   "away_score": 6,
    "date": "2026-12-17",
    "gender": "girls",
    "home": {
     "name": "Apache Junction",
     "program": "1857"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2542236",
    "level": "Varsity",
    "location": "Apache Junction High School",
@@ -23210,14 +23021,14 @@
     "name": "Tanque Verde",
     "program": "461"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-17",
    "gender": "girls",
    "home": {
     "name": "Tucson",
     "program": "423"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2578704",
    "level": "Varsity",
    "location": "Tucson High Magnet School",
@@ -23231,14 +23042,14 @@
     "name": "Nogales",
     "program": "449"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-17",
    "gender": "girls",
    "home": {
     "name": "Sahuarita",
     "program": "454"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2578706",
    "level": "Varsity",
    "location": "Tucson High Magnet School",
@@ -23252,14 +23063,14 @@
     "name": "Marana",
     "program": "2880"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-17",
    "gender": "girls",
    "home": {
     "name": "Mica Mountain",
     "program": "12574"
    },
-   "home_score": null,
+   "home_score": 6,
    "id": "2578707",
    "level": "Varsity",
    "location": "Sabino High School",
@@ -23273,14 +23084,14 @@
     "name": "Empire",
     "program": "414"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Salpointe Catholic",
     "program": "3696"
    },
-   "home_score": null,
+   "home_score": 7,
    "id": "2578848",
    "level": "Varsity",
    "location": "Tucson High Magnet School",
@@ -23294,14 +23105,14 @@
     "name": "Flowing Wells",
     "program": "399"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Mica Mountain",
     "program": "12573"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2578849",
    "level": "Varsity",
    "location": "Sabino High School",
@@ -23315,14 +23126,14 @@
     "name": "Coolidge",
     "program": "3867"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Pueblo",
     "program": "397"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2578850",
    "level": "Varsity",
    "location": "Tucson High Magnet School",
@@ -23336,14 +23147,14 @@
     "name": "Cienega",
     "program": "2837"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-17",
    "gender": "boys",
    "home": {
     "name": "Tanque Verde",
     "program": "418"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2578852",
    "level": "Varsity",
    "location": "Sabino High School",
@@ -23357,14 +23168,14 @@
     "name": "Maricopa",
     "program": "1663"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-18",
    "gender": "girls",
    "home": {
     "name": "Cibola",
     "program": "428"
    },
-   "home_score": null,
+   "home_score": 4,
    "id": "2463884",
    "level": "Varsity",
    "location": "Cibola High School",
@@ -23378,14 +23189,14 @@
     "name": "Sandra Day O'Connor",
     "program": "2688"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-18",
    "gender": "boys",
    "home": {
     "name": "Desert Vista",
     "program": "2035"
    },
-   "home_score": null,
+   "home_score": 5,
    "id": "2463998",
    "level": "Varsity",
    "location": "Desert Vista High School",
@@ -23399,14 +23210,14 @@
     "name": "Kofa",
     "program": "3222"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-18",
    "gender": "girls",
    "home": {
     "name": "Gila Ridge",
     "program": "3540"
    },
-   "home_score": null,
+   "home_score": 8,
    "id": "2464059",
    "level": "Varsity",
    "location": "Gila Ridge High School",
@@ -23441,14 +23252,14 @@
     "name": "Skyline",
     "program": "2102"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-18",
    "gender": "girls",
    "home": {
     "name": "Verrado",
     "program": "3614"
    },
-   "home_score": null,
+   "home_score": 17,
    "id": "2474338",
    "level": "Varsity",
    "location": "Verrado High School",
@@ -23462,14 +23273,14 @@
     "name": "Bradshaw Mountain",
     "program": "2185"
    },
-   "away_score": null,
+   "away_score": 5,
    "date": "2026-12-18",
    "gender": "girls",
    "home": {
     "name": "Estrella Foothills",
     "program": "3082"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2492355",
    "level": "Varsity",
    "location": "Estrella Foothills High School",
@@ -23483,14 +23294,14 @@
     "name": "Marcos de Niza",
     "program": "1732"
    },
-   "away_score": null,
+   "away_score": 4,
    "date": "2026-12-18",
    "gender": "boys",
    "home": {
     "name": "Mingus Union",
     "program": "411"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2493676",
    "level": "Varsity",
    "location": "Mingus Union High School",
@@ -23504,14 +23315,14 @@
     "name": "St. Mary's",
     "program": "2014"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-18",
    "gender": "boys",
    "home": {
     "name": "ALA - Gilbert North",
     "program": "11435"
    },
-   "home_score": null,
+   "home_score": 8,
    "id": "2497297",
    "level": "Varsity",
    "location": "American Leadership Academy - Gilbert",
@@ -23525,14 +23336,14 @@
     "name": "Catalina Foothills",
     "program": "1008"
    },
-   "away_score": null,
+   "away_score": 4,
    "date": "2026-12-18",
    "gender": "boys",
    "home": {
     "name": "Mountain View (Marana)",
     "program": "394"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2506110",
    "level": "Varsity",
    "location": "Mountain View (Marana) High School",
@@ -23546,14 +23357,14 @@
     "name": "Mountain View (Marana)",
     "program": "439"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-18",
    "gender": "girls",
    "home": {
     "name": "Catalina Foothills",
     "program": "1009"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2506112",
    "level": "Varsity",
    "location": "Catalina Foothills High School",
@@ -23567,14 +23378,14 @@
     "name": "Gilbert Christian",
     "program": "3803"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-18",
    "gender": "boys",
    "home": {
     "name": "Benjamin Franklin",
     "program": "4354"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2522360",
    "level": "Varsity",
    "location": "Benjamin Franklin High School",
@@ -23588,14 +23399,14 @@
     "name": "Benjamin Franklin",
     "program": "4355"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-18",
    "gender": "girls",
    "home": {
     "name": "Gilbert Christian",
     "program": "7394"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2522362",
    "level": "Varsity",
    "location": "Gilbert Christian High School",
@@ -23609,14 +23420,14 @@
     "name": "Kingman Academy",
     "program": "9175"
    },
-   "away_score": null,
+   "away_score": 4,
    "date": "2026-12-18",
    "gender": "boys",
    "home": {
     "name": "San Miguel",
     "program": "6323"
    },
-   "home_score": null,
+   "home_score": 10,
    "id": "2530490",
    "level": "Varsity",
    "location": "Kino Sports North Soccer Stadium Complex",
@@ -23630,14 +23441,14 @@
     "name": "San Miguel",
     "program": "7365"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-18",
    "gender": "girls",
    "home": {
     "name": "Kingman Academy",
     "program": "9176"
    },
-   "home_score": null,
+   "home_score": 5,
    "id": "2530491",
    "level": "Varsity",
    "location": "Kingman High School",
@@ -23651,14 +23462,14 @@
     "name": "Tempe Prep",
     "program": "1466"
    },
-   "away_score": null,
+   "away_score": 6,
    "date": "2026-12-18",
    "gender": "girls",
    "home": {
     "name": "Maryvale Prep",
     "program": "13758"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2568995",
    "level": "Varsity",
    "location": "Maryvale Prep Academy",
@@ -23672,14 +23483,14 @@
     "name": "Arete Prep",
     "program": "4003"
    },
-   "away_score": null,
+   "away_score": 4,
    "date": "2026-12-18",
    "gender": "girls",
    "home": {
     "name": "North Phoenix Preparatory",
     "program": "7744"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2578522",
    "level": "Varsity",
    "location": "North Phoenix Preparatory",
@@ -23693,14 +23504,14 @@
     "name": "Mica Mountain",
     "program": "12574"
    },
-   "away_score": null,
+   "away_score": 10,
    "date": "2026-12-18",
    "gender": "girls",
    "home": {
     "name": "Sahuaro",
     "program": "445"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2578708",
    "level": "Varsity",
    "location": "Sabino High School",
@@ -23714,14 +23525,14 @@
     "name": "Marana",
     "program": "2880"
    },
-   "away_score": null,
+   "away_score": 6,
    "date": "2026-12-18",
    "gender": "girls",
    "home": {
     "name": "Desert View",
     "program": "2859"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2578712",
    "level": "Varsity",
    "location": "Sabino High School",
@@ -23735,14 +23546,14 @@
     "name": "Marana",
     "program": "2880"
    },
-   "away_score": null,
+   "away_score": 7,
    "date": "2026-12-18",
    "gender": "girls",
    "home": {
     "name": "Sahuaro",
     "program": "445"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2578723",
    "level": "Varsity",
    "location": "Sabino High School",
@@ -23756,14 +23567,14 @@
     "name": "Mica Mountain",
     "program": "12574"
    },
-   "away_score": null,
+   "away_score": 11,
    "date": "2026-12-18",
    "gender": "girls",
    "home": {
     "name": "Desert View",
     "program": "2859"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2578732",
    "level": "Varsity",
    "location": "Sabino High School",
@@ -23777,14 +23588,14 @@
     "name": "Sahuarita",
     "program": "454"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-18",
    "gender": "girls",
    "home": {
     "name": "Tanque Verde",
     "program": "461"
    },
-   "home_score": null,
+   "home_score": 6,
    "id": "2578738",
    "level": "Varsity",
    "location": "Tucson High Magnet School",
@@ -23798,14 +23609,14 @@
     "name": "Sahuarita",
     "program": "454"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-18",
    "gender": "girls",
    "home": {
     "name": "Tucson",
     "program": "423"
    },
-   "home_score": null,
+   "home_score": 6,
    "id": "2578743",
    "level": "Varsity",
    "location": "Tucson High Magnet School",
@@ -23819,14 +23630,14 @@
     "name": "Nogales",
     "program": "449"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-18",
    "gender": "girls",
    "home": {
     "name": "Tanque Verde",
     "program": "461"
    },
-   "home_score": null,
+   "home_score": 5,
    "id": "2578750",
    "level": "Varsity",
    "location": "Tucson High Magnet School",
@@ -23840,14 +23651,14 @@
     "name": "Nogales",
     "program": "449"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-18",
    "gender": "girls",
    "home": {
     "name": "Tucson",
     "program": "423"
    },
-   "home_score": null,
+   "home_score": 6,
    "id": "2578752",
    "level": "Varsity",
    "location": "Tucson High Magnet School",
@@ -23861,14 +23672,14 @@
     "name": "Pueblo",
     "program": "397"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-18",
    "gender": "boys",
    "home": {
     "name": "Tucson",
     "program": "378"
    },
-   "home_score": null,
+   "home_score": 5,
    "id": "2578853",
    "level": "Varsity",
    "location": "Tucson High Magnet School",
@@ -23882,14 +23693,14 @@
     "name": "Tanque Verde",
     "program": "418"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-18",
    "gender": "boys",
    "home": {
     "name": "Sabino",
     "program": "2644"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2578854",
    "level": "Varsity",
    "location": "Sabino High School",
@@ -23903,14 +23714,14 @@
     "name": "Empire",
     "program": "414"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-18",
    "gender": "boys",
    "home": {
     "name": "Sahuarita",
     "program": "409"
    },
-   "home_score": null,
+   "home_score": 4,
    "id": "2578855",
    "level": "Varsity",
    "location": "Tucson High Magnet School",
@@ -23924,14 +23735,14 @@
     "name": "Mica Mountain",
     "program": "12573"
    },
-   "away_score": null,
+   "away_score": 13,
    "date": "2026-12-18",
    "gender": "boys",
    "home": {
     "name": "Sahuaro",
     "program": "400"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2578856",
    "level": "Varsity",
    "location": "Sabino High School",
@@ -23945,14 +23756,14 @@
     "name": "Coolidge",
     "program": "3867"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-18",
    "gender": "boys",
    "home": {
     "name": "Tucson",
     "program": "378"
    },
-   "home_score": null,
+   "home_score": 8,
    "id": "2578857",
    "level": "Varsity",
    "location": "Tucson High Magnet School",
@@ -23966,14 +23777,14 @@
     "name": "Cienega",
     "program": "2837"
    },
-   "away_score": null,
+   "away_score": 4,
    "date": "2026-12-18",
    "gender": "boys",
    "home": {
     "name": "Sabino",
     "program": "2644"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2578858",
    "level": "Varsity",
    "location": "Sabino High School",
@@ -23987,14 +23798,14 @@
     "name": "Salpointe Catholic",
     "program": "3696"
    },
-   "away_score": null,
+   "away_score": 8,
    "date": "2026-12-18",
    "gender": "boys",
    "home": {
     "name": "Sahuarita",
     "program": "409"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2578859",
    "level": "Varsity",
    "location": "Tucson High Magnet School",
@@ -24008,14 +23819,14 @@
     "name": "Flowing Wells",
     "program": "399"
    },
-   "away_score": null,
+   "away_score": 6,
    "date": "2026-12-18",
    "gender": "boys",
    "home": {
     "name": "Sahuaro",
     "program": "400"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2578860",
    "level": "Varsity",
    "location": "Sabino High School",
@@ -24029,14 +23840,14 @@
     "name": "San Luis",
     "program": "381"
    },
-   "away_score": null,
+   "away_score": 5,
    "date": "2026-12-18",
    "gender": "boys",
    "home": {
     "name": "Gila Ridge",
     "program": "3539"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2578879",
    "level": "Varsity",
    "location": "San Luis High School",
@@ -24050,14 +23861,14 @@
     "name": "Somerton",
     "program": "13779"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-18",
    "gender": "boys",
    "home": {
     "name": "Cibola",
     "program": "383"
    },
-   "home_score": null,
+   "home_score": 4,
    "id": "2578881",
    "level": "Varsity",
    "location": "San Luis High School",
@@ -24071,14 +23882,14 @@
     "name": "Kofa",
     "program": "3221"
    },
-   "away_score": null,
+   "away_score": 2,
    "date": "2026-12-18",
    "gender": "boys",
    "home": {
     "name": "Cibola",
     "program": "383"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2578883",
    "level": "Varsity",
    "location": "San Luis High School",
@@ -24092,14 +23903,14 @@
     "name": "Somerton",
     "program": "13779"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-18",
    "gender": "boys",
    "home": {
     "name": "Gila Ridge",
     "program": "3539"
    },
-   "home_score": null,
+   "home_score": 3,
    "id": "2578884",
    "level": "Varsity",
    "location": "San Luis High School",
@@ -24113,14 +23924,14 @@
     "name": "Kofa",
     "program": "3221"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-18",
    "gender": "boys",
    "home": {
     "name": "San Luis",
     "program": "381"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2578888",
    "level": "Varsity",
    "location": "San Luis High School",
@@ -24131,17 +23942,185 @@
   },
   {
    "away": {
+    "name": "Mica Mountain",
+    "program": "12574"
+   },
+   "away_score": 3,
+   "date": "2026-12-19",
+   "gender": "girls",
+   "home": {
+    "name": "Tucson",
+    "program": "423"
+   },
+   "home_score": 0,
+   "id": "2578753",
+   "level": "Varsity",
+   "location": "Tucson High Magnet School",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "17:00"
+  },
+  {
+   "away": {
+    "name": "Sabino",
+    "program": "2644"
+   },
+   "away_score": 3,
+   "date": "2026-12-19",
+   "gender": "boys",
+   "home": {
+    "name": "Coolidge",
+    "program": "3867"
+   },
+   "home_score": 1,
+   "id": "2578861",
+   "level": "Varsity",
+   "location": "Tucson High Magnet School",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "08:00"
+  },
+  {
+   "away": {
+    "name": "Mica Mountain",
+    "program": "12573"
+   },
+   "away_score": 2,
+   "date": "2026-12-19",
+   "gender": "boys",
+   "home": {
+    "name": "Salpointe Catholic",
+    "program": "3696"
+   },
+   "home_score": 3,
+   "id": "2578862",
+   "level": "Varsity",
+   "location": "Tucson High Magnet School",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "09:30"
+  },
+  {
+   "away": {
+    "name": "Tanque Verde",
+    "program": "418"
+   },
+   "away_score": 1,
+   "date": "2026-12-19",
+   "gender": "boys",
+   "home": {
+    "name": "Tucson",
+    "program": "378"
+   },
+   "home_score": 3,
+   "id": "2578863",
+   "level": "Varsity",
+   "location": "Tucson High Magnet School",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "11:00"
+  },
+  {
+   "away": {
+    "name": "Cienega",
+    "program": "2837"
+   },
+   "away_score": 1,
+   "date": "2026-12-19",
+   "gender": "boys",
+   "home": {
+    "name": "Pueblo",
+    "program": "397"
+   },
+   "home_score": 2,
+   "id": "2578864",
+   "level": "Varsity",
+   "location": "Tucson High Magnet School",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "12:30"
+  },
+  {
+   "away": {
+    "name": "Flowing Wells",
+    "program": "399"
+   },
+   "away_score": 5,
+   "date": "2026-12-19",
+   "gender": "boys",
+   "home": {
+    "name": "Sahuarita",
+    "program": "409"
+   },
+   "home_score": 1,
+   "id": "2578865",
+   "level": "Varsity",
+   "location": "Tucson High Magnet School",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "14:00"
+  },
+  {
+   "away": {
+    "name": "Sahuaro",
+    "program": "400"
+   },
+   "away_score": 2,
+   "date": "2026-12-19",
+   "gender": "boys",
+   "home": {
+    "name": "Empire",
+    "program": "414"
+   },
+   "home_score": 0,
+   "id": "2578866",
+   "level": "Varsity",
+   "location": "Tucson High Magnet School",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "15:30"
+  },
+  {
+   "away": {
+    "name": "Salpointe Catholic",
+    "program": "3696"
+   },
+   "away_score": 2,
+   "date": "2026-12-19",
+   "gender": "boys",
+   "home": {
+    "name": "Tucson",
+    "program": "378"
+   },
+   "home_score": 1,
+   "id": "2578867",
+   "level": "Varsity",
+   "location": "Tucson High Magnet School",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "18:30"
+  },
+  {
+   "away": {
     "name": "San Luis",
     "program": "381"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-19",
    "gender": "boys",
    "home": {
     "name": "Somerton",
     "program": "13779"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2578887",
    "level": "Varsity",
    "location": "San Luis High School",
@@ -24155,14 +24134,14 @@
     "name": "Kofa",
     "program": "3221"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-19",
    "gender": "boys",
    "home": {
     "name": "Gila Ridge",
     "program": "3539"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2578889",
    "level": "Varsity",
    "location": "San Luis High School",
@@ -24197,14 +24176,14 @@
     "name": "Kofa",
     "program": "3221"
    },
-   "away_score": null,
+   "away_score": 1,
    "date": "2026-12-19",
    "gender": "boys",
    "home": {
     "name": "Somerton",
     "program": "13779"
    },
-   "home_score": null,
+   "home_score": 0,
    "id": "2578892",
    "level": "Varsity",
    "location": "San Luis High School",
@@ -24218,14 +24197,14 @@
     "name": "Cibola",
     "program": "383"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-19",
    "gender": "boys",
    "home": {
     "name": "San Luis",
     "program": "381"
    },
-   "home_score": null,
+   "home_score": 1,
    "id": "2578894",
    "level": "Varsity",
    "location": "San Luis High School",
@@ -24327,8 +24306,8 @@
    "date": "2026-12-28",
    "gender": "girls",
    "home": {
-    "name": "Valley Vista",
-    "program": "1509"
+    "name": "Willow Canyon",
+    "program": "1528"
    },
    "home_score": null,
    "id": "2582410",
@@ -24348,8 +24327,8 @@
    "date": "2026-12-28",
    "gender": "girls",
    "home": {
-    "name": "Willow Canyon",
-    "program": "1528"
+    "name": "Valley Vista",
+    "program": "1509"
    },
    "home_score": null,
    "id": "2582411",
@@ -24572,6 +24551,762 @@
   },
   {
    "away": {
+    "name": "Westwood",
+    "program": "2123"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "boys",
+   "home": {
+    "name": "AZ College Prep",
+    "program": "8035"
+   },
+   "home_score": null,
+   "id": "2594270",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "09:00"
+  },
+  {
+   "away": {
+    "name": "Shadow Ridge",
+    "program": "1809"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "boys",
+   "home": {
+    "name": "Liberty",
+    "program": "3745"
+   },
+   "home_score": null,
+   "id": "2594271",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "09:00"
+  },
+  {
+   "away": {
+    "name": "Apache Junction",
+    "program": "1856"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "boys",
+   "home": {
+    "name": "Saguaro",
+    "program": "1712"
+   },
+   "home_score": null,
+   "id": "2594272",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "09:00"
+  },
+  {
+   "away": {
+    "name": "Gilbert Christian",
+    "program": "3803"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "boys",
+   "home": {
+    "name": "Dobson",
+    "program": "2392"
+   },
+   "home_score": null,
+   "id": "2594274",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "09:00"
+  },
+  {
+   "away": {
+    "name": "Desert Vista",
+    "program": "2035"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "boys",
+   "home": {
+    "name": "Tolleson Union",
+    "program": "3347"
+   },
+   "home_score": null,
+   "id": "2594275",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "09:00"
+  },
+  {
+   "away": {
+    "name": "Sunnyside",
+    "program": "387"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "boys",
+   "home": {
+    "name": "Gilbert",
+    "program": "380"
+   },
+   "home_score": null,
+   "id": "2594276",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "09:00"
+  },
+  {
+   "away": {
+    "name": "Willow Canyon",
+    "program": "1527"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "boys",
+   "home": {
+    "name": "ALA - Gilbert North",
+    "program": "11435"
+   },
+   "home_score": null,
+   "id": "2594284",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "11:00"
+  },
+  {
+   "away": {
+    "name": "Horizon",
+    "program": "391"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "boys",
+   "home": {
+    "name": "West Point",
+    "program": "12221"
+   },
+   "home_score": null,
+   "id": "2594296",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "11:00"
+  },
+  {
+   "away": {
+    "name": "TBD",
+    "program": null
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "boys",
+   "home": {
+    "name": "Casteel",
+    "program": "7732"
+   },
+   "home_score": null,
+   "id": "2594297",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "11:00"
+  },
+  {
+   "away": {
+    "name": "Queen Creek",
+    "program": "4046"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "boys",
+   "home": {
+    "name": "Cactus Canyon",
+    "program": "3036"
+   },
+   "home_score": null,
+   "id": "2594298",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "11:00"
+  },
+  {
+   "away": {
+    "name": "Chandler",
+    "program": "377"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "boys",
+   "home": {
+    "name": "Campo Verde",
+    "program": "2456"
+   },
+   "home_score": null,
+   "id": "2594299",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "11:00"
+  },
+  {
+   "away": {
+    "name": "Washington",
+    "program": "1751"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "boys",
+   "home": {
+    "name": "Corona del Sol",
+    "program": "1791"
+   },
+   "home_score": null,
+   "id": "2594300",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "11:00"
+  },
+  {
+   "away": {
+    "name": "Shadow Ridge",
+    "program": "1809"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "boys",
+   "home": {
+    "name": "AZ College Prep",
+    "program": "8035"
+   },
+   "home_score": null,
+   "id": "2594314",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "13:00"
+  },
+  {
+   "away": {
+    "name": "Liberty",
+    "program": "3745"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "boys",
+   "home": {
+    "name": "Westwood",
+    "program": "2123"
+   },
+   "home_score": null,
+   "id": "2594315",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "13:00"
+  },
+  {
+   "away": {
+    "name": "Gilbert Christian",
+    "program": "3803"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "boys",
+   "home": {
+    "name": "Saguaro",
+    "program": "1712"
+   },
+   "home_score": null,
+   "id": "2594316",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "13:00"
+  },
+  {
+   "away": {
+    "name": "Dobson",
+    "program": "2392"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "boys",
+   "home": {
+    "name": "Apache Junction",
+    "program": "1856"
+   },
+   "home_score": null,
+   "id": "2594317",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "13:00"
+  },
+  {
+   "away": {
+    "name": "Sunnyside",
+    "program": "387"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "boys",
+   "home": {
+    "name": "Tolleson Union",
+    "program": "3347"
+   },
+   "home_score": null,
+   "id": "2594318",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "13:00"
+  },
+  {
+   "away": {
+    "name": "Gilbert",
+    "program": "380"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "boys",
+   "home": {
+    "name": "Desert Vista",
+    "program": "2035"
+   },
+   "home_score": null,
+   "id": "2594319",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "13:00"
+  },
+  {
+   "away": {
+    "name": "Horizon",
+    "program": "391"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "boys",
+   "home": {
+    "name": "ALA - Gilbert North",
+    "program": "11435"
+   },
+   "home_score": null,
+   "id": "2594320",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "15:00"
+  },
+  {
+   "away": {
+    "name": "West Point",
+    "program": "12221"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "boys",
+   "home": {
+    "name": "Willow Canyon",
+    "program": "1527"
+   },
+   "home_score": null,
+   "id": "2594323",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "15:00"
+  },
+  {
+   "away": {
+    "name": "Casteel",
+    "program": "7732"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "boys",
+   "home": {
+    "name": "Cactus Canyon",
+    "program": "3036"
+   },
+   "home_score": null,
+   "id": "2594324",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "15:00"
+  },
+  {
+   "away": {
+    "name": "Queen Creek",
+    "program": "4046"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "boys",
+   "home": {
+    "name": "TBD",
+    "program": null
+   },
+   "home_score": null,
+   "id": "2594325",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "15:00"
+  },
+  {
+   "away": {
+    "name": "Washington",
+    "program": "1751"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "boys",
+   "home": {
+    "name": "Campo Verde",
+    "program": "2456"
+   },
+   "home_score": null,
+   "id": "2594326",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "15:00"
+  },
+  {
+   "away": {
+    "name": "Corona del Sol",
+    "program": "1791"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "boys",
+   "home": {
+    "name": "Chandler",
+    "program": "377"
+   },
+   "home_score": null,
+   "id": "2594327",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "15:00"
+  },
+  {
+   "away": {
+    "name": "Pinnacle",
+    "program": "3561"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "girls",
+   "home": {
+    "name": "Campo Verde",
+    "program": "2457"
+   },
+   "home_score": null,
+   "id": "2594351",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "09:00"
+  },
+  {
+   "away": {
+    "name": "Notre Dame Prep",
+    "program": "2980"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "girls",
+   "home": {
+    "name": "Hamilton",
+    "program": "2058"
+   },
+   "home_score": null,
+   "id": "2594352",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "09:00"
+  },
+  {
+   "away": {
+    "name": "Horizon",
+    "program": "436"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "girls",
+   "home": {
+    "name": "Higley",
+    "program": "2478"
+   },
+   "home_score": null,
+   "id": "2594353",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "11:00"
+  },
+  {
+   "away": {
+    "name": "Cienega",
+    "program": "2838"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "girls",
+   "home": {
+    "name": "Westwood",
+    "program": "2124"
+   },
+   "home_score": null,
+   "id": "2594354",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "11:00"
+  },
+  {
+   "away": {
+    "name": "Corona del Sol",
+    "program": "1792"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "girls",
+   "home": {
+    "name": "Chandler",
+    "program": "422"
+   },
+   "home_score": null,
+   "id": "2594355",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "11:00"
+  },
+  {
+   "away": {
+    "name": "Pinnacle",
+    "program": "3561"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "girls",
+   "home": {
+    "name": "Hamilton",
+    "program": "2058"
+   },
+   "home_score": null,
+   "id": "2594356",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "13:00"
+  },
+  {
+   "away": {
+    "name": "Highland",
+    "program": "1308"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "girls",
+   "home": {
+    "name": "Notre Dame Prep",
+    "program": "2980"
+   },
+   "home_score": null,
+   "id": "2594357",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "13:00"
+  },
+  {
+   "away": {
+    "name": "Gilbert",
+    "program": "425"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "girls",
+   "home": {
+    "name": "Eastmark",
+    "program": "12249"
+   },
+   "home_score": null,
+   "id": "2594358",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "11:00"
+  },
+  {
+   "away": {
+    "name": "Higley",
+    "program": "2478"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "girls",
+   "home": {
+    "name": "Gilbert",
+    "program": "425"
+   },
+   "home_score": null,
+   "id": "2594359",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "15:00"
+  },
+  {
+   "away": {
+    "name": "Horizon",
+    "program": "436"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "girls",
+   "home": {
+    "name": "Eastmark",
+    "program": "12249"
+   },
+   "home_score": null,
+   "id": "2594360",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "15:00"
+  },
+  {
+   "away": {
+    "name": "Westwood",
+    "program": "2124"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "girls",
+   "home": {
+    "name": "Corona del Sol",
+    "program": "1792"
+   },
+   "home_score": null,
+   "id": "2594361",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "15:00"
+  },
+  {
+   "away": {
+    "name": "Chandler",
+    "program": "422"
+   },
+   "away_score": null,
+   "date": "2026-12-28",
+   "gender": "girls",
+   "home": {
+    "name": "Cienega",
+    "program": "2838"
+   },
+   "home_score": null,
+   "id": "2594362",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "15:00"
+  },
+  {
+   "away": {
     "name": "Apollo",
     "program": "1350"
    },
@@ -24635,8 +25370,8 @@
   },
   {
    "away": {
-    "name": "Valley Vista",
-    "program": "1509"
+    "name": "Willow Canyon",
+    "program": "1528"
    },
    "away_score": null,
    "date": "2026-12-29",
@@ -24677,8 +25412,8 @@
   },
   {
    "away": {
-    "name": "Willow Canyon",
-    "program": "1528"
+    "name": "Valley Vista",
+    "program": "1509"
    },
    "away_score": null,
    "date": "2026-12-29",
@@ -24737,6 +25472,426 @@
     "Invitational"
    ],
    "time": "12:00"
+  },
+  {
+   "away": {
+    "name": "Queen Creek",
+    "program": "4046"
+   },
+   "away_score": null,
+   "date": "2026-12-29",
+   "gender": "boys",
+   "home": {
+    "name": "Casteel",
+    "program": "7732"
+   },
+   "home_score": null,
+   "id": "2594328",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "09:00"
+  },
+  {
+   "away": {
+    "name": "Cactus Canyon",
+    "program": "3036"
+   },
+   "away_score": null,
+   "date": "2026-12-29",
+   "gender": "boys",
+   "home": {
+    "name": "TBD",
+    "program": null
+   },
+   "home_score": null,
+   "id": "2594329",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "09:00"
+  },
+  {
+   "away": {
+    "name": "ALA - Gilbert North",
+    "program": "11435"
+   },
+   "away_score": null,
+   "date": "2026-12-29",
+   "gender": "boys",
+   "home": {
+    "name": "West Point",
+    "program": "12221"
+   },
+   "home_score": null,
+   "id": "2594330",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "09:00"
+  },
+  {
+   "away": {
+    "name": "Willow Canyon",
+    "program": "1527"
+   },
+   "away_score": null,
+   "date": "2026-12-29",
+   "gender": "boys",
+   "home": {
+    "name": "Horizon",
+    "program": "391"
+   },
+   "home_score": null,
+   "id": "2594331",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "09:00"
+  },
+  {
+   "away": {
+    "name": "Campo Verde",
+    "program": "2456"
+   },
+   "away_score": null,
+   "date": "2026-12-29",
+   "gender": "boys",
+   "home": {
+    "name": "Corona del Sol",
+    "program": "1791"
+   },
+   "home_score": null,
+   "id": "2594332",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "09:00"
+  },
+  {
+   "away": {
+    "name": "Chandler",
+    "program": "377"
+   },
+   "away_score": null,
+   "date": "2026-12-29",
+   "gender": "boys",
+   "home": {
+    "name": "Washington",
+    "program": "1751"
+   },
+   "home_score": null,
+   "id": "2594333",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "09:00"
+  },
+  {
+   "away": {
+    "name": "Saguaro",
+    "program": "1712"
+   },
+   "away_score": null,
+   "date": "2026-12-29",
+   "gender": "boys",
+   "home": {
+    "name": "Dobson",
+    "program": "2392"
+   },
+   "home_score": null,
+   "id": "2594334",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "09:00"
+  },
+  {
+   "away": {
+    "name": "Apache Junction",
+    "program": "1856"
+   },
+   "away_score": null,
+   "date": "2026-12-29",
+   "gender": "boys",
+   "home": {
+    "name": "Gilbert Christian",
+    "program": "3803"
+   },
+   "home_score": null,
+   "id": "2594335",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "09:00"
+  },
+  {
+   "away": {
+    "name": "AZ College Prep",
+    "program": "8035"
+   },
+   "away_score": null,
+   "date": "2026-12-29",
+   "gender": "boys",
+   "home": {
+    "name": "Liberty",
+    "program": "3745"
+   },
+   "home_score": null,
+   "id": "2594336",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "11:00"
+  },
+  {
+   "away": {
+    "name": "Westwood",
+    "program": "2123"
+   },
+   "away_score": null,
+   "date": "2026-12-29",
+   "gender": "boys",
+   "home": {
+    "name": "Shadow Ridge",
+    "program": "1809"
+   },
+   "home_score": null,
+   "id": "2594337",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "11:00"
+  },
+  {
+   "away": {
+    "name": "Tolleson Union",
+    "program": "3347"
+   },
+   "away_score": null,
+   "date": "2026-12-29",
+   "gender": "boys",
+   "home": {
+    "name": "Gilbert",
+    "program": "380"
+   },
+   "home_score": null,
+   "id": "2594338",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "11:00"
+  },
+  {
+   "away": {
+    "name": "Desert Vista",
+    "program": "2035"
+   },
+   "away_score": null,
+   "date": "2026-12-29",
+   "gender": "boys",
+   "home": {
+    "name": "Sunnyside",
+    "program": "387"
+   },
+   "home_score": null,
+   "id": "2594339",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "11:00"
+  },
+  {
+   "away": {
+    "name": "Gilbert",
+    "program": "425"
+   },
+   "away_score": null,
+   "date": "2026-12-29",
+   "gender": "girls",
+   "home": {
+    "name": "Horizon",
+    "program": "436"
+   },
+   "home_score": null,
+   "id": "2594363",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "11:00"
+  },
+  {
+   "away": {
+    "name": "Hamilton",
+    "program": "2058"
+   },
+   "away_score": null,
+   "date": "2026-12-29",
+   "gender": "girls",
+   "home": {
+    "name": "Highland",
+    "program": "1308"
+   },
+   "home_score": null,
+   "id": "2594364",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "11:00"
+  },
+  {
+   "away": {
+    "name": "Notre Dame Prep",
+    "program": "2980"
+   },
+   "away_score": null,
+   "date": "2026-12-29",
+   "gender": "girls",
+   "home": {
+    "name": "Campo Verde",
+    "program": "2457"
+   },
+   "home_score": null,
+   "id": "2594365",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "11:00"
+  },
+  {
+   "away": {
+    "name": "Eastmark",
+    "program": "12249"
+   },
+   "away_score": null,
+   "date": "2026-12-29",
+   "gender": "girls",
+   "home": {
+    "name": "Higley",
+    "program": "2478"
+   },
+   "home_score": null,
+   "id": "2594366",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "11:00"
+  },
+  {
+   "away": {
+    "name": "Chandler",
+    "program": "422"
+   },
+   "away_score": null,
+   "date": "2026-12-29",
+   "gender": "girls",
+   "home": {
+    "name": "Westwood",
+    "program": "2124"
+   },
+   "home_score": null,
+   "id": "2594367",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "11:00"
+  },
+  {
+   "away": {
+    "name": "Corona del Sol",
+    "program": "1792"
+   },
+   "away_score": null,
+   "date": "2026-12-29",
+   "gender": "girls",
+   "home": {
+    "name": "Cienega",
+    "program": "2838"
+   },
+   "home_score": null,
+   "id": "2594368",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "11:00"
+  },
+  {
+   "away": {
+    "name": "Highland",
+    "program": "1308"
+   },
+   "away_score": null,
+   "date": "2026-12-29",
+   "gender": "girls",
+   "home": {
+    "name": "Pinnacle",
+    "program": "3561"
+   },
+   "home_score": null,
+   "id": "2594369",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "15:00"
+  },
+  {
+   "away": {
+    "name": "Campo Verde",
+    "program": "2457"
+   },
+   "away_score": null,
+   "date": "2026-12-29",
+   "gender": "girls",
+   "home": {
+    "name": "Hamilton",
+    "program": "2058"
+   },
+   "home_score": null,
+   "id": "2594370",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "15:00"
   },
   {
    "away": {
@@ -24810,8 +25965,8 @@
    "date": "2026-12-30",
    "gender": "girls",
    "home": {
-    "name": "Valley Vista",
-    "program": "1509"
+    "name": "Willow Canyon",
+    "program": "1528"
    },
    "home_score": null,
    "id": "2582415",
@@ -24821,27 +25976,6 @@
     "Invitational"
    ],
    "time": "10:45"
-  },
-  {
-   "away": {
-    "name": "Glendale",
-    "program": "2246"
-   },
-   "away_score": null,
-   "date": "2026-12-30",
-   "gender": "girls",
-   "home": {
-    "name": "Willow Canyon",
-    "program": "1528"
-   },
-   "home_score": null,
-   "id": "2582416",
-   "level": "Varsity",
-   "location": "Independence High School",
-   "tags": [
-    "Invitational"
-   ],
-   "time": "14:15"
   },
   {
    "away": {
@@ -24856,6 +25990,27 @@
     "program": "2900"
    },
    "home_score": null,
+   "id": "2582416",
+   "level": "Varsity",
+   "location": "Independence High School",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "14:15"
+  },
+  {
+   "away": {
+    "name": "Glendale",
+    "program": "2246"
+   },
+   "away_score": null,
+   "date": "2026-12-30",
+   "gender": "girls",
+   "home": {
+    "name": "Valley Vista",
+    "program": "1509"
+   },
+   "home_score": null,
    "id": "2582417",
    "level": "Varsity",
    "location": "Independence High School",
@@ -24863,6 +26018,48 @@
     "Invitational"
    ],
    "time": "17:45"
+  },
+  {
+   "away": {
+    "name": "Notre Dame Prep",
+    "program": "2980"
+   },
+   "away_score": null,
+   "date": "2026-12-30",
+   "gender": "girls",
+   "home": {
+    "name": "Pinnacle",
+    "program": "3561"
+   },
+   "home_score": null,
+   "id": "2594373",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "09:00"
+  },
+  {
+   "away": {
+    "name": "Campo Verde",
+    "program": "2457"
+   },
+   "away_score": null,
+   "date": "2026-12-30",
+   "gender": "girls",
+   "home": {
+    "name": "Highland",
+    "program": "1308"
+   },
+   "home_score": null,
+   "id": "2594374",
+   "level": "Varsity",
+   "location": "Arizona Athletic Grounds",
+   "tags": [
+    "Invitational"
+   ],
+   "time": "09:00"
   },
   {
    "away": {
@@ -24879,7 +26076,7 @@
    "home_score": null,
    "id": "2440288",
    "level": "Varsity",
-   "location": "Tempe Sports Complex",
+   "location": "Anthem Preparatory Academy",
    "tags": [
     "Region"
    ],
@@ -24900,7 +26097,7 @@
    "home_score": null,
    "id": "2440289",
    "level": "Varsity",
-   "location": "Tempe Sports Complex",
+   "location": "Anthem Preparatory Academy",
    "tags": [
     "Region"
    ],
@@ -25030,7 +26227,7 @@
    "tags": [
     "Region"
    ],
-   "time": "18:00"
+   "time": "16:00"
   },
   {
    "away": {
@@ -28302,11 +29499,11 @@
    "home_score": null,
    "id": "2447449",
    "level": "Varsity",
-   "location": "Scottsdale Preparatory Academy",
+   "location": "Veritas Preparatory Soccer Field",
    "tags": [
     "Region"
    ],
-   "time": "16:00"
+   "time": "18:30"
   },
   {
    "away": {
@@ -31078,7 +32275,7 @@
    "tags": [
     "Region"
    ],
-   "time": "18:00"
+   "time": "16:00"
   },
   {
    "away": {
@@ -31747,6 +32944,48 @@
    "id": "2590299",
    "level": "Varsity",
    "location": "Yuma High School",
+   "tags": [
+    "Freedom"
+   ],
+   "time": "18:00"
+  },
+  {
+   "away": {
+    "name": "Somerton",
+    "program": "13779"
+   },
+   "away_score": null,
+   "date": "2027-01-08",
+   "gender": "boys",
+   "home": {
+    "name": "Cibola",
+    "program": "383"
+   },
+   "home_score": null,
+   "id": "2593994",
+   "level": "Varsity",
+   "location": "Cibola High School",
+   "tags": [
+    "Freedom"
+   ],
+   "time": "18:00"
+  },
+  {
+   "away": {
+    "name": "Cibola",
+    "program": "428"
+   },
+   "away_score": null,
+   "date": "2027-01-08",
+   "gender": "girls",
+   "home": {
+    "name": "Somerton",
+    "program": "13780"
+   },
+   "home_score": null,
+   "id": "2593996",
+   "level": "Varsity",
+   "location": "Somerton High School",
    "tags": [
     "Freedom"
    ],
@@ -33010,7 +34249,7 @@
    "tags": [
     "Freedom"
    ],
-   "time": "18:00"
+   "time": "16:00"
   },
   {
    "away": {
@@ -36198,7 +37437,7 @@
    "home_score": null,
    "id": "2522464",
    "level": "Varsity",
-   "location": "Anderson Auto Group Fieldhouse",
+   "location": "Rotary Park City of Bullhead City",
    "tags": [
     "Region"
    ],
@@ -36437,6 +37676,27 @@
   },
   {
    "away": {
+    "name": "Yuma Catholic",
+    "program": "1407"
+   },
+   "away_score": null,
+   "date": "2027-01-13",
+   "gender": "girls",
+   "home": {
+    "name": "Calexico (CA) (Calexico CA)",
+    "program": "4851"
+   },
+   "home_score": null,
+   "id": "2528558",
+   "level": "Varsity",
+   "location": "Calexico (CA) (Calexico CA)",
+   "tags": [
+    "Freedom"
+   ],
+   "time": "18:00"
+  },
+  {
+   "away": {
     "name": "Anthem Prep",
     "program": "7377"
    },
@@ -36455,6 +37715,27 @@
     "Freedom"
    ],
    "time": "18:00"
+  },
+  {
+   "away": {
+    "name": "Arizona Lutheran",
+    "program": "1146"
+   },
+   "away_score": null,
+   "date": "2027-01-13",
+   "gender": "boys",
+   "home": {
+    "name": "Rancho Solano Prep",
+    "program": "13393"
+   },
+   "home_score": null,
+   "id": "2593989",
+   "level": "Varsity",
+   "location": "Rancho Solano Preparatory School",
+   "tags": [
+    "Freedom"
+   ],
+   "time": "17:00"
   },
   {
    "away": {
@@ -39839,27 +41120,6 @@
   },
   {
    "away": {
-    "name": "Maricopa",
-    "program": "1662"
-   },
-   "away_score": null,
-   "date": "2027-01-18",
-   "gender": "boys",
-   "home": {
-    "name": "Betty H. Fairfax",
-    "program": "2997"
-   },
-   "home_score": null,
-   "id": "2488676",
-   "level": "Varsity",
-   "location": "Betty H. Fairfax High School",
-   "tags": [
-    "Freedom"
-   ],
-   "time": "18:00"
-  },
-  {
-   "away": {
     "name": "Desert View",
     "program": "2859"
    },
@@ -41141,24 +42401,45 @@
   },
   {
    "away": {
+    "name": "Maricopa",
+    "program": "1662"
+   },
+   "away_score": null,
+   "date": "2027-01-19",
+   "gender": "boys",
+   "home": {
     "name": "Betty H. Fairfax",
-    "program": "2998"
+    "program": "2997"
+   },
+   "home_score": null,
+   "id": "2488676",
+   "level": "Varsity",
+   "location": "Betty H. Fairfax High School",
+   "tags": [
+    "Freedom"
+   ],
+   "time": "18:00"
+  },
+  {
+   "away": {
+    "name": "Maricopa",
+    "program": "1663"
    },
    "away_score": null,
    "date": "2027-01-19",
    "gender": "girls",
    "home": {
-    "name": "Maricopa",
-    "program": "1663"
+    "name": "Betty H. Fairfax",
+    "program": "2998"
    },
    "home_score": null,
    "id": "2488678",
    "level": "Varsity",
-   "location": "Maricopa High School",
+   "location": "Betty H. Fairfax High School",
    "tags": [
     "Freedom"
    ],
-   "time": "18:00"
+   "time": "16:00"
   },
   {
    "away": {
@@ -41595,7 +42876,7 @@
    "home_score": null,
    "id": "2522574",
    "level": "Varsity",
-   "location": "Anderson Auto Group Fieldhouse",
+   "location": "Rotary Park City of Bullhead City",
    "tags": [
     "Region"
    ],
@@ -46286,6 +47567,27 @@
   },
   {
    "away": {
+    "name": "Dobson",
+    "program": "2393"
+   },
+   "away_score": null,
+   "date": "2027-01-22",
+   "gender": "girls",
+   "home": {
+    "name": "Mountain View (Mesa)",
+    "program": "1070"
+   },
+   "home_score": null,
+   "id": "2465683",
+   "level": "Varsity",
+   "location": "Mountain View (Mesa) High School",
+   "tags": [
+    "Region"
+   ],
+   "time": "18:00"
+  },
+  {
+   "away": {
     "name": "Sandra Day O'Connor",
     "program": "2688"
    },
@@ -48701,6 +50003,69 @@
   },
   {
    "away": {
+    "name": "Morenci",
+    "program": "9553"
+   },
+   "away_score": null,
+   "date": "2027-01-25",
+   "gender": "boys",
+   "home": {
+    "name": "Globe",
+    "program": "1596"
+   },
+   "home_score": null,
+   "id": "2594826",
+   "level": "Varsity",
+   "location": "Harbison Field",
+   "tags": [
+    "Freedom"
+   ],
+   "time": "16:00"
+  },
+  {
+   "away": {
+    "name": "Mountainside",
+    "program": "13098"
+   },
+   "away_score": null,
+   "date": "2027-01-26",
+   "gender": "boys",
+   "home": {
+    "name": "Parker",
+    "program": "416"
+   },
+   "home_score": null,
+   "id": "2449022",
+   "level": "Varsity",
+   "location": "Parker High School",
+   "tags": [
+    "Region"
+   ],
+   "time": "18:00"
+  },
+  {
+   "away": {
+    "name": "Mountainside",
+    "program": "13099"
+   },
+   "away_score": null,
+   "date": "2027-01-26",
+   "gender": "girls",
+   "home": {
+    "name": "Parker",
+    "program": "7767"
+   },
+   "home_score": null,
+   "id": "2449023",
+   "level": "Varsity",
+   "location": "Parker High School",
+   "tags": [
+    "Region"
+   ],
+   "time": "16:00"
+  },
+  {
+   "away": {
     "name": "Willow Canyon",
     "program": "1527"
    },
@@ -50713,7 +52078,7 @@
    "tags": [
     "Region"
    ],
-   "time": "18:00"
+   "time": "16:00"
   },
   {
    "away": {
@@ -52894,27 +54259,6 @@
    "id": "2465680",
    "level": "Varsity",
    "location": "Mountain View (Mesa) High School",
-   "tags": [
-    "Region"
-   ],
-   "time": "18:00"
-  },
-  {
-   "away": {
-    "name": "Mountain View (Mesa)",
-    "program": "1070"
-   },
-   "away_score": null,
-   "date": "2027-01-28",
-   "gender": "girls",
-   "home": {
-    "name": "Dobson",
-    "program": "2393"
-   },
-   "home_score": null,
-   "id": "2465683",
-   "level": "Varsity",
-   "location": "Dobson High School",
    "tags": [
     "Region"
    ],
@@ -55519,6 +56863,48 @@
    "id": "2539279",
    "level": "Varsity",
    "location": "Douglas High School",
+   "tags": [
+    "Freedom"
+   ],
+   "time": "18:00"
+  },
+  {
+   "away": {
+    "name": "Highland Prep",
+    "program": "12801"
+   },
+   "away_score": null,
+   "date": "2027-01-29",
+   "gender": "boys",
+   "home": {
+    "name": "San Tan Foothills",
+    "program": "2320"
+   },
+   "home_score": null,
+   "id": "2540618",
+   "level": "Varsity",
+   "location": "San Tan Foothills High School",
+   "tags": [
+    "Freedom"
+   ],
+   "time": "16:00"
+  },
+  {
+   "away": {
+    "name": "Highland Prep",
+    "program": "12802"
+   },
+   "away_score": null,
+   "date": "2027-01-29",
+   "gender": "girls",
+   "home": {
+    "name": "San Tan Foothills",
+    "program": "2321"
+   },
+   "home_score": null,
+   "id": "2540619",
+   "level": "Varsity",
+   "location": "San Tan Foothills High School",
    "tags": [
     "Freedom"
    ],
@@ -62684,8 +64070,29 @@
     "Region"
    ],
    "time": "18:00"
+  },
+  {
+   "away": {
+    "name": "Marcos de Niza",
+    "program": "1733"
+   },
+   "away_score": null,
+   "date": "2027-02-04",
+   "gender": "girls",
+   "home": {
+    "name": "Mesquite",
+    "program": "429"
+   },
+   "home_score": null,
+   "id": "2593718",
+   "level": "Varsity",
+   "location": "Mesquite High School",
+   "tags": [
+    "Freedom"
+   ],
+   "time": "18:00"
   }
  ],
  "season": "2026-2027",
- "updated": "2026-12-14T01:21:06+00:00"
+ "updated": "2026-12-20T15:26:21+00:00"
 }
