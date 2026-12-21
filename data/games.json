@@ -41518,6 +41518,35 @@
   },
   {
    "away": {
+    "mascot": "Titans",
+    "name": "Chandler Prep",
+    "program": "3650",
+    "squad": "jv",
+    "team": "219123"
+   },
+   "date": "2026-12-18",
+   "gender": "boys",
+   "home": {
+    "mascot": "Chargers",
+    "name": "Arete Prep",
+    "program": "4002",
+    "squad": "jv",
+    "team": "235082"
+   },
+   "id": "2592111",
+   "level": "JV",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Arete Preparatory Academy",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Eagles",
     "name": "Anthem Prep",
     "program": "7377",
@@ -146714,5 +146743,5 @@
    ]
   }
  ],
- "updated": "2026-12-21T05:50:23+00:00"
+ "updated": "2026-12-21T17:58:16+00:00"
 }
