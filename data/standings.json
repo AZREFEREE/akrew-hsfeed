@@ -3320,6 +3320,21 @@
    "conf": "3-0",
    "conf_pct": 1.0,
    "gender": "girls",
+   "name": "Canyon View",
+   "overall": "3-0",
+   "overall_pct": 1.0,
+   "program": "11404",
+   "region": "6A Desert Valley",
+   "region_rec": "0-0",
+   "region_rec_pct": 0.0,
+   "tb": "Tie",
+   "team": "230650"
+  },
+  {
+   "class": "6A",
+   "conf": "3-0",
+   "conf_pct": 1.0,
+   "gender": "girls",
    "name": "Mountain Ridge",
    "overall": "3-0",
    "overall_pct": 1.0,
@@ -3327,23 +3342,8 @@
    "region": "6A Desert Valley",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "3-0",
+   "tb": "Tie",
    "team": "219213"
-  },
-  {
-   "class": "6A",
-   "conf": "2-0",
-   "conf_pct": 1.0,
-   "gender": "girls",
-   "name": "Canyon View",
-   "overall": "2-0",
-   "overall_pct": 1.0,
-   "program": "11404",
-   "region": "6A Desert Valley",
-   "region_rec": "0-0",
-   "region_rec_pct": 0.0,
-   "tb": "2-0",
-   "team": "230650"
   },
   {
    "class": "6A",
@@ -3557,17 +3557,17 @@
   },
   {
    "class": "6A",
-   "conf": "0-2",
+   "conf": "0-3",
    "conf_pct": 0.0,
    "gender": "girls",
    "name": "Higley",
-   "overall": "0-2",
+   "overall": "0-3",
    "overall_pct": 0.0,
    "program": "2478",
    "region": "6A Fiesta",
    "region_rec": "0-0",
    "region_rec_pct": 0.0,
-   "tb": "0-2",
+   "tb": "0-3",
    "team": "222390"
   },
   {
@@ -6256,5 +6256,5 @@
    "team": "224898"
   }
  ],
- "updated": "2026-12-21T17:58:16+00:00"
+ "updated": "2026-12-22T02:11:59+00:00"
 }
