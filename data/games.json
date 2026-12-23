@@ -126345,6 +126345,35 @@
   },
   {
    "away": {
+    "mascot": "Knights",
+    "name": "Tempe Prep",
+    "program": "1465",
+    "squad": "jv",
+    "team": "235078"
+   },
+   "date": "2027-01-29",
+   "gender": "boys",
+   "home": {
+    "mascot": "Eagles",
+    "name": "NFL Yet",
+    "program": "7056",
+    "squad": "jv",
+    "team": "222490"
+   },
+   "id": "2595063",
+   "level": "JV",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "NFL YET College Preparatory",
+   "page_level": "JV",
+   "result": null,
+   "tags": [],
+   "time": "17:00",
+   "time_raw": "5:00 pm"
+  },
+  {
+   "away": {
     "mascot": "Falcons",
     "name": "Veritas Prep",
     "program": "2749",
@@ -146743,5 +146772,5 @@
    ]
   }
  ],
- "updated": "2026-12-23T11:35:31+00:00"
+ "updated": "2026-12-23T19:05:27+00:00"
 }

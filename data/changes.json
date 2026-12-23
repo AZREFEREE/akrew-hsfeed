@@ -1,49 +1,19 @@
 {
  "changes": [
   {
-   "fields": {
-    "time": [
-     "18:00",
-     "19:00"
-    ]
-   },
    "game": {
-    "away": "Rancho Solano Prep",
-    "date": "2027-01-21",
+    "away": "Tempe Prep",
+    "date": "2027-01-29",
     "gender": "boys",
-    "home": "ALA - Mesa North",
-    "level": "Varsity",
-    "location": "American Leadership Academy - Mesa North",
-    "tags": [
-     "Region"
-    ],
-    "time": "19:00"
-   },
-   "id": "2447544",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "time": [
-     "16:00",
-     "17:00"
-    ]
-   },
-   "game": {
-    "away": "Rancho Solano Prep",
-    "date": "2027-01-21",
-    "gender": "girls",
-    "home": "ALA - Mesa North",
-    "level": "Varsity",
-    "location": "American Leadership Academy - Mesa North",
-    "tags": [
-     "Region"
-    ],
+    "home": "NFL Yet",
+    "level": "JV",
+    "location": "NFL YET College Preparatory",
+    "tags": [],
     "time": "17:00"
    },
-   "id": "2447545",
-   "kind": "changed"
+   "id": "2595063",
+   "kind": "added"
   }
  ],
- "run_at": "2026-12-23T11:35:31+00:00"
+ "run_at": "2026-12-23T19:05:27+00:00"
 }
