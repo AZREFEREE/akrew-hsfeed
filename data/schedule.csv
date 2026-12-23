@@ -3142,7 +3142,6 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2590569,Jan 21,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Trivium Prep,ALA - Anthem South,American Leadership Academy - Anthem South,2A,2027-01-21
 2522257,Jan 21,4:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Coolidge,ALA - Ironwood,American Leadership Academy – Ironwood,3A,2027-01-21
 2593992,Jan 21,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Rancho Solano Prep,ALA - Mesa North,American Leadership Academy - Mesa North,2A,2027-01-21
-2447545,Jan 21,4:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Rancho Solano Prep,ALA - Mesa North,American Leadership Academy - Mesa North,2A,2027-01-21
 2522601,Jan 21,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Highland Prep West,ALA - Vistancia,American Leadership Academy - Vistancia,3A,2027-01-21
 2522597,Jan 21,4:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Empire,Amphitheater,Amphitheater High School,3A,2027-01-21
 2522647,Jan 21,4:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Madison Highland,Andrada Polytechnic,Andrada Polytechnic High School,3A,2027-01-21
@@ -3209,13 +3208,13 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2522908,Jan 21,4:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Valley Christian,Yuma Catholic,Yuma Catholic,3A,2027-01-21
 2440394,Jan 21,4:30pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Bourgade Catholic,Anthem Prep,Anthem Preparatory Academy,2A,2027-01-21
 2467999,Jan 21,4:30pm,Boys Winter Soccer,JV,,Regular Season,Regular,Desert View,Nogales,Nogales High School,5A,2027-01-21
+2447545,Jan 21,5:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Rancho Solano Prep,ALA - Mesa North,American Leadership Academy - Mesa North,2A,2027-01-21
 2505815,Jan 21,5:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Canyon Del Oro,Catalina Foothills,Catalina Foothills High School,5A,2027-01-21
 2488642,Jan 21,5:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,McClintock,Central,Central High School,5A,2027-01-21
 2477853,Jan 21,5:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Sierra Linda,Independence,Independence High School,5A,2027-01-21
 2464150,Jan 21,5:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Red Mountain,Perry,Perry High School,6A,2027-01-21
 2477850,Jan 21,5:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Independence,Sierra Linda,Sierra Linda High School,5A,2027-01-21
 2522256,Jan 21,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Coolidge,ALA - Ironwood,American Leadership Academy – Ironwood,3A,2027-01-21
-2447544,Jan 21,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Rancho Solano Prep,ALA - Mesa North,American Leadership Academy - Mesa North,2A,2027-01-21
 2522600,Jan 21,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Highland Prep West,ALA - Vistancia,American Leadership Academy - Vistancia,3A,2027-01-21
 2522596,Jan 21,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Empire,Amphitheater,Amphitheater High School,3A,2027-01-21
 2522646,Jan 21,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Madison Highland,Andrada Polytechnic,Andrada Polytechnic High School,3A,2027-01-21
@@ -3286,6 +3285,7 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2522900,Jan 21,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Northwest Christian,Yuma,Yuma High School,3A,2027-01-21
 2522906,Jan 21,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Valley Christian,Yuma Catholic,Yuma Catholic,3A,2027-01-21
 2467998,Jan 21,6:30pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Desert View,Nogales,Nogales High School,5A,2027-01-21
+2447544,Jan 21,7:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Rancho Solano Prep,ALA - Mesa North,American Leadership Academy - Mesa North,2A,2027-01-21
 2477852,Jan 21,7:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Sierra Linda,Independence,Independence High School,5A,2027-01-21
 2464149,Jan 21,7:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Red Mountain,Perry,Perry High School,6A,2027-01-21
 2477849,Jan 21,7:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Independence,Sierra Linda,Sierra Linda High School,5A,2027-01-21

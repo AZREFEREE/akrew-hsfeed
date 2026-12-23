@@ -1,4 +1,49 @@
 {
- "changes": [],
- "run_at": "2026-12-23T00:32:40+00:00"
+ "changes": [
+  {
+   "fields": {
+    "time": [
+     "18:00",
+     "19:00"
+    ]
+   },
+   "game": {
+    "away": "Rancho Solano Prep",
+    "date": "2027-01-21",
+    "gender": "boys",
+    "home": "ALA - Mesa North",
+    "level": "Varsity",
+    "location": "American Leadership Academy - Mesa North",
+    "tags": [
+     "Region"
+    ],
+    "time": "19:00"
+   },
+   "id": "2447544",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "time": [
+     "16:00",
+     "17:00"
+    ]
+   },
+   "game": {
+    "away": "Rancho Solano Prep",
+    "date": "2027-01-21",
+    "gender": "girls",
+    "home": "ALA - Mesa North",
+    "level": "Varsity",
+    "location": "American Leadership Academy - Mesa North",
+    "tags": [
+     "Region"
+    ],
+    "time": "17:00"
+   },
+   "id": "2447545",
+   "kind": "changed"
+  }
+ ],
+ "run_at": "2026-12-23T11:35:31+00:00"
 }
