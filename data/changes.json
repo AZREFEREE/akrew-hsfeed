@@ -1,19 +1,4 @@
 {
- "changes": [
-  {
-   "game": {
-    "away": "Tempe Prep",
-    "date": "2027-01-29",
-    "gender": "boys",
-    "home": "NFL Yet",
-    "level": "JV",
-    "location": "NFL YET College Preparatory",
-    "tags": [],
-    "time": "17:00"
-   },
-   "id": "2595063",
-   "kind": "added"
-  }
- ],
- "run_at": "2026-12-23T19:05:27+00:00"
+ "changes": [],
+ "run_at": "2026-12-24T00:28:34+00:00"
 }
