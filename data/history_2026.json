@@ -23231,14 +23231,14 @@
     "name": "Higley",
     "program": "2478"
    },
-   "away_score": null,
+   "away_score": 0,
    "date": "2026-12-18",
    "gender": "girls",
    "home": {
     "name": "Canyon View",
     "program": "11404"
    },
-   "home_score": null,
+   "home_score": 6,
    "id": "2464176",
    "level": "Varsity",
    "location": "Canyon View High School",
@@ -24155,14 +24155,14 @@
     "name": "Cibola",
     "program": "383"
    },
-   "away_score": null,
+   "away_score": 3,
    "date": "2026-12-19",
    "gender": "boys",
    "home": {
     "name": "Gila Ridge",
     "program": "3539"
    },
-   "home_score": null,
+   "home_score": 2,
    "id": "2578891",
    "level": "Varsity",
    "location": "San Luis High School",
@@ -24719,8 +24719,8 @@
   },
   {
    "away": {
-    "name": "TBD",
-    "program": null
+    "name": "South Mountain",
+    "program": "2142"
    },
    "away_score": null,
    "date": "2026-12-28",
@@ -24999,8 +24999,8 @@
    "date": "2026-12-28",
    "gender": "boys",
    "home": {
-    "name": "TBD",
-    "program": null
+    "name": "South Mountain",
+    "program": "2142"
    },
    "home_score": null,
    "id": "2594325",
@@ -25503,8 +25503,8 @@
    "date": "2026-12-29",
    "gender": "boys",
    "home": {
-    "name": "TBD",
-    "program": null
+    "name": "South Mountain",
+    "program": "2142"
    },
    "home_score": null,
    "id": "2594329",
@@ -27172,7 +27172,7 @@
    "tags": [
     "Region"
    ],
-   "time": "18:00"
+   "time": "16:00"
   },
   {
    "away": {
@@ -44980,7 +44980,7 @@
    "tags": [
     "Region"
    ],
-   "time": "18:00"
+   "time": "16:30"
   },
   {
    "away": {
@@ -45379,7 +45379,7 @@
    "tags": [
     "Region"
    ],
-   "time": "18:00"
+   "time": "19:00"
   },
   {
    "away": {
@@ -45400,7 +45400,7 @@
    "tags": [
     "Region"
    ],
-   "time": "16:00"
+   "time": "17:00"
   },
   {
    "away": {
@@ -64094,5 +64094,5 @@
   }
  ],
  "season": "2026-2027",
- "updated": "2026-12-20T15:26:21+00:00"
+ "updated": "2026-12-27T16:37:37+00:00"
 }
