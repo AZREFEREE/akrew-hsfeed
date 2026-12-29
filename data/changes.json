@@ -1,4 +1,49 @@
 {
- "changes": [],
- "run_at": "2026-12-28T19:11:18+00:00"
+ "changes": [
+  {
+   "fields": {
+    "location": [
+     "Anderson Auto Group Fieldhouse",
+     "Rotary Park"
+    ]
+   },
+   "game": {
+    "away": "Kingman",
+    "date": "2027-01-05",
+    "gender": "boys",
+    "home": "Mohave",
+    "level": "Varsity",
+    "location": "Rotary Park",
+    "tags": [
+     "Region"
+    ],
+    "time": "18:00"
+   },
+   "id": "2522432",
+   "kind": "changed"
+  },
+  {
+   "fields": {
+    "location": [
+     "Anderson Auto Group Fieldhouse",
+     "Rotary Park"
+    ]
+   },
+   "game": {
+    "away": "Kingman",
+    "date": "2027-01-05",
+    "gender": "girls",
+    "home": "Mohave",
+    "level": "Varsity",
+    "location": "Rotary Park",
+    "tags": [
+     "Region"
+    ],
+    "time": "16:00"
+   },
+   "id": "2522433",
+   "kind": "changed"
+  }
+ ],
+ "run_at": "2026-12-29T03:01:42+00:00"
 }
