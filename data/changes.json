@@ -2,48 +2,26 @@
  "changes": [
   {
    "fields": {
-    "location": [
-     "Anderson Auto Group Fieldhouse",
-     "Rotary Park"
+    "time": [
+     "18:00",
+     "16:00"
     ]
    },
    "game": {
-    "away": "Kingman",
-    "date": "2027-01-05",
+    "away": "Lincoln Prep",
+    "date": "2027-01-13",
     "gender": "boys",
-    "home": "Mohave",
+    "home": "Globe",
     "level": "Varsity",
-    "location": "Rotary Park",
-    "tags": [
-     "Region"
-    ],
-    "time": "18:00"
-   },
-   "id": "2522432",
-   "kind": "changed"
-  },
-  {
-   "fields": {
-    "location": [
-     "Anderson Auto Group Fieldhouse",
-     "Rotary Park"
-    ]
-   },
-   "game": {
-    "away": "Kingman",
-    "date": "2027-01-05",
-    "gender": "girls",
-    "home": "Mohave",
-    "level": "Varsity",
-    "location": "Rotary Park",
+    "location": "Harbison Field",
     "tags": [
      "Region"
     ],
     "time": "16:00"
    },
-   "id": "2522433",
+   "id": "2447516",
    "kind": "changed"
   }
  ],
- "run_at": "2026-12-29T03:01:42+00:00"
+ "run_at": "2026-12-29T12:42:53+00:00"
 }
