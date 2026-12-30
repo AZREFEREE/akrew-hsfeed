@@ -17993,37 +17993,6 @@
   },
   {
    "away": {
-    "mascot": "Jaguars",
-    "name": "Desert View",
-    "program": "2859",
-    "squad": "varsity",
-    "team": "225972"
-   },
-   "date": "2026-12-09",
-   "gender": "girls",
-   "home": {
-    "mascot": "Spartans",
-    "name": "Vista Grande",
-    "program": "1249",
-    "squad": "varsity",
-    "team": "212954"
-   },
-   "id": "2467690",
-   "level": "Varsity",
-   "listed_in": [
-    "5A"
-   ],
-   "location": "Vista Grande High School",
-   "page_level": "Varsity",
-   "result": null,
-   "tags": [
-    "Region"
-   ],
-   "time": "18:00",
-   "time_raw": "6:00 pm"
-  },
-  {
-   "away": {
     "mascot": "Colts",
     "name": "Buena",
     "program": "389",
@@ -105302,6 +105271,37 @@
     "mascot": "Badgers",
     "name": "Prescott",
     "program": "1646",
+    "squad": "varsity",
+    "team": "215900"
+   },
+   "date": "2027-01-25",
+   "gender": "girls",
+   "home": {
+    "mascot": "Volunteers",
+    "name": "Lee Williams",
+    "program": "5835",
+    "squad": "varsity",
+    "team": "229598"
+   },
+   "id": "2497873",
+   "level": "Varsity",
+   "listed_in": [
+    "4A"
+   ],
+   "location": "Lee Williams High School",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Region"
+   ],
+   "time": "18:00",
+   "time_raw": "6:00 pm"
+  },
+  {
+   "away": {
+    "mascot": "Badgers",
+    "name": "Prescott",
+    "program": "1646",
     "squad": "jv",
     "team": "215902"
    },
@@ -124041,37 +124041,6 @@
    "tags": [],
    "time": "13:00",
    "time_raw": "1:00 pm"
-  },
-  {
-   "away": {
-    "mascot": "Badgers",
-    "name": "Prescott",
-    "program": "1646",
-    "squad": "varsity",
-    "team": "215900"
-   },
-   "date": "2027-01-28",
-   "gender": "girls",
-   "home": {
-    "mascot": "Volunteers",
-    "name": "Lee Williams",
-    "program": "5835",
-    "squad": "varsity",
-    "team": "229598"
-   },
-   "id": "2497873",
-   "level": "Varsity",
-   "listed_in": [
-    "4A"
-   ],
-   "location": "Lee Williams High School",
-   "page_level": "Varsity",
-   "result": null,
-   "tags": [
-    "Region"
-   ],
-   "time": "18:00",
-   "time_raw": "6:00 pm"
   },
   {
    "away": {
@@ -146775,5 +146744,5 @@
    ]
   }
  ],
- "updated": "2026-12-30T16:15:16+00:00"
+ "updated": "2026-12-30T22:12:17+00:00"
 }

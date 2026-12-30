@@ -711,7 +711,6 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2440272,Dec 9,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Bourgade Catholic,Veritas Prep,Veritas Preparatory Academy,2A,2026-12-09
 2488578,Dec 9,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Desert Edge,Verrado,Verrado High School,5A,2026-12-09
 2589506,Dec 9,6:00pm,Boys Winter Soccer,Freshman/Sophomore,,Regular Season,Regular,Kofa,"Vincent Memorial (CA), See St. Vincent Memorial Catholic","Vincent Memorial (CA), See St. Vincent Memorial Catholic",4A,2026-12-09
-2467690,Dec 9,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Desert View,Vista Grande,Vista Grande High School,5A,2026-12-09
 2459564,Dec 9,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Tolleson Union,Westwood,Westwood High School,6A,2026-12-09
 2531860,Dec 9,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Phoenix Christian,Wickenburg,Wickenburg High School,2A,2026-12-09
 2464342,Dec 9,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Hamilton,Williams Field,Williams Field High School,6A,2026-12-09
@@ -3517,6 +3516,7 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2483429,Jan 25,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Lake Havasu,Independence,Independence High School,5A,2027-01-25
 2522668,Jan 25,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,St. John Paul II,Kingman,Kingman High School,3A,2027-01-25
 2483431,Jan 25,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Independence,Lake Havasu,Lake Havasu High School,5A,2027-01-25
+2497873,Jan 25,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Prescott,Lee Williams,Lee Williams High School,4A,2027-01-25
 2497959,Jan 25,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Prescott,Mingus Union,Mingus Union High School,4A,2027-01-25
 2522658,Jan 25,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,River Valley,Mohave,Anderson Auto Group Fieldhouse,3A,2027-01-25
 2440404,Jan 25,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Horizon Honors,NFL Yet,NFL YET College Preparatory,2A,2027-01-25
@@ -4055,7 +4055,6 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2484339,Jan 28,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Peoria,Kofa,Kofa High School,4A,2027-01-28
 2465656,Jan 28,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Carl Hayden,La Joya Community,La Joya Community High School,6A,2027-01-28
 2482677,Jan 28,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Central,Lake Havasu,Lake Havasu High School,5A,2027-01-28
-2497873,Jan 28,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Prescott,Lee Williams,Lee Williams High School,4A,2027-01-28
 2465820,Jan 28,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Mountain Ridge,Liberty,Liberty High School,6A,2027-01-28
 2465672,Jan 28,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Maryvale,Marana,Marana High School,6A,2027-01-28
 2530846,Jan 28,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Canyon Del Oro,Maricopa,Maricopa High School,5A,2027-01-28

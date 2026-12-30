@@ -12,14 +12,16 @@
     "date": "2027-01-25",
     "gender": "girls",
     "home": "Lee Williams",
-    "level": "JV",
+    "level": "Varsity",
     "location": "Lee Williams High School",
-    "tags": [],
-    "time": "16:00"
+    "tags": [
+     "Region"
+    ],
+    "time": "18:00"
    },
-   "id": "2497874",
+   "id": "2497873",
    "kind": "changed"
   }
  ],
- "run_at": "2026-12-30T16:15:16+00:00"
+ "run_at": "2026-12-30T22:12:17+00:00"
 }
