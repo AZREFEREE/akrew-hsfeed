@@ -44626,7 +44626,7 @@
    "listed_in": [
     "3A"
    ],
-   "location": "Rotary Park",
+   "location": "Rotary Park City of Bullhead City",
    "page_level": "Varsity",
    "result": null,
    "tags": [
@@ -44657,7 +44657,7 @@
    "listed_in": [
     "3A"
    ],
-   "location": "Rotary Park",
+   "location": "Rotary Park City of Bullhead City",
    "page_level": "Varsity",
    "result": null,
    "tags": [
@@ -60907,6 +60907,37 @@
    "tags": [],
    "time": "11:00",
    "time_raw": "11:00 am"
+  },
+  {
+   "away": {
+    "mascot": "Eagles",
+    "name": "Phoenix Country Day",
+    "program": "2516",
+    "squad": "varsity",
+    "team": "218841"
+   },
+   "date": "2027-01-09",
+   "gender": "girls",
+   "home": {
+    "mascot": "Griffins",
+    "name": "Glendale Prep",
+    "program": "4290",
+    "squad": "varsity",
+    "team": "230040"
+   },
+   "id": "2595092",
+   "level": "Varsity",
+   "listed_in": [
+    "2A"
+   ],
+   "location": "Glendale Preparatory Academy",
+   "page_level": "Varsity",
+   "result": null,
+   "tags": [
+    "Freedom"
+   ],
+   "time": "12:00",
+   "time_raw": "12:00 pm"
   },
   {
    "away": {
@@ -146673,6 +146704,7 @@
     "Freedom",
     "Freedom",
     "Freedom",
+    "Freedom",
     "Freedom"
    ]
   },
@@ -146685,6 +146717,7 @@
    "name": "2026 Independence Winter Soccer Invitational",
    "tags": [
     "Invitational",
+    "Freedom",
     "Freedom",
     "Freedom",
     "Freedom",
@@ -146740,9 +146773,18 @@
     "Freedom",
     "Freedom",
     "Freedom",
+    "Freedom",
+    "Freedom",
+    "Freedom",
+    "Freedom",
+    "Freedom",
+    "Freedom",
+    "Freedom",
+    "Freedom",
+    "Freedom",
     "Freedom"
    ]
   }
  ],
- "updated": "2026-12-30T22:12:17+00:00"
+ "updated": "2026-12-31T06:41:43+00:00"
 }

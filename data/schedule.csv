@@ -1417,7 +1417,7 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2448955,Jan 5,4:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Mohave Accelerated,Kingman Academy,Kingman High School,2A,2027-01-05
 2485219,Jan 5,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Moon Valley,Metro Tech,Metro Tech High School,4A/5A,2027-01-05
 2515194,Jan 5,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Salpointe Catholic,Mica Mountain,Mica Mountain High School,4A/5A,2027-01-05
-2522433,Jan 5,4:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Kingman,Mohave,Rotary Park,3A,2027-01-05
+2522433,Jan 5,4:00pm,Girls Winter Soccer,Varsity,,Regular Season,Region,Kingman,Mohave,Rotary Park City of Bullhead City,3A,2027-01-05
 2485217,Jan 5,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Metro Tech,Moon Valley,Moon Valley High School,4A/5A,2027-01-05
 2572348,Jan 5,4:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,North,Mountain Pointe,Mountain Pointe High School,5A,2027-01-05
 2463914,Jan 5,4:00pm,Girls Winter Soccer,JV,,Regular Season,Regular,Carl Hayden,Mountain Ridge,Mountain Ridge High School,6A,2027-01-05
@@ -1463,7 +1463,7 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2448954,Jan 5,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Mohave Accelerated,Kingman Academy,Kingman High School,2A,2027-01-05
 2485218,Jan 5,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Moon Valley,Metro Tech,Metro Tech High School,4A/5A,2027-01-05
 2515193,Jan 5,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Salpointe Catholic,Mica Mountain,Mica Mountain High School,4A/5A,2027-01-05
-2522432,Jan 5,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Kingman,Mohave,Rotary Park,3A,2027-01-05
+2522432,Jan 5,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,Kingman,Mohave,Rotary Park City of Bullhead City,3A,2027-01-05
 2485216,Jan 5,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Metro Tech,Moon Valley,Moon Valley High School,4A/5A,2027-01-05
 2474270,Jan 5,6:00pm,Boys Winter Soccer,Varsity,,Regular Season,Region,North,Mountain Pointe,Mountain Pointe High School,5A,2027-01-05
 2463913,Jan 5,6:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Carl Hayden,Mountain Ridge,Mountain Ridge High School,6A,2027-01-05
@@ -2008,6 +2008,7 @@ ID,Date,Time,Sport,Level,Endorsement,Season,Type,Visitor,Home,Venue,Class,ISO Da
 2532891,Jan 8,7:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Heritage Acad Maricopa,Valley Christian,Valley Christian High School,3A,2027-01-08
 2468402,Jan 9,9:00am,Boys Winter Soccer,Varsity,,Regular Season,Region,Campo Verde,Notre Dame Prep,Notre Dame Preparatory,5A,2027-01-09
 2468403,Jan 9,11:00am,Boys Winter Soccer,JV,,Regular Season,Regular,Campo Verde,Notre Dame Prep,Notre Dame Preparatory,5A,2027-01-09
+2595092,Jan 9,12:00pm,Girls Winter Soccer,Varsity,,Regular Season,Freedom,Phoenix Country Day,Glendale Prep,Glendale Preparatory Academy,2A,2027-01-09
 2531676,Jan 11,2:00pm,Boys Winter Soccer,Varsity,,Regular Season,Freedom,Heritage Acad Maricopa,Horizon Honors,Pecos Park,2A/3A,2027-01-11
 2578524,Jan 11,2:00pm,Boys Winter Soccer,JV,,Regular Season,Regular,Heritage Acad Gateway,San Tan Charter,San Tan Charter High School,2A/3A,2027-01-11
 2490593,Jan 11,2:30pm,Boys Winter Soccer,Freshman/Sophomore,,Regular Season,Regular,Alhambra,Buckeye Union,Buckeye Union High School,5A,2027-01-11

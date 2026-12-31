@@ -3278,8 +3278,8 @@
    "class_boys": "3A",
    "class_girls": "3A",
    "key": "mohave",
-   "lat": 35.0565484,
-   "lon": -114.5990755,
+   "lat": 35.089289,
+   "lon": -114.6184936,
    "mascot": "Thunderbirds",
    "program_boys": "1676",
    "program_girls": "1677",
@@ -3295,7 +3295,7 @@
      "varsity": "218722"
     }
    },
-   "venue": "Anderson Auto Group Fieldhouse"
+   "venue": "Rotary Park City of Bullhead City"
   },
   {
    "area_suggested": "",
@@ -5794,5 +5794,5 @@
    "venue": "Yuma Catholic"
   }
  ],
- "updated": "2026-12-30T22:12:17+00:00"
+ "updated": "2026-12-31T06:41:43+00:00"
 }
