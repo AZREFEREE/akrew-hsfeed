@@ -41702,35 +41702,6 @@
   },
   {
    "away": {
-    "mascot": "Bulldogs",
-    "name": "Sierra Linda",
-    "program": "3421",
-    "squad": "frso",
-    "team": "215976"
-   },
-   "date": "2027-01-04",
-   "gender": "boys",
-   "home": {
-    "mascot": "Aztecs",
-    "name": "Copper Canyon",
-    "program": "3385",
-    "squad": "frso",
-    "team": "214948"
-   },
-   "id": "2477583",
-   "level": "Freshman/Sophomore",
-   "listed_in": [
-    "5A"
-   ],
-   "location": "Copper Canyon High School",
-   "page_level": "Freshman/Sophomore",
-   "result": null,
-   "tags": [],
-   "time": "18:00",
-   "time_raw": "6:00 pm"
-  },
-  {
-   "away": {
     "mascot": "Scorpions",
     "name": "Desert Edge",
     "program": "2226",
@@ -146786,5 +146757,5 @@
    ]
   }
  ],
- "updated": "2027-01-01T12:54:46+00:00"
+ "updated": "2027-01-01T22:18:48+00:00"
 }
